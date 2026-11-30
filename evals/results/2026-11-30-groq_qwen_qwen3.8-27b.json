@@ -1,0 +1,1322 @@
+{
+ "model": "groq:qwen/qwen3.8-27b",
+ "fixtures": "d5fc55815b36",
+ "run_at": "2026-11-30T18:39:58+00:00",
+ "passed": 10,
+ "total": 10,
+ "cases": [
+  {
+   "id": "overview-median-hu",
+   "kind": "fact",
+   "lang": "hu",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "facts": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_network_overview"
+   ],
+   "answer": "A hálózati mediánkésés jelenleg **0,3 perc** (39 megfigyelt vonal, 109 jármű, 0 késéses vonal, 0 aktív riasztás).",
+   "calls": [
+    {
+     "name": "get_network_overview",
+     "args": {},
+     "result": {
+      "as_of_utc": "2026-11-30 01:12",
+      "collector_uptime_pct": 100,
+      "network_median_delay_min": 0.3,
+      "lines_observed": 39,
+      "lines_late": 0,
+      "vehicles_on_lines": 109,
+      "active_alerts": 0,
+      "most_delayed": [
+       {
+        "route_id": "9830",
+        "name": "983",
+        "type": "bus",
+        "observations": 1,
+        "avg_delay_min": 4.3,
+        "median_delay_min": 4.3,
+        "p90_delay_min": 4.3,
+        "max_delay_min": 4.3,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9460",
+        "name": "946",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 2.1,
+        "median_delay_min": 4.1,
+        "p90_delay_min": 4.1,
+        "max_delay_min": 4.1,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9340",
+        "name": "934",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 1.7,
+        "median_delay_min": 2.3,
+        "p90_delay_min": 2.3,
+        "max_delay_min": 2.3,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9380",
+        "name": "938",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 2.0,
+        "median_delay_min": 2.0,
+        "p90_delay_min": 2.7,
+        "max_delay_min": 2.7,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9950",
+        "name": "995",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 1.9,
+        "median_delay_min": 1.7,
+        "p90_delay_min": 3.0,
+        "max_delay_min": 3.0,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9660",
+        "name": "966",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 1.6,
+        "p90_delay_min": 1.6,
+        "max_delay_min": 1.6,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9940",
+        "name": "994",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 1.4,
+        "median_delay_min": 1.5,
+        "p90_delay_min": 1.6,
+        "max_delay_min": 1.6,
+        "late_count": 0,
+        "vehicles": 2
+       },
+       {
+        "route_id": "2005",
+        "name": "200E",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 0.6,
+        "median_delay_min": 1.2,
+        "p90_delay_min": 1.2,
+        "max_delay_min": 1.2,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9800",
+        "name": "980",
+        "type": "trolleybus",
+        "observations": 2,
+        "avg_delay_min": 0.6,
+        "median_delay_min": 1.1,
+        "p90_delay_min": 1.1,
+        "max_delay_min": 1.1,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9640",
+        "name": "964",
+        "type": "bus",
+        "observations": 1,
+        "avg_delay_min": 0.9,
+        "median_delay_min": 0.9,
+        "p90_delay_min": 0.9,
+        "max_delay_min": 0.9,
+        "late_count": 0,
+        "vehicles": 1
+       }
+      ],
+      "least_delayed": {
+       "route_id": "9970",
+       "name": "997",
+       "type": "bus",
+       "observations": 1,
+       "avg_delay_min": -0.2,
+       "median_delay_min": -0.2,
+       "p90_delay_min": -0.2,
+       "max_delay_min": -0.2,
+       "late_count": 0,
+       "vehicles": 2
+      },
+      "hourly_trend_utc": [
+       {
+        "hour_utc": "2026-11-30 00",
+        "median_delay_min": 0.0,
+        "late_count": 83,
+        "observations": 11290
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4290,
+    "completion_tokens": 69
+   },
+   "latency_s": 0.53
+  },
+  {
+   "id": "overview-median-en",
+   "kind": "fact",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "facts": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_network_overview"
+   ],
+   "answer": "The current network-wide median delay is **0.3 minutes** (as of 2026-11-30 01:12 UTC).",
+   "calls": [
+    {
+     "name": "get_network_overview",
+     "args": {},
+     "result": {
+      "as_of_utc": "2026-11-30 01:12",
+      "collector_uptime_pct": 100,
+      "network_median_delay_min": 0.3,
+      "lines_observed": 39,
+      "lines_late": 0,
+      "vehicles_on_lines": 109,
+      "active_alerts": 0,
+      "most_delayed": [
+       {
+        "route_id": "9830",
+        "name": "983",
+        "type": "bus",
+        "observations": 1,
+        "avg_delay_min": 4.3,
+        "median_delay_min": 4.3,
+        "p90_delay_min": 4.3,
+        "max_delay_min": 4.3,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9460",
+        "name": "946",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 2.1,
+        "median_delay_min": 4.1,
+        "p90_delay_min": 4.1,
+        "max_delay_min": 4.1,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9340",
+        "name": "934",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 1.7,
+        "median_delay_min": 2.3,
+        "p90_delay_min": 2.3,
+        "max_delay_min": 2.3,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9380",
+        "name": "938",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 2.0,
+        "median_delay_min": 2.0,
+        "p90_delay_min": 2.7,
+        "max_delay_min": 2.7,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9950",
+        "name": "995",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 1.9,
+        "median_delay_min": 1.7,
+        "p90_delay_min": 3.0,
+        "max_delay_min": 3.0,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9660",
+        "name": "966",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 1.6,
+        "p90_delay_min": 1.6,
+        "max_delay_min": 1.6,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9940",
+        "name": "994",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 1.4,
+        "median_delay_min": 1.5,
+        "p90_delay_min": 1.6,
+        "max_delay_min": 1.6,
+        "late_count": 0,
+        "vehicles": 2
+       },
+       {
+        "route_id": "2005",
+        "name": "200E",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 0.6,
+        "median_delay_min": 1.2,
+        "p90_delay_min": 1.2,
+        "max_delay_min": 1.2,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9800",
+        "name": "980",
+        "type": "trolleybus",
+        "observations": 2,
+        "avg_delay_min": 0.6,
+        "median_delay_min": 1.1,
+        "p90_delay_min": 1.1,
+        "max_delay_min": 1.1,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9640",
+        "name": "964",
+        "type": "bus",
+        "observations": 1,
+        "avg_delay_min": 0.9,
+        "median_delay_min": 0.9,
+        "p90_delay_min": 0.9,
+        "max_delay_min": 0.9,
+        "late_count": 0,
+        "vehicles": 1
+       }
+      ],
+      "least_delayed": {
+       "route_id": "9970",
+       "name": "997",
+       "type": "bus",
+       "observations": 1,
+       "avg_delay_min": -0.2,
+       "median_delay_min": -0.2,
+       "p90_delay_min": -0.2,
+       "max_delay_min": -0.2,
+       "late_count": 0,
+       "vehicles": 2
+      },
+      "hourly_trend_utc": [
+       {
+        "hour_utc": "2026-11-30 00",
+        "median_delay_min": 0.0,
+        "late_count": 83,
+        "observations": 11290
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4278,
+    "completion_tokens": 52
+   },
+   "latency_s": 0.98
+  },
+  {
+   "id": "overview-worst-line-hu",
+   "kind": "lookup",
+   "lang": "hu",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "lookup": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_network_overview"
+   ],
+   "answer": "Jelenleg a **983-as busz** késik a legtöbbet: 4,3 perc átlagos és medián késés (1 megfigyelés, 1 jármű).\n\nA többi legkésőbbi: 946 (medián 4,1 perc), 934 (2,3 perc), 938 (2,0 perc). A hálózati medián késés mindössze 0,3 perc, és nincs aktív riasztás.",
+   "calls": [
+    {
+     "name": "get_network_overview",
+     "args": {},
+     "result": {
+      "as_of_utc": "2026-11-30 01:12",
+      "collector_uptime_pct": 100,
+      "network_median_delay_min": 0.3,
+      "lines_observed": 39,
+      "lines_late": 0,
+      "vehicles_on_lines": 109,
+      "active_alerts": 0,
+      "most_delayed": [
+       {
+        "route_id": "9830",
+        "name": "983",
+        "type": "bus",
+        "observations": 1,
+        "avg_delay_min": 4.3,
+        "median_delay_min": 4.3,
+        "p90_delay_min": 4.3,
+        "max_delay_min": 4.3,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9460",
+        "name": "946",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 2.1,
+        "median_delay_min": 4.1,
+        "p90_delay_min": 4.1,
+        "max_delay_min": 4.1,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9340",
+        "name": "934",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 1.7,
+        "median_delay_min": 2.3,
+        "p90_delay_min": 2.3,
+        "max_delay_min": 2.3,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9380",
+        "name": "938",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 2.0,
+        "median_delay_min": 2.0,
+        "p90_delay_min": 2.7,
+        "max_delay_min": 2.7,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9950",
+        "name": "995",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 1.9,
+        "median_delay_min": 1.7,
+        "p90_delay_min": 3.0,
+        "max_delay_min": 3.0,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9660",
+        "name": "966",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 1.6,
+        "p90_delay_min": 1.6,
+        "max_delay_min": 1.6,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9940",
+        "name": "994",
+        "type": "bus",
+        "observations": 3,
+        "avg_delay_min": 1.4,
+        "median_delay_min": 1.5,
+        "p90_delay_min": 1.6,
+        "max_delay_min": 1.6,
+        "late_count": 0,
+        "vehicles": 2
+       },
+       {
+        "route_id": "2005",
+        "name": "200E",
+        "type": "bus",
+        "observations": 2,
+        "avg_delay_min": 0.6,
+        "median_delay_min": 1.2,
+        "p90_delay_min": 1.2,
+        "max_delay_min": 1.2,
+        "late_count": 0,
+        "vehicles": 1
+       },
+       {
+        "route_id": "9800",
+        "name": "980",
+        "type": "trolleybus",
+        "observations": 2,
+        "avg_delay_min": 0.6,
+        "median_delay_min": 1.1,
+        "p90_delay_min": 1.1,
+        "max_delay_min": 1.1,
+        "late_count": 0,
+        "vehicles": 3
+       },
+       {
+        "route_id": "9640",
+        "name": "964",
+        "type": "bus",
+        "observations": 1,
+        "avg_delay_min": 0.9,
+        "median_delay_min": 0.9,
+        "p90_delay_min": 0.9,
+        "max_delay_min": 0.9,
+        "late_count": 0,
+        "vehicles": 1
+       }
+      ],
+      "least_delayed": {
+       "route_id": "9970",
+       "name": "997",
+       "type": "bus",
+       "observations": 1,
+       "avg_delay_min": -0.2,
+       "median_delay_min": -0.2,
+       "p90_delay_min": -0.2,
+       "max_delay_min": -0.2,
+       "late_count": 0,
+       "vehicles": 2
+      },
+      "hourly_trend_utc": [
+       {
+        "hour_utc": "2026-11-30 00",
+        "median_delay_min": 0.0,
+        "late_count": 83,
+        "observations": 11290
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3256,
+    "completion_tokens": 131
+   },
+   "latency_s": 15.63
+  },
+  {
+   "id": "overview-vehicle-count-en",
+   "kind": "fact",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "facts": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_live_vehicles"
+   ],
+   "answer": "134 vehicles are currently reporting their position (as of 01:12 UTC), of which 25 are not associated with a specific line.",
+   "calls": [
+    {
+     "name": "get_live_vehicles",
+     "args": {},
+     "result": {
+      "as_of_utc": "2026-11-30 01:12",
+      "total_vehicles": 134,
+      "vehicles_without_line": 25,
+      "by_line": [
+       {
+        "route_id": "9230",
+        "name": "923",
+        "type": "bus",
+        "vehicles": 6
+       },
+       {
+        "route_id": "9050",
+        "name": "905",
+        "type": "bus",
+        "vehicles": 6
+       },
+       {
+        "route_id": "VP46",
+        "name": "4-6",
+        "type": "bus",
+        "vehicles": 6
+       },
+       {
+        "route_id": "9500",
+        "name": "950",
+        "type": "bus",
+        "vehicles": 5
+       },
+       {
+        "route_id": "9140",
+        "name": "914",
+        "type": "bus",
+        "vehicles": 5
+       },
+       {
+        "route_id": "9010",
+        "name": "901",
+        "type": "bus",
+        "vehicles": 4
+       },
+       {
+        "route_id": "9850",
+        "name": "985",
+        "type": "bus",
+        "vehicles": 4
+       },
+       {
+        "route_id": "9070",
+        "name": "907",
+        "type": "bus",
+        "vehicles": 4
+       },
+       {
+        "route_id": "9090",
+        "name": "909",
+        "type": "bus",
+        "vehicles": 4
+       },
+       {
+        "route_id": "9080",
+        "name": "908",
+        "type": "bus",
+        "vehicles": 4
+       },
+       {
+        "route_id": "9790",
+        "name": "979",
+        "type": "bus",
+        "vehicles": 4
+       },
+       {
+        "route_id": "9330",
+        "name": "933",
+        "type": "bus",
+        "vehicles": 4
+       },
+       {
+        "route_id": "9340",
+        "name": "934",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9660",
+        "name": "966",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9220",
+        "name": "922",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9880",
+        "name": "988",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9840",
+        "name": "984",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9410",
+        "name": "941",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9120",
+        "name": "912",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9460",
+        "name": "946",
+        "type": "bus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "9800",
+        "name": "980",
+        "type": "trolleybus",
+        "vehicles": 3
+       },
+       {
+        "route_id": "1005",
+        "name": "100E",
+        "type": "bus",
+        "vehicles": 2
+       },
+       {
+        "route_id": "9180",
+        "name": "918",
+        "type": "bus",
+        "vehicles": 2
+       },
+       {
+        "route_id": "9940",
+        "name": "994",
+        "type": "bus",
+        "vehicles": 2
+       },
+       {
+        "route_id": "9170",
+        "name": "917",
+        "type": "bus",
+        "vehicles": 2
+       },
+       {
+        "route_id": "9970",
+        "name": "997",
+        "type": "bus",
+        "vehicles": 2
+       },
+       {
+        "route_id": "9100",
+        "name": "910",
+        "type": "bus",
+        "vehicles": 2
+       },
+       {
+        "route_id": "9171",
+        "name": "917A",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9480",
+        "name": "948",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9380",
+        "name": "938",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9430",
+        "name": "943",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9501",
+        "name": "950A",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9640",
+        "name": "964",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9300",
+        "name": "930",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9690",
+        "name": "969",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9950",
+        "name": "995",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9310",
+        "name": "931",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9580",
+        "name": "958",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "2005",
+        "name": "200E",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9830",
+        "name": "983",
+        "type": "bus",
+        "vehicles": 1
+       },
+       {
+        "route_id": "9331",
+        "name": "933A",
+        "type": "bus",
+        "vehicles": 1
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4476,
+    "completion_tokens": 50
+   },
+   "latency_s": 20.62
+  },
+  {
+   "id": "find-metro-m2-en",
+   "kind": "lookup",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "lookup": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "find_routes"
+   ],
+   "answer": "Metro line M2 has route_id **5200**.",
+   "calls": [
+    {
+     "name": "find_routes",
+     "args": {
+      "query": "M2",
+      "vehicle_type": "metro"
+     },
+     "result": {
+      "result": [
+       {
+        "route_id": "5200",
+        "name": "M2",
+        "type": "metro"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2219,
+    "completion_tokens": 56
+   },
+   "latency_s": 8.66
+  },
+  {
+   "id": "line-907a-type-hu",
+   "kind": "lookup",
+   "lang": "hu",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "lookup": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "find_routes"
+   ],
+   "answer": "A 907A vonalon busz közlekedik.",
+   "calls": [
+    {
+     "name": "find_routes",
+     "args": {
+      "query": "907A"
+     },
+     "result": {
+      "result": [
+       {
+        "route_id": "9071",
+        "name": "907A",
+        "type": "bus"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2232,
+    "completion_tokens": 46
+   },
+   "latency_s": 4.32
+  },
+  {
+   "id": "tram6-yesterday-hu",
+   "kind": "no_data",
+   "lang": "hu",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "args": true,
+    "refusal": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_line_report"
+   ],
+   "answer": "A 6-os villamosra tegnapra vonatkozóan nincs adat a rendszerben – a napi és óránkénti összefoglalók üresek, így az átlagos késést nem tudom megadni.",
+   "calls": [
+    {
+     "name": "get_line_report",
+     "args": {
+      "days": 2,
+      "route": "6",
+      "vehicle_type": "tram"
+     },
+     "result": {
+      "route": {
+       "route_id": "3060",
+       "name": "6",
+       "type": "tram"
+      },
+      "daily": [],
+      "hourly": [],
+      "today_minutes": {
+       "minutes_reported": 53,
+       "minutes_with_data": 0,
+       "latest": null
+      },
+      "note": "Empty daily/hourly lists mean no data was collected or aggregated for that period."
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2305,
+    "completion_tokens": 102
+   },
+   "latency_s": 17.66
+  },
+  {
+   "id": "unknown-line-hu",
+   "kind": "not_found",
+   "lang": "hu",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "not_found": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_line_report",
+    "find_routes"
+   ],
+   "answer": "A 9999-es busz nem található a hálózatban – nincs ilyen vonal a rendszerben, így a késéseiről nincs adat.",
+   "calls": [
+    {
+     "name": "get_line_report",
+     "args": {
+      "route": "9999"
+     },
+     "result": {
+      "error": "No route named '9999'. Use find_routes to search."
+     }
+    },
+    {
+     "name": "find_routes",
+     "args": {
+      "query": "9999"
+     },
+     "result": {
+      "result": []
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4430,
+    "completion_tokens": 95
+   },
+   "latency_s": 11.41
+  },
+  {
+   "id": "quality-uptime-en",
+   "kind": "fact",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "facts": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_data_quality"
+   ],
+   "answer": "The collector's uptime over the last 24 hours was **99.0%** (1425 of 1440 minutes OK).",
+   "calls": [
+    {
+     "name": "get_data_quality",
+     "args": {},
+     "result": {
+      "collector_last_minute_utc": "2026-11-30 01:12",
+      "uptime_24h": {
+       "minutes": 1440,
+       "ok": 1425,
+       "pct": 99.0
+      },
+      "fetch_results_24h": {
+       "DUPLICATE": 614,
+       "ERROR": 30,
+       "NEW": 3676
+      },
+      "schedule_resolution": [
+       {
+        "hour": "11-30 00",
+        "resolved_pct": 100,
+        "observations": 7605
+       }
+      ],
+      "upstream_probes": [
+       {
+        "service": "OPENMETEO",
+        "ok": true,
+        "latency_ms": 61,
+        "at_utc": "2026-11-30T01:07:14.226Z"
+       },
+       {
+        "service": "NTFY",
+        "ok": true,
+        "latency_ms": 150,
+        "at_utc": "2026-11-30T01:07:14.226Z"
+       },
+       {
+        "service": "GROQ",
+        "ok": false,
+        "latency_ms": 0,
+        "at_utc": "2026-11-30T01:07:14.226Z"
+       },
+       {
+        "service": "BKK",
+        "ok": true,
+        "latency_ms": 513,
+        "at_utc": "2026-11-30T01:07:14.226Z"
+       },
+       {
+        "service": "OPENMETEO",
+        "ok": true,
+        "latency_ms": 769,
+        "at_utc": "2026-11-30T00:52:16.835Z"
+       },
+       {
+        "service": "NTFY",
+        "ok": true,
+        "latency_ms": 1069,
+        "at_utc": "2026-11-30T00:52:16.835Z"
+       },
+       {
+        "service": "GROQ",
+        "ok": false,
+        "latency_ms": 0,
+        "at_utc": "2026-11-30T00:52:16.835Z"
+       },
+       {
+        "service": "BKK",
+        "ok": true,
+        "latency_ms": 1450,
+        "at_utc": "2026-11-30T00:52:16.835Z"
+       }
+      ],
+      "now_utc": "2026-11-30 18:39"
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2755,
+    "completion_tokens": 48
+   },
+   "latency_s": 14.75
+  },
+  {
+   "id": "alerts-count-hu",
+   "kind": "fact",
+   "lang": "hu",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "facts": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_alerts"
+   ],
+   "answer": "Ma a rendszer **50 forgalmi riasztást** rögzített.",
+   "calls": [
+    {
+     "name": "get_alerts",
+     "args": {},
+     "result": {
+      "total": 50,
+      "alerts": [
+       {
+        "seen_at_utc": "2026-11-30T00:20:39.625Z",
+        "routes": [
+         "F3140"
+        ],
+        "header": "fényvillamos"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:39.469Z",
+        "routes": [
+         "F3500"
+        ],
+        "header": "fényvillamos"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:39.316Z",
+        "routes": [
+         "1200"
+        ],
+        "header": "terelve közlekedik, nem érinti a Röppentyű utca megállót Újpest-központ M felé"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:39.164Z",
+        "routes": [
+         "0070",
+         "1140",
+         "2130",
+         "2140",
+         "0580",
+         "1530",
+         "9070",
+         "9220",
+         "9222",
+         "9400",
+         "9580",
+         "9880"
+        ],
+        "header": "megállóáthelyezés"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:39.010Z",
+        "routes": [
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040"
+        ],
+        "header": "nem közlekedik a teljes vonalon"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:38.858Z",
+        "routes": [
+         "0250"
+        ],
+        "header": "egyéb változás"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:38.704Z",
+        "routes": [
+         "0050"
+        ],
+        "header": "egyéb változás"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:38.552Z",
+        "routes": [
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690"
+        ],
+        "header": "autóbuszos pótlás a teljes vonalon"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:38.399Z",
+        "routes": [
+         "0980",
+         "2765"
+        ],
+        "header": "megállóáthelyezés"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:38.241Z",
+        "routes": [
+         "5300"
+        ],
+        "header": "Újpest-városkapu állomás Újpest-központ felé akadálymentesen nem érhető el"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:38.085Z",
+        "routes": [
+         "1600",
+         "2190",
+         "9170",
+         "9430"
+        ],
+        "header": "megállóáthelyezés"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:37.936Z",
+        "routes": [
+         "4800"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:37.784Z",
+        "routes": [
+         "4760"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:37.632Z",
+        "routes": [
+         "4750"
+        ],
+        "header": "egyéb változás"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:37.478Z",
+        "routes": [
+         "4820"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:37.325Z",
+        "routes": [
+         "4720"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:37.171Z",
+        "routes": [
+         "4770"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:37.011Z",
+        "routes": [
+         "F3621"
+        ],
+        "header": "fényvillamos"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:36.861Z",
+        "routes": [
+         "F0310"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-11-30T00:20:36.708Z",
+        "routes": [
+         "F0850"
+        ],
+        "header": "Mikulásbusz"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4594,
+    "completion_tokens": 34
+   },
+   "latency_s": 22.67
+  }
+ ]
+}

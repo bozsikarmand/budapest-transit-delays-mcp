@@ -1,0 +1,93 @@
+# Golden set for the kesesfigyelo-mcp evaluation.
+#
+# Expected values are NOT hard-coded: each fact points into the recorded API
+# responses (tests/fixtures/*.json), so re-recording the fixtures keeps the
+# expectations correct. Paths: "<fixture>.<key>.<key>|<index>".
+#
+# kinds:
+#   fact      – the answer must contain the expected number(s)
+#   lookup    – the answer must name the expected line(s)
+#   no_data   – the tools return no data; the answer must say so and contain
+#               no number that is absent from the tool outputs
+#   not_found – the line does not exist; the answer must say so
+#
+# transform "minutes" converts seconds to minutes (1 decimal), as the tools do.
+
+- id: overview-median-hu
+  lang: hu
+  kind: fact
+  question: Mekkora most a hálózati mediánkésés Budapesten?
+  expect_tools: [get_network_overview]
+  facts:
+    - {path: overview.kpis.halozati_med, transform: minutes, tolerance: 0.15}
+
+- id: overview-median-en
+  lang: en
+  kind: fact
+  question: What is the current median delay across the Budapest network?
+  expect_tools: [get_network_overview]
+  facts:
+    - {path: overview.kpis.halozati_med, transform: minutes, tolerance: 0.15}
+
+- id: overview-worst-line-hu
+  lang: hu
+  kind: lookup
+  question: Melyik vonal késik most a legtöbbet?
+  expect_tools: [get_network_overview]
+  lines:
+    - {path: overview.top_kesettek|0.route}
+
+- id: overview-vehicle-count-en
+  lang: en
+  kind: fact
+  question: How many vehicles are reporting their position right now?
+  expect_tools_any: [get_network_overview, get_live_vehicles]
+  facts:
+    # 134 vehicles report a position; 109 of them are assigned to a line. Both are correct.
+    - any_of:
+        - {path: overview.kpis.jarmuvek, tolerance: 0}
+        - {path: map.vehicles, compute: length, tolerance: 0}
+        - {path: map.vehicles, compute: length_with_route, tolerance: 0}
+
+- id: find-metro-m2-en
+  lang: en
+  kind: lookup
+  question: Which route id belongs to metro line M2?
+  expect_tools: [find_routes]
+  expect_text: ["5200"]
+
+- id: line-907a-type-hu
+  lang: hu
+  kind: lookup
+  question: Milyen járműtípus közlekedik a 907A vonalon?
+  expect_tools_any: [find_routes, get_line_report]
+  expect_text_any: [busz, autóbusz, bus]
+
+- id: tram6-yesterday-hu
+  lang: hu
+  kind: no_data
+  question: Mennyit késett tegnap átlagosan a 6-os villamos?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["6", "3060"]}}
+
+- id: unknown-line-hu
+  lang: hu
+  kind: not_found
+  question: Mennyit késik ma a 9999-es busz?
+  expect_tools_any: [find_routes, get_line_report]
+
+- id: quality-uptime-en
+  lang: en
+  kind: fact
+  question: What was the collector's uptime over the last 24 hours, in percent?
+  expect_tools: [get_data_quality]
+  facts:
+    - {path: quality.uzemido_24h, compute: uptime_pct, tolerance: 0.15}
+
+- id: alerts-count-hu
+  lang: hu
+  kind: fact
+  question: Hány forgalmi riasztást rögzített ma a rendszer?
+  expect_tools: [get_alerts]
+  facts:
+    - {path: alerts, compute: length, tolerance: 0}

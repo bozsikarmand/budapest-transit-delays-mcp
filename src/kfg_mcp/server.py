@@ -169,7 +169,7 @@ async def get_network_overview(top: int = 10) -> dict[str, Any]:
         "network_median_delay_min": _min(k.get("halozati_med")),
         "lines_observed": k.get("jaratok_szama"),
         "lines_late": k.get("kesesben"),
-        "vehicles": k.get("jarmuvek"),
+        "vehicles_on_lines": k.get("jarmuvek"),
         "active_alerts": k.get("riasztasok"),
         "most_delayed": [line(r) for r in (data.get("top_kesettek") or [])[: max(1, min(top, 15))]],
         "least_delayed": line(k.get("legjobb")),
@@ -241,8 +241,10 @@ async def get_line_report(
 
 
 @mcp.tool(annotations=READ_ONLY)
-async def get_alerts(route: str | None = None, limit: int = 20) -> list[dict[str, Any]]:
-    """Service alerts recorded today (newest first), optionally filtered by line name or route_id."""
+async def get_alerts(route: str | None = None, limit: int = 20) -> dict[str, Any]:
+    """Service alerts recorded today (newest first), optionally filtered by line name or route_id.
+
+    `total` is the number of matching alerts today; `alerts` lists at most `limit` of them."""
     alerts = await _get("alerts")
     wanted: set[str] | None = None
     if route:
@@ -254,7 +256,7 @@ async def get_alerts(route: str | None = None, limit: int = 20) -> list[dict[str
         if wanted and not wanted.intersection(rs):
             continue
         out.append({"seen_at_utc": a.get("seen_at"), "routes": rs, "header": a.get("header")})
-    return out[: max(1, min(limit, 100))]
+    return {"total": len(out), "alerts": out[: max(1, min(limit, 100))]}
 
 
 @mcp.tool(annotations=READ_ONLY)

@@ -22,6 +22,12 @@ dev = [
     "ruff>=0.6",
     "mypy>=1.11",
 ]
+eval = [
+    "openai>=1.40",
+    "pyyaml>=6",
+    "python-dotenv>=1",
+    "respx>=0.21",
+]
 
 [build-system]
 requires = ["hatchling"]

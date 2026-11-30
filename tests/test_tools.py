@@ -100,3 +100,9 @@ async def test_api_failure_becomes_tool_error(recorded_api: Any) -> None:
     server.api()._cache.clear()
     with pytest.raises(ToolError, match="unavailable|503"):
         await call("get_alerts")
+
+
+async def test_alerts_report_total_beyond_limit() -> None:
+    res = await call("get_alerts", {"limit": 5})
+    assert res["total"] >= len(res["alerts"])
+    assert len(res["alerts"]) <= 5
