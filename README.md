@@ -72,6 +72,7 @@ Groq needs `GROQ_API_KEY`; the runner reads it from `~/.config/kesesfigyelo-mcp/
 |---|---|---|
 | `qwen/qwen3.8-27b` (Groq) | 10/10 | |
 | `openai/gpt-oss-120b` (Groq) | 9/10 | For a line that does not exist it said “no data” instead of “no such line”. |
+| `qwen3:8b` (Ollama, local CPU) | 10/10 | Runs offline at no cost; about 80 s per question on CPU. |
 
 Full transcripts: `evals/results/`. The golden set will grow to 40–50 cases.
 
