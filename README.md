@@ -66,15 +66,22 @@ uv run --group eval python evals/run.py --model ollama:qwen3:8b
 
 Groq needs `GROQ_API_KEY`; the runner reads it from `~/.config/kesesfigyelo-mcp/.env`, never from the repository.
 
-### Results (fixtures recorded 2026-11-30, 10 cases)
+### Results (fixtures recorded 2026-12-01, 46 cases)
 
-| Model | Passed | Notes |
-|---|---|---|
-| `qwen/qwen3.8-27b` (Groq) | 10/10 | |
-| `openai/gpt-oss-120b` (Groq) | 9/10 | For a line that does not exist it said “no data” instead of “no such line”. |
-| `qwen3:8b` (Ollama, local CPU) | 10/10 | Runs offline at no cost; about 80 s per question on CPU. |
+| Model | Passed | Median time per question | Notes |
+|---|---|---|---|
+| `qwen/qwen3.8-27b` (Groq) | 44/46 | 22 s | Took the wrong day as “yesterday” once; repeated the same vehicle lookup until the turn limit once. |
+| `openai/gpt-oss-120b` (Groq) | 41/46 | 12 s | For three non-existent lines it said “no data” instead of “no such line”; once said a late count was not available although `late_count` was in the result; looped on line search for the combined 4-6 tram once. |
+| `qwen3:8b` (Ollama, local CPU) | 38/46 | 114 s | In five cases it answered without calling a tool, claiming the tools return no percentile or observation figures; once gave the separate 4 and 6 tram IDs for the combined 4-6 line. Runs offline at no cost. |
 
-Full transcripts: `evals/results/`. The golden set will grow to 40–50 cases.
+The golden set covers network overview, single lines (daily, hourly and stop level), live vehicles, alerts, data quality, ambiguous and unknown lines, and no-data questions, in both languages.
+
+What the run showed about the server itself:
+
+- The line report originally returned 24 hourly rows with five stops each (about 19 KB), which exceeded the Groq free tier’s 8,000 tokens per minute in a single request. The default is now 6 hours and three stops per hour (about 5 KB); `hours` and `days` can still be raised.
+- Some failures come from the setup rather than the models. The server’s MCP instructions define `late` as at least 5 minutes late, but the eval runner sends its own system prompt and does not forward them; and the tool descriptions do not list the returned fields, so a model cannot see that daily rows contain the 90th percentile and the observation count. Forwarding the instructions and documenting the fields is the next change, followed by a rerun.
+
+Earlier run (2026-11-30 fixtures, 10 cases) and full transcripts: `evals/results/`.
 
 ## Development
 

@@ -1,1 +1,517 @@
-{"perc":"2026-11-30 01:12","uptime":100,"kpis":{"halozati_med":16,"legrosszabb":{"route":"9830","n":1,"avg":259,"med":259,"p90":259,"max":259,"late":0,"veh":1},"legjobb":{"route":"9970","n":1,"avg":-10,"med":-10,"p90":-10,"max":-10,"late":0,"veh":2},"jaratok_szama":39,"kesesben":0,"jarmuvek":109,"riasztasok":0},"trend":[{"ora":"2026-11-30 00","med":0,"late":83,"n":11290,"veh":5743}],"top_kesettek":[{"route":"9830","n":1,"avg":259,"med":259,"p90":259,"max":259,"late":0,"veh":1},{"route":"9460","n":2,"avg":124,"med":248,"p90":248,"max":248,"late":0,"veh":3},{"route":"9340","n":2,"avg":101,"med":139,"p90":139,"max":139,"late":0,"veh":3},{"route":"9380","n":3,"avg":121,"med":121,"p90":162,"max":162,"late":0,"veh":1},{"route":"9950","n":3,"avg":117,"med":100,"p90":177,"max":177,"late":0,"veh":1},{"route":"9660","n":2,"avg":50,"med":99,"p90":99,"max":99,"late":0,"veh":3},{"route":"9940","n":3,"avg":86,"med":91,"p90":97,"max":97,"late":0,"veh":2},{"route":"2005","n":2,"avg":37,"med":74,"p90":74,"max":74,"late":0,"veh":1},{"route":"9800","n":2,"avg":33,"med":65,"p90":65,"max":65,"late":0,"veh":3},{"route":"9640","n":1,"avg":57,"med":57,"p90":57,"max":57,"late":0,"veh":1},{"route":"9300","n":3,"avg":67,"med":45,"p90":156,"max":156,"late":0,"veh":1},{"route":"9140","n":4,"avg":35,"med":44,"p90":51,"max":51,"late":0,"veh":5},{"route":"9080","n":4,"avg":23,"med":32,"p90":61,"max":61,"late":0,"veh":4},{"route":"9410","n":5,"avg":49,"med":29,"p90":180,"max":180,"late":0,"veh":3},{"route":"9180","n":2,"avg":12,"med":22,"p90":22,"max":22,"late":0,"veh":2}],"riasztasok":[]}
+{
+ "perc": "2026-12-01 10:25",
+ "uptime": 100,
+ "kpis": {
+  "halozati_med": 22,
+  "legrosszabb": {
+   "route": "1642",
+   "n": 1,
+   "avg": 344,
+   "med": 344,
+   "p90": 344,
+   "max": 344,
+   "late": 1,
+   "veh": 2
+  },
+  "legjobb": {
+   "route": "3240",
+   "n": 1,
+   "avg": -35,
+   "med": -35,
+   "p90": -35,
+   "max": -35,
+   "late": 0,
+   "veh": 3
+  },
+  "jaratok_szama": 190,
+  "kesesben": 1,
+  "jarmuvek": 1028,
+  "riasztasok": 20
+ },
+ "trend": [
+  {
+   "ora": "2026-11-30 11",
+   "med": 7,
+   "late": 1764,
+   "n": 161518,
+   "veh": 34772
+  },
+  {
+   "ora": "2026-11-30 12",
+   "med": 4,
+   "late": 1401,
+   "n": 138531,
+   "veh": 29464
+  },
+  {
+   "ora": "2026-11-30 13",
+   "med": 8,
+   "late": 2110,
+   "n": 193110,
+   "veh": 42416
+  },
+  {
+   "ora": "2026-11-30 14",
+   "med": 16,
+   "late": 3659,
+   "n": 206582,
+   "veh": 46566
+  },
+  {
+   "ora": "2026-11-30 15",
+   "med": 28,
+   "late": 5523,
+   "n": 165761,
+   "veh": 37942
+  },
+  {
+   "ora": "2026-11-30 16",
+   "med": 36,
+   "late": 10352,
+   "n": 202286,
+   "veh": 46642
+  },
+  {
+   "ora": "2026-11-30 17",
+   "med": 24,
+   "late": 8009,
+   "n": 170289,
+   "veh": 37685
+  },
+  {
+   "ora": "2026-11-30 18",
+   "med": 24,
+   "late": 5289,
+   "n": 157410,
+   "veh": 32766
+  },
+  {
+   "ora": "2026-11-30 19",
+   "med": 22,
+   "late": 4517,
+   "n": 174573,
+   "veh": 36717
+  },
+  {
+   "ora": "2026-11-30 20",
+   "med": 25,
+   "late": 2794,
+   "n": 139345,
+   "veh": 28790
+  },
+  {
+   "ora": "2026-11-30 21",
+   "med": 30,
+   "late": 1400,
+   "n": 103740,
+   "veh": 21723
+  },
+  {
+   "ora": "2026-11-30 22",
+   "med": 23,
+   "late": 438,
+   "n": 94725,
+   "veh": 19270
+  },
+  {
+   "ora": "2026-11-30 23",
+   "med": 0,
+   "late": 470,
+   "n": 36782,
+   "veh": 9746
+  },
+  {
+   "ora": "2026-12-01 00",
+   "med": 0,
+   "late": 213,
+   "n": 23482,
+   "veh": 7178
+  },
+  {
+   "ora": "2026-12-01 01",
+   "med": 0,
+   "late": 200,
+   "n": 23053,
+   "veh": 6650
+  },
+  {
+   "ora": "2026-12-01 02",
+   "med": 0,
+   "late": 159,
+   "n": 36408,
+   "veh": 7098
+  },
+  {
+   "ora": "2026-12-01 03",
+   "med": 0,
+   "late": 114,
+   "n": 58951,
+   "veh": 18949
+  },
+  {
+   "ora": "2026-12-01 04",
+   "med": 0,
+   "late": 335,
+   "n": 69430,
+   "veh": 46759
+  },
+  {
+   "ora": "2026-12-01 05",
+   "med": 0,
+   "late": 274,
+   "n": 46228,
+   "veh": 44023
+  },
+  {
+   "ora": "2026-12-01 06",
+   "med": 24,
+   "late": 1503,
+   "n": 63679,
+   "veh": 77329
+  },
+  {
+   "ora": "2026-12-01 07",
+   "med": 8,
+   "late": 2635,
+   "n": 59389,
+   "veh": 67847
+  },
+  {
+   "ora": "2026-12-01 08",
+   "med": 0,
+   "late": 2131,
+   "n": 65448,
+   "veh": 55783
+  },
+  {
+   "ora": "2026-12-01 09",
+   "med": 5,
+   "late": 1404,
+   "n": 71862,
+   "veh": 62248
+  }
+ ],
+ "top_kesettek": [
+  {
+   "route": "1642",
+   "n": 1,
+   "avg": 344,
+   "med": 344,
+   "p90": 344,
+   "max": 344,
+   "late": 1,
+   "veh": 2
+  },
+  {
+   "route": "1060",
+   "n": 2,
+   "avg": 201,
+   "med": 297,
+   "p90": 297,
+   "max": 297,
+   "late": 0,
+   "veh": 4
+  },
+  {
+   "route": "4700",
+   "n": 6,
+   "avg": 177,
+   "med": 248,
+   "p90": 436,
+   "max": 436,
+   "late": 2,
+   "veh": 7
+  },
+  {
+   "route": "0390",
+   "n": 1,
+   "avg": 235,
+   "med": 235,
+   "p90": 235,
+   "max": 235,
+   "late": 0,
+   "veh": 2
+  },
+  {
+   "route": "1210",
+   "n": 2,
+   "avg": 158,
+   "med": 229,
+   "p90": 229,
+   "max": 229,
+   "late": 0,
+   "veh": 2
+  },
+  {
+   "route": "0221",
+   "n": 4,
+   "avg": 190,
+   "med": 213,
+   "p90": 363,
+   "max": 363,
+   "late": 1,
+   "veh": 7
+  },
+  {
+   "route": "1050",
+   "n": 2,
+   "avg": 193,
+   "med": 212,
+   "p90": 212,
+   "max": 212,
+   "late": 0,
+   "veh": 6
+  },
+  {
+   "route": "1910",
+   "n": 2,
+   "avg": 195,
+   "med": 203,
+   "p90": 203,
+   "max": 203,
+   "late": 0,
+   "veh": 1
+  },
+  {
+   "route": "1325",
+   "n": 1,
+   "avg": 201,
+   "med": 201,
+   "p90": 201,
+   "max": 201,
+   "late": 0,
+   "veh": 3
+  },
+  {
+   "route": "1225",
+   "n": 1,
+   "avg": 200,
+   "med": 200,
+   "p90": 200,
+   "max": 200,
+   "late": 0,
+   "veh": 2
+  },
+  {
+   "route": "1961",
+   "n": 2,
+   "avg": 123,
+   "med": 196,
+   "p90": 196,
+   "max": 196,
+   "late": 0,
+   "veh": 3
+  },
+  {
+   "route": "3410",
+   "n": 5,
+   "avg": 197,
+   "med": 191,
+   "p90": 433,
+   "max": 433,
+   "late": 1,
+   "veh": 9
+  },
+  {
+   "route": "2400",
+   "n": 3,
+   "avg": 219,
+   "med": 190,
+   "p90": 466,
+   "max": 466,
+   "late": 1,
+   "veh": 2
+  },
+  {
+   "route": "4830",
+   "n": 5,
+   "avg": 150,
+   "med": 189,
+   "p90": 345,
+   "max": 345,
+   "late": 1,
+   "veh": 6
+  },
+  {
+   "route": "4800",
+   "n": 2,
+   "avg": 102,
+   "med": 180,
+   "p90": 180,
+   "max": 180,
+   "late": 0,
+   "veh": 10
+  }
+ ],
+ "riasztasok": [
+  {
+   "r": [
+    "0150"
+   ],
+   "h": "megállóáthelyezés"
+  },
+  {
+   "r": [
+    "0070",
+    "0580",
+    "1140",
+    "1530",
+    "2130",
+    "2140",
+    "9070"
+   ],
+   "h": "új megálló"
+  },
+  {
+   "r": [
+    "0260",
+    "0340",
+    "1060",
+    "9010",
+    "9180"
+   ],
+   "h": "megállóáthelyezés"
+  },
+  {
+   "r": [
+    "9010",
+    "9180"
+   ],
+   "h": "nem áll meg a Göncz Árpád városközpont M megállóban Kelenföld vasútállomás M felé"
+  },
+  {
+   "r": [
+    "0150",
+    "0150"
+   ],
+   "h": "terelve közlekedik, nem érinti az Úszódaru utca megállót"
+  },
+  {
+   "r": [
+    "1390",
+    "1400",
+    "1401",
+    "9170"
+   ],
+   "h": "megállóáthelyezés"
+  },
+  {
+   "r": [
+    "9580"
+   ],
+   "h": "egyéb változás"
+  },
+  {
+   "r": [
+    "9920"
+   ],
+   "h": "nem áll meg a Gödöllő, Szőlő utca 47. megállóban Deák Ferenc tér M felé"
+  },
+  {
+   "r": [
+    "0150",
+    "0150"
+   ],
+   "h": "terelve közlekedik, nem érinti a Kossuth Lajos tér M és a Szemere utca megállót Gyöngyösi utca M felé"
+  },
+  {
+   "r": [
+    "3280",
+    "3280",
+    "3280",
+    "3280",
+    "3280",
+    "3280",
+    "3281",
+    "3281",
+    "3281",
+    "3281"
+   ],
+   "h": "autóbuszos pótlás a Teleki László tér (Dobozi utca) és a Blaha Lujza tér M (Népszínház utca) között"
+  },
+  {
+   "r": [
+    "0845"
+   ],
+   "h": "megállóáthelyezés"
+  },
+  {
+   "r": [
+    "0150"
+   ],
+   "h": "megállóáthelyezés"
+  },
+  {
+   "r": [
+    "1480",
+    "1480"
+   ],
+   "h": "terelve közlekedik, nem érinti a Pannónia út / Zalaegerszeg utca megállót"
+  },
+  {
+   "r": [
+    "5300"
+   ],
+   "h": "Újpest-városkapu állomás Kőbánya-Kispest felé akadálymentesen nem érhető el"
+  },
+  {
+   "r": [
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410"
+   ],
+   "h": "nem közlekedik a Kamaraerdei Ifjúsági Park és a Kőérberek között"
+  },
+  {
+   "r": [
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410"
+   ],
+   "h": "autóbuszos pótlás a Kamaraerdei Ifjúsági Park és Kelenvölgy-Péterhegy között"
+  },
+  {
+   "r": [
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410",
+    "3410"
+   ],
+   "h": "Kamaraerdei Ifjúsági Park és Balatoni út között egy vágányon közlekedik"
+  },
+  {
+   "r": [
+    "E098"
+   ],
+   "h": "nem üzemel"
+  },
+  {
+   "r": [
+    "E095"
+   ],
+   "h": "nem üzemel"
+  },
+  {
+   "r": [
+    "E098"
+   ],
+   "h": "nem üzemel"
+  }
+ ]
+}

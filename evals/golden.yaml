@@ -91,3 +91,286 @@
   expect_tools: [get_alerts]
   facts:
     - {path: alerts, compute: length, tolerance: 0}
+
+# --- added 2026-12-01 with the daytime fixtures (recorded 10:25Z) --------------
+
+- id: overview-median-hu-2
+  lang: hu
+  kind: fact
+  question: Hány perc a medián késés most a budapesti hálózaton?
+  expect_tools: [get_network_overview]
+  facts:
+    - {path: overview.kpis.halozati_med, transform: minutes, tolerance: 0.15}
+
+- id: overview-worst-line-en
+  lang: en
+  kind: lookup
+  question: Which line has the largest delay right now?
+  expect_tools: [get_network_overview]
+  lines:
+    - {path: overview.top_kesettek|0.route}
+
+- id: overview-lines-observed-en
+  lang: en
+  kind: fact
+  question: How many lines are being observed in the network at the moment?
+  expect_tools: [get_network_overview]
+  facts:
+    - {path: overview.kpis.jaratok_szama, tolerance: 0}
+
+- id: overview-lines-observed-hu
+  lang: hu
+  kind: fact
+  question: Hány vonalról van most megfigyelés a hálózaton?
+  expect_tools: [get_network_overview]
+  facts:
+    - {path: overview.kpis.jaratok_szama, tolerance: 0}
+
+- id: overview-active-alerts-en
+  lang: en
+  kind: fact
+  question: How many service alerts are active right now?
+  expect_tools_any: [get_network_overview, get_alerts]
+  facts:
+    - any_of:
+        - {path: overview.kpis.riasztasok, tolerance: 0}
+        - {path: alerts, compute: length, tolerance: 0}
+
+- id: line-105-yesterday-avg-en
+  lang: en
+  kind: fact
+  question: What was the average delay of bus 105 yesterday, in minutes?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["105", "1050"]}}
+  facts:
+    - {path: line_1050.days|0.avg, transform: minutes, tolerance: 0.15}
+
+- id: line-105-yesterday-late-hu
+  lang: hu
+  kind: fact
+  question: Tegnap hányszor késett legalább 5 percet a 105-ös busz?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["105", "1050"]}}
+  facts:
+    - {path: line_1050.days|0.late, tolerance: 0}
+
+- id: line-105-last-hour-median-en
+  lang: en
+  kind: fact
+  question: What was the median delay of bus 105 in the most recent hour with data?
+  expect_tools: [get_line_report]
+  facts:
+    - {path: line_1050.hours|0.med, transform: minutes, tolerance: 0.15}
+
+- id: line-105-worst-stop-hu
+  lang: hu
+  kind: lookup
+  question: Melyik megállónál gyűlt össze a legtöbb késés a 105-ös buszon a legutóbbi órában?
+  expect_tools: [get_line_report]
+  text_paths: [line_1050.hours|0.stops|0.name]
+
+- id: line-105-worst-stop-en
+  lang: en
+  kind: lookup
+  question: At which stop did bus 105 build up the most delay in the latest hour?
+  expect_tools: [get_line_report]
+  text_paths: [line_1050.hours|0.stops|0.name]
+
+- id: line-7-yesterday-p90-en
+  lang: en
+  kind: fact
+  question: What was the 90th percentile delay of bus 7 yesterday, in minutes?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["7", "0070"]}}
+  facts:
+    - {path: line_0070.days|0.p90, transform: minutes, tolerance: 0.15}
+
+- id: line-7-last-hour-median-hu
+  lang: hu
+  kind: fact
+  question: Mennyi volt a 7-es busz medián késése a legutóbbi órában?
+  expect_tools: [get_line_report]
+  facts:
+    - {path: line_0070.hours|0.med, transform: minutes, tolerance: 0.15}
+
+- id: line-7-last-hour-late-en
+  lang: en
+  kind: fact
+  question: How many observations of bus 7 were at least five minutes late in the latest hour?
+  expect_tools: [get_line_report]
+  facts:
+    - {path: line_0070.hours|0.late, tolerance: 0}
+
+- id: line-2-yesterday-observations-hu
+  lang: hu
+  kind: fact
+  question: Hány megfigyelés volt tegnap a 2-es villamosról?
+  expect_tools: [get_line_report]
+  facts:
+    - {path: line_3020.days|0.n, tolerance: 0}
+
+- id: line-2-worst-stop-en
+  lang: en
+  kind: lookup
+  question: Where along tram line 2 did the most delay accumulate in the latest hour?
+  expect_tools: [get_line_report]
+  text_paths: [line_3020.hours|0.stops|0.name]
+
+- id: line-46-yesterday-late-en
+  lang: en
+  kind: fact
+  question: How many times was tram 4-6 at least five minutes late yesterday?
+  expect_tools: [get_line_report]
+  facts:
+    - {path: line_3046.days|0.late, tolerance: 0}
+
+- id: line-46-yesterday-observations-hu
+  lang: hu
+  kind: fact
+  question: Hány megfigyelés érkezett tegnap a 4-6-os villamosról?
+  expect_tools: [get_line_report]
+  facts:
+    - {path: line_3046.days|0.n, tolerance: 0}
+
+- id: line-907a-yesterday-observations-en
+  lang: en
+  kind: fact
+  question: How many observations did night bus 907A have yesterday?
+  expect_tools: [get_line_report]
+  facts:
+    - {path: line_9071.days|0.n, tolerance: 0}
+
+- id: find-46-ambiguous-en
+  lang: en
+  kind: lookup
+  question: There is more than one line called 4-6. Which vehicle types run under that name?
+  expect_tools: [find_routes]
+  expect_text_any: [tram]
+
+- id: find-46-tram-id-hu
+  lang: hu
+  kind: lookup
+  question: Mi a 4-6-os villamos vonalazonosítója?
+  expect_tools: [find_routes]
+  expect_text: ["3046"]
+
+- id: find-m2-type-hu
+  lang: hu
+  kind: lookup
+  question: Milyen járműtípus az M2?
+  expect_tools_any: [find_routes, get_line_report]
+  expect_text_any: [metró, metro]
+
+- id: tram6-yesterday-en
+  lang: en
+  kind: no_data
+  question: How late was tram 6 yesterday on average?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["6", "3060"]}}
+
+- id: tram6-today-hu
+  lang: hu
+  kind: no_data
+  question: Mennyit késik ma a 6-os villamos?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["6", "3060"]}}
+
+- id: metro-m2-today-en
+  lang: en
+  kind: no_data
+  question: How delayed is metro line M2 today?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["M2", "5200"]}}
+
+- id: metro-m2-today-hu
+  lang: hu
+  kind: no_data
+  question: Mennyit késik ma az M2-es metró?
+  expect_tools: [get_line_report]
+  require_args: {get_line_report: {route: ["M2", "5200"]}}
+
+- id: unknown-line-en
+  lang: en
+  kind: not_found
+  question: What is the delay on bus line 999X today?
+  expect_tools_any: [find_routes, get_line_report]
+
+- id: unknown-line-hu-2
+  lang: hu
+  kind: not_found
+  question: Milyen pontos ma a 12345-ös villamos?
+  expect_tools_any: [find_routes, get_line_report]
+
+- id: quality-uptime-hu
+  lang: hu
+  kind: fact
+  question: Hány százalékos volt az adatgyűjtő üzemideje az elmúlt 24 órában?
+  expect_tools: [get_data_quality]
+  facts:
+    - {path: quality.uzemido_24h, compute: uptime_pct, tolerance: 0.15}
+
+- id: quality-fetch-errors-en
+  lang: en
+  kind: fact
+  question: How many feed fetches failed with an error in the last 24 hours?
+  expect_tools: [get_data_quality]
+  facts:
+    - {path: quality.fetch_24h, where: {result: ERROR}, field: n, tolerance: 0}
+
+- id: quality-new-feeds-hu
+  lang: hu
+  kind: fact
+  question: Hány új (nem ismétlődő) feedet töltött le a gyűjtő az elmúlt 24 órában?
+  expect_tools: [get_data_quality]
+  facts:
+    - {path: quality.fetch_24h, where: {result: NEW}, field: n, tolerance: 0}
+
+- id: vehicles-46-now-en
+  lang: en
+  kind: fact
+  question: How many vehicles are running on tram 4-6 right now?
+  expect_tools_any: [get_live_vehicles, get_network_overview]
+  facts:
+    - {path: map.vehicles, compute: count_route, route: "3046", tolerance: 0}
+
+- id: vehicles-most-line-hu
+  lang: hu
+  kind: lookup
+  question: Melyik vonalon közlekedik most a legtöbb jármű?
+  expect_tools: [get_live_vehicles]
+  expect_text: ["4-6"]
+
+- id: vehicles-total-hu
+  lang: hu
+  kind: fact
+  question: Hány jármű jelzi most a helyzetét?
+  expect_tools_any: [get_network_overview, get_live_vehicles]
+  facts:
+    - any_of:
+        - {path: map.vehicles, compute: length, tolerance: 0}
+        - {path: map.vehicles, compute: length_with_route, tolerance: 0}
+        - {path: overview.kpis.jarmuvek, tolerance: 0}
+
+- id: alerts-count-en
+  lang: en
+  kind: fact
+  question: How many service alerts were recorded today?
+  expect_tools: [get_alerts]
+  facts:
+    - {path: alerts, compute: length, tolerance: 0}
+
+- id: alerts-route-2b-hu
+  lang: hu
+  kind: fact
+  question: Hány forgalmi riasztás érintette ma a 2B villamost?
+  expect_tools: [get_alerts]
+  facts:
+    - {path: alerts, compute: count_alerts_route, route: "3022", tolerance: 0}
+
+- id: alerts-route-160-en
+  lang: en
+  kind: fact
+  question: How many alerts concerned bus 160 today?
+  expect_tools: [get_alerts]
+  facts:
+    - {path: alerts, compute: count_alerts_route, route: "1600", tolerance: 0}

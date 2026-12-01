@@ -123,7 +123,12 @@ async def main() -> None:
     load_dotenv(Path.home() / ".config" / "kesesfigyelo-mcp" / ".env")
     provider, _, model = args.model.partition(":")
     base_url, key_env = PROVIDERS[provider]
-    llm = OpenAI(base_url=base_url, api_key=os.environ.get(key_env, "") if key_env else "ollama")
+    llm = OpenAI(
+        base_url=base_url,
+        api_key=os.environ.get(key_env, "") if key_env else "ollama",
+        max_retries=8,
+        timeout=600,
+    )
 
     cases = yaml.safe_load((ROOT / "evals" / "golden.yaml").read_text())
     if args.ids:
@@ -144,25 +149,32 @@ async def main() -> None:
             if cache_file.exists() and not args.no_cache:
                 run = json.loads(cache_file.read_text())
             else:
-                run = await run_case(llm, model, case)
-                cache_file.write_text(json.dumps(run, ensure_ascii=False, indent=1))
+                try:
+                    run = await run_case(llm, model, case)
+                except Exception as e:  # e.g. a free-tier request limit: score as failed, do not cache
+                    run = {"answer": "", "calls": [], "usage": {}, "latency_s": None, "error": str(e)[:300]}
+                else:
+                    cache_file.write_text(json.dumps(run, ensure_ascii=False, indent=1))
             score = score_case(case, run["answer"], run["calls"])
             rows.append({"id": case["id"], "kind": case["kind"], "lang": case["lang"], **score, **run})
             mark = "PASS" if score["pass"] else "FAIL"
-            print(f"{mark} {case['id']:<28} {score['checks']}")
+            err = f"  ERROR {run['error'][:80]}" if run.get("error") else ""
+            print(f"{mark} {case['id']:<28} {score['checks']}{err}", flush=True)
 
     passed = sum(r["pass"] for r in rows)
+    errors = sum(1 for r in rows if r.get("error"))
     out = {
         "model": args.model,
         "fixtures": fx,
         "run_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "passed": passed,
         "total": len(rows),
+        "errors": errors,
         "cases": rows,
     }
     name = f"{datetime.now(UTC):%Y-%m-%d}-{args.model.replace('/', '_').replace(':', '_')}.json"
     (RESULTS / name).write_text(json.dumps(out, ensure_ascii=False, indent=1))
-    print(f"\n{args.model}: {passed}/{len(rows)} passed  ->  evals/results/{name}")
+    print(f"\n{args.model}: {passed}/{len(rows)} passed, {errors} errors  ->  evals/results/{name}")
 
 
 if __name__ == "__main__":

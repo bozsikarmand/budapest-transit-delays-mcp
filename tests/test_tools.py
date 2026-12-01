@@ -78,8 +78,12 @@ async def test_network_overview_shape() -> None:
 async def test_live_vehicles_counts_and_filter() -> None:
     allv = await call("get_live_vehicles", {"limit": 200})
     assert (
-        allv["total_vehicles"] == sum(r["vehicles"] for r in allv["by_line"]) + allv["vehicles_without_line"]
+        allv["total_vehicles"]
+        == sum(r["vehicles"] for r in allv["by_line"])
+        + allv["vehicles_on_unlisted_lines"]
+        + allv["vehicles_without_line"]
     )
+    assert allv["lines_total"] == len(allv["by_line"]) + allv["lines_not_listed"]
     assert all(r["route_id"] for r in allv["by_line"])
     line = allv["by_line"][0]
     one = await call("get_live_vehicles", {"route": line["route_id"]})

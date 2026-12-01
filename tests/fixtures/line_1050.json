@@ -1,0 +1,12836 @@
+{
+ "route": "1050",
+ "hours": [
+  {
+   "day": "2026-12-01",
+   "hour": 9,
+   "n": 299,
+   "avg": 63,
+   "med": 86,
+   "p90": 439,
+   "max": 439,
+   "late": 5,
+   "veh": 365,
+   "res_n": 142,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 15529,
+     "n": 41,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 14329,
+     "n": 41,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02560",
+     "sum": 12652,
+     "n": 40,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02413",
+     "sum": 11840,
+     "n": 40,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F00047",
+     "sum": 11751,
+     "n": 40,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 11709,
+     "n": 40,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F02294",
+     "sum": 11684,
+     "n": 52,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02557",
+     "sum": 11522,
+     "n": 39,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F00016",
+     "sum": 11506,
+     "n": 38,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 11389,
+     "n": 41,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 11280,
+     "n": 39,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "008238",
+     "sum": 10678,
+     "n": 35,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 10392,
+     "n": 39,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02422",
+     "sum": 10250,
+     "n": 36,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F00095",
+     "sum": 10190,
+     "n": 38,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00981",
+     "sum": 9566,
+     "n": 33,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F02670",
+     "sum": 9376,
+     "n": 40,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F00097",
+     "sum": 9358,
+     "n": 37,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02592",
+     "sum": 9281,
+     "n": 40,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F01098",
+     "sum": 8758,
+     "n": 38,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F00087",
+     "sum": 8556,
+     "n": 34,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F02626",
+     "sum": 8526,
+     "n": 38,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "011732",
+     "sum": 8187,
+     "n": 31,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F01059",
+     "sum": 8140,
+     "n": 38,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F01077",
+     "sum": 7428,
+     "n": 32,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 7323,
+     "n": 34,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01051",
+     "sum": 6136,
+     "n": 31,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 5539,
+     "n": 25,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F00945",
+     "sum": 5321,
+     "n": 20,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F01089",
+     "sum": 5267,
+     "n": 25,
+     "name": "Oktogon M"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "hour": 8,
+   "n": 294,
+   "avg": 46,
+   "med": 86,
+   "p90": 439,
+   "max": 439,
+   "late": 7,
+   "veh": 318,
+   "res_n": 138,
+   "stops": [
+    {
+     "stop": "F02294",
+     "sum": 13951,
+     "n": 50,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F00016",
+     "sum": 13550,
+     "n": 45,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02413",
+     "sum": 12826,
+     "n": 45,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 12108,
+     "n": 43,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F02422",
+     "sum": 10618,
+     "n": 41,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F00047",
+     "sum": 10364,
+     "n": 34,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00095",
+     "sum": 10333,
+     "n": 35,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F01077",
+     "sum": 10324,
+     "n": 38,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F00981",
+     "sum": 10306,
+     "n": 36,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "008238",
+     "sum": 10195,
+     "n": 34,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00097",
+     "sum": 9061,
+     "n": 33,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "011732",
+     "sum": 8887,
+     "n": 32,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 8332,
+     "n": 31,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F00945",
+     "sum": 7734,
+     "n": 30,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00087",
+     "sum": 6748,
+     "n": 25,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F02595",
+     "sum": 6313,
+     "n": 23,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02586",
+     "sum": 4266,
+     "n": 16,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02537",
+     "sum": 3683,
+     "n": 7,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02629",
+     "sum": 3237,
+     "n": 15,
+     "name": "Vágány utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02540",
+     "sum": 3018,
+     "n": 7,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02560",
+     "sum": 2801,
+     "n": 9,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F01055",
+     "sum": 2729,
+     "n": 13,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F02675",
+     "sum": 2568,
+     "n": 14,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 2531,
+     "n": 9,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 2511,
+     "n": 9,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02559",
+     "sum": 2215,
+     "n": 15,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F01099",
+     "sum": 2073,
+     "n": 11,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F02588",
+     "sum": 1807,
+     "n": 7,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F00048",
+     "sum": 1805,
+     "n": 7,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00096",
+     "sum": 1800,
+     "n": 5,
+     "name": "Győri út"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "hour": 7,
+   "n": 311,
+   "avg": 63,
+   "med": 26,
+   "p90": 902,
+   "max": 902,
+   "late": 17,
+   "veh": 470,
+   "res_n": 144,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 23838,
+     "n": 27,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 18191,
+     "n": 27,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F00096",
+     "sum": 16506,
+     "n": 29,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F02560",
+     "sum": 16418,
+     "n": 27,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F00098",
+     "sum": 15951,
+     "n": 29,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 15923,
+     "n": 26,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F00013",
+     "sum": 15071,
+     "n": 26,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00048",
+     "sum": 14741,
+     "n": 25,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00083",
+     "sum": 14735,
+     "n": 25,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F00979",
+     "sum": 14277,
+     "n": 24,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "008218",
+     "sum": 14148,
+     "n": 24,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02294",
+     "sum": 11511,
+     "n": 22,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02415",
+     "sum": 9569,
+     "n": 15,
+     "name": "Márvány utca"
+    },
+    {
+     "stop": "F02305",
+     "sum": 9299,
+     "n": 13,
+     "name": "Kiss János altábornagy utca"
+    },
+    {
+     "stop": "F02309",
+     "sum": 9020,
+     "n": 10,
+     "name": "Nagy Jenő utca"
+    },
+    {
+     "stop": "F02595",
+     "sum": 6582,
+     "n": 22,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "038717",
+     "sum": 5147,
+     "n": 14,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F02586",
+     "sum": 4764,
+     "n": 17,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02629",
+     "sum": 4658,
+     "n": 19,
+     "name": "Vágány utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F01099",
+     "sum": 4563,
+     "n": 20,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01055",
+     "sum": 4424,
+     "n": 19,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 4152,
+     "n": 17,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01077",
+     "sum": 4045,
+     "n": 16,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01094",
+     "sum": 3726,
+     "n": 16,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F00944",
+     "sum": 3430,
+     "n": 6,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F01078",
+     "sum": 3430,
+     "n": 6,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01089",
+     "sum": 3430,
+     "n": 6,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "007979",
+     "sum": 3416,
+     "n": 12,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F02675",
+     "sum": 3187,
+     "n": 15,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F01057",
+     "sum": 3098,
+     "n": 15,
+     "name": "Vágány utca / Dózsa György út"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "hour": 6,
+   "n": 334,
+   "avg": 42,
+   "med": 8,
+   "p90": 902,
+   "max": 902,
+   "late": 12,
+   "veh": 510,
+   "res_n": 138,
+   "stops": [
+    {
+     "stop": "F00096",
+     "sum": 11567,
+     "n": 24,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00098",
+     "sum": 10860,
+     "n": 22,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02537",
+     "sum": 9839,
+     "n": 17,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 9667,
+     "n": 18,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "038717",
+     "sum": 9398,
+     "n": 20,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F02560",
+     "sum": 9202,
+     "n": 18,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F00048",
+     "sum": 9193,
+     "n": 20,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F02557",
+     "sum": 9028,
+     "n": 18,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F00979",
+     "sum": 8601,
+     "n": 19,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F00013",
+     "sum": 8408,
+     "n": 19,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00083",
+     "sum": 8311,
+     "n": 18,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "008218",
+     "sum": 7772,
+     "n": 18,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 6424,
+     "n": 14,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F00944",
+     "sum": 4625,
+     "n": 9,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F02588",
+     "sum": 4078,
+     "n": 6,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F01097",
+     "sum": 3952,
+     "n": 8,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02294",
+     "sum": 3908,
+     "n": 13,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02592",
+     "sum": 3851,
+     "n": 6,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02415",
+     "sum": 3563,
+     "n": 10,
+     "name": "Márvány utca"
+    },
+    {
+     "stop": "F02309",
+     "sum": 3477,
+     "n": 9,
+     "name": "Nagy Jenő utca"
+    },
+    {
+     "stop": "F02676",
+     "sum": 3385,
+     "n": 5,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F01051",
+     "sum": 3096,
+     "n": 6,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01098",
+     "sum": 3096,
+     "n": 6,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 2996,
+     "n": 15,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01078",
+     "sum": 2914,
+     "n": 7,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01089",
+     "sum": 2914,
+     "n": 7,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "007979",
+     "sum": 2746,
+     "n": 14,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F02290",
+     "sum": 2726,
+     "n": 11,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F01077",
+     "sum": 2666,
+     "n": 14,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 2618,
+     "n": 4,
+     "name": "Hun utca"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "hour": 5,
+   "n": 242,
+   "avg": 37,
+   "med": 24,
+   "p90": 396,
+   "max": 396,
+   "late": 5,
+   "veh": 348,
+   "res_n": 65,
+   "stops": [
+    {
+     "stop": "F02294",
+     "sum": 7482,
+     "n": 30,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02413",
+     "sum": 6742,
+     "n": 30,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 5624,
+     "n": 26,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F02422",
+     "sum": 5621,
+     "n": 26,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F00016",
+     "sum": 5551,
+     "n": 28,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F01088",
+     "sum": 5287,
+     "n": 29,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01077",
+     "sum": 5171,
+     "n": 29,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F00095",
+     "sum": 5089,
+     "n": 28,
+     "name": "Győri út"
+    },
+    {
+     "stop": "008238",
+     "sum": 4853,
+     "n": 29,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00097",
+     "sum": 4681,
+     "n": 26,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00047",
+     "sum": 4165,
+     "n": 26,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00087",
+     "sum": 4161,
+     "n": 22,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "011732",
+     "sum": 4019,
+     "n": 24,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F02537",
+     "sum": 3136,
+     "n": 7,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 2952,
+     "n": 7,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02676",
+     "sum": 2943,
+     "n": 7,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02560",
+     "sum": 2928,
+     "n": 7,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F00981",
+     "sum": 2913,
+     "n": 18,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F02588",
+     "sum": 2898,
+     "n": 7,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 2843,
+     "n": 7,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 2793,
+     "n": 7,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F01055",
+     "sum": 2536,
+     "n": 15,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F02592",
+     "sum": 2508,
+     "n": 7,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F00048",
+     "sum": 2456,
+     "n": 8,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00013",
+     "sum": 2375,
+     "n": 7,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00098",
+     "sum": 2329,
+     "n": 7,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02586",
+     "sum": 1900,
+     "n": 13,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F00096",
+     "sum": 1842,
+     "n": 5,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F01099",
+     "sum": 1831,
+     "n": 10,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "007979",
+     "sum": 1781,
+     "n": 11,
+     "name": "Vörösmarty utca M"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "hour": 4,
+   "n": 375,
+   "avg": 31,
+   "med": 0,
+   "p90": 406,
+   "max": 406,
+   "late": 7,
+   "veh": 472,
+   "res_n": 100,
+   "stops": [
+    {
+     "stop": "F01088",
+     "sum": 10101,
+     "n": 52,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01077",
+     "sum": 10090,
+     "n": 52,
+     "name": "Opera M"
+    },
+    {
+     "stop": "007979",
+     "sum": 9178,
+     "n": 51,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F01094",
+     "sum": 8840,
+     "n": 52,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01099",
+     "sum": 8520,
+     "n": 43,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01055",
+     "sum": 7559,
+     "n": 40,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F00047",
+     "sum": 6362,
+     "n": 42,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00981",
+     "sum": 6303,
+     "n": 46,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "011732",
+     "sum": 6258,
+     "n": 46,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "008238",
+     "sum": 6256,
+     "n": 43,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00095",
+     "sum": 5272,
+     "n": 25,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00016",
+     "sum": 5221,
+     "n": 23,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00945",
+     "sum": 5181,
+     "n": 37,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00097",
+     "sum": 4891,
+     "n": 24,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02586",
+     "sum": 3919,
+     "n": 32,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02413",
+     "sum": 3904,
+     "n": 17,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F02294",
+     "sum": 3688,
+     "n": 15,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F00087",
+     "sum": 3639,
+     "n": 16,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F02422",
+     "sum": 3359,
+     "n": 15,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F02290",
+     "sum": 3334,
+     "n": 15,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F01057",
+     "sum": 3317,
+     "n": 27,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02595",
+     "sum": 2950,
+     "n": 28,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02675",
+     "sum": 2855,
+     "n": 27,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F00013",
+     "sum": 2759,
+     "n": 7,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00096",
+     "sum": 2743,
+     "n": 7,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00098",
+     "sum": 2739,
+     "n": 7,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00048",
+     "sum": 2723,
+     "n": 7,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "008218",
+     "sum": 2628,
+     "n": 7,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00979",
+     "sum": 2619,
+     "n": 7,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "038717",
+     "sum": 2614,
+     "n": 7,
+     "name": "Deák Ferenc tér M"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "hour": 3,
+   "n": 298,
+   "avg": 7,
+   "med": 0,
+   "p90": 162,
+   "max": 162,
+   "late": 0,
+   "veh": 94,
+   "res_n": 133,
+   "stops": [
+    {
+     "stop": "F01099",
+     "sum": 2409,
+     "n": 18,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 2374,
+     "n": 18,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "007979",
+     "sum": 2311,
+     "n": 18,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F01094",
+     "sum": 2223,
+     "n": 18,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01077",
+     "sum": 2218,
+     "n": 16,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01055",
+     "sum": 2091,
+     "n": 17,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F00945",
+     "sum": 1564,
+     "n": 14,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00981",
+     "sum": 1416,
+     "n": 13,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "011732",
+     "sum": 1409,
+     "n": 13,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "008238",
+     "sum": 1396,
+     "n": 12,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02586",
+     "sum": 1102,
+     "n": 11,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F01057",
+     "sum": 1097,
+     "n": 11,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02595",
+     "sum": 1060,
+     "n": 11,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02675",
+     "sum": 1044,
+     "n": 11,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F00047",
+     "sum": 1034,
+     "n": 8,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F02629",
+     "sum": 966,
+     "n": 10,
+     "name": "Vágány utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F00016",
+     "sum": 941,
+     "n": 7,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00087",
+     "sum": 941,
+     "n": 7,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F00095",
+     "sum": 941,
+     "n": 7,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00097",
+     "sum": 941,
+     "n": 7,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02552",
+     "sum": 431,
+     "n": 5,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02558",
+     "sum": 391,
+     "n": 5,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02534",
+     "sum": 374,
+     "n": 4,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02413",
+     "sum": 287,
+     "n": 2,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F02541",
+     "sum": 244,
+     "n": 3,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02559",
+     "sum": 241,
+     "n": 3,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02422",
+     "sum": 125,
+     "n": 1,
+     "name": "Agárdi út"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "hour": 2,
+   "n": 71,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 0,
+   "res_n": 55,
+   "stops": []
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 23,
+   "n": 206,
+   "avg": -28,
+   "med": 0,
+   "p90": 177,
+   "max": 177,
+   "late": 0,
+   "veh": 45,
+   "res_n": 152,
+   "stops": [
+    {
+     "stop": "F01097",
+     "sum": 1998,
+     "n": 9,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01098",
+     "sum": 1971,
+     "n": 9,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "007980",
+     "sum": 1926,
+     "n": 9,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F02560",
+     "sum": 1917,
+     "n": 9,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F01078",
+     "sum": 1881,
+     "n": 9,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 1836,
+     "n": 9,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F02676",
+     "sum": 1782,
+     "n": 9,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 1746,
+     "n": 9,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 1737,
+     "n": 9,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02537",
+     "sum": 1683,
+     "n": 9,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F01051",
+     "sum": 1665,
+     "n": 9,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 1620,
+     "n": 9,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F02540",
+     "sum": 1602,
+     "n": 9,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02626",
+     "sum": 1602,
+     "n": 9,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F02557",
+     "sum": 1593,
+     "n": 9,
+     "name": "Násznagy utca"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 22,
+   "n": 1002,
+   "avg": 18,
+   "med": 0,
+   "p90": 266,
+   "max": 266,
+   "late": 0,
+   "veh": 288,
+   "res_n": 622,
+   "stops": [
+    {
+     "stop": "F02670",
+     "sum": 29948,
+     "n": 97,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F02560",
+     "sum": 29856,
+     "n": 97,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 29382,
+     "n": 97,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 28818,
+     "n": 97,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 28436,
+     "n": 97,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 27623,
+     "n": 97,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02626",
+     "sum": 27054,
+     "n": 97,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F01098",
+     "sum": 26789,
+     "n": 97,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 25730,
+     "n": 97,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02537",
+     "sum": 25319,
+     "n": 97,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 24354,
+     "n": 97,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01051",
+     "sum": 24149,
+     "n": 97,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01078",
+     "sum": 22952,
+     "n": 97,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01059",
+     "sum": 22912,
+     "n": 94,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02592",
+     "sum": 22889,
+     "n": 94,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "007980",
+     "sum": 642,
+     "n": 3,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 540,
+     "n": 3,
+     "name": "József nádor tér"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 21,
+   "n": 1170,
+   "avg": 10,
+   "med": 0,
+   "p90": 266,
+   "max": 266,
+   "late": 0,
+   "veh": 395,
+   "res_n": 822,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 26442,
+     "n": 40,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02588",
+     "sum": 11007,
+     "n": 45,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 10964,
+     "n": 44,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02560",
+     "sum": 10714,
+     "n": 42,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 10697,
+     "n": 44,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 10576,
+     "n": 43,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02540",
+     "sum": 9965,
+     "n": 41,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02670",
+     "sum": 7893,
+     "n": 28,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F01098",
+     "sum": 7749,
+     "n": 30,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F02626",
+     "sum": 7666,
+     "n": 28,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F02592",
+     "sum": 7479,
+     "n": 28,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F01051",
+     "sum": 7458,
+     "n": 30,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01059",
+     "sum": 7431,
+     "n": 30,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F01097",
+     "sum": 7111,
+     "n": 30,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01078",
+     "sum": 6689,
+     "n": 28,
+     "name": "Opera M"
+    },
+    {
+     "stop": "038717",
+     "sum": 5538,
+     "n": 30,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00048",
+     "sum": 5191,
+     "n": 27,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00944",
+     "sum": 4758,
+     "n": 27,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 4577,
+     "n": 26,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "008218",
+     "sum": 4395,
+     "n": 25,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00098",
+     "sum": 3903,
+     "n": 22,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00096",
+     "sum": 3636,
+     "n": 22,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00083",
+     "sum": 3455,
+     "n": 22,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "007980",
+     "sum": 2194,
+     "n": 10,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F01089",
+     "sum": 1697,
+     "n": 8,
+     "name": "Oktogon M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 20,
+   "n": 1213,
+   "avg": 12,
+   "med": 0,
+   "p90": 225,
+   "max": 225,
+   "late": 0,
+   "veh": 461,
+   "res_n": 808,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 52311,
+     "n": 91,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02560",
+     "sum": 26596,
+     "n": 91,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02540",
+     "sum": 25734,
+     "n": 91,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02557",
+     "sum": 25088,
+     "n": 91,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 24757,
+     "n": 91,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02676",
+     "sum": 23809,
+     "n": 91,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 21276,
+     "n": 91,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02670",
+     "sum": 14670,
+     "n": 85,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F01059",
+     "sum": 14590,
+     "n": 85,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02626",
+     "sum": 14300,
+     "n": 85,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F02592",
+     "sum": 13300,
+     "n": 85,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "038717",
+     "sum": 12746,
+     "n": 91,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 12346,
+     "n": 91,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F01098",
+     "sum": 7230,
+     "n": 45,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 6750,
+     "n": 45,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F00048",
+     "sum": 6150,
+     "n": 46,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00098",
+     "sum": 5964,
+     "n": 46,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00944",
+     "sum": 1008,
+     "n": 6,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "008218",
+     "sum": 960,
+     "n": 6,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00096",
+     "sum": 954,
+     "n": 6,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00083",
+     "sum": 888,
+     "n": 6,
+     "name": "Krisztina tér"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 19,
+   "n": 1121,
+   "avg": 21,
+   "med": 0,
+   "p90": 225,
+   "max": 225,
+   "late": 0,
+   "veh": 321,
+   "res_n": 681,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 44263,
+     "n": 124,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02560",
+     "sum": 39293,
+     "n": 124,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02540",
+     "sum": 37799,
+     "n": 124,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02551",
+     "sum": 37319,
+     "n": 124,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 37198,
+     "n": 124,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02676",
+     "sum": 34064,
+     "n": 124,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 30350,
+     "n": 124,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02670",
+     "sum": 25198,
+     "n": 124,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F01059",
+     "sum": 24220,
+     "n": 124,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02626",
+     "sum": 23883,
+     "n": 124,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F02592",
+     "sum": 23151,
+     "n": 124,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F01098",
+     "sum": 22113,
+     "n": 124,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "038717",
+     "sum": 21006,
+     "n": 121,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 16276,
+     "n": 103,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F01051",
+     "sum": 9421,
+     "n": 56,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 8970,
+     "n": 59,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02294",
+     "sum": 3654,
+     "n": 18,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F00016",
+     "sum": 2436,
+     "n": 6,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00944",
+     "sum": 872,
+     "n": 6,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F01089",
+     "sum": 477,
+     "n": 3,
+     "name": "Oktogon M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 18,
+   "n": 753,
+   "avg": 22,
+   "med": 0,
+   "p90": 170,
+   "max": 225,
+   "late": 0,
+   "veh": 209,
+   "res_n": 349,
+   "stops": [
+    {
+     "stop": "F02294",
+     "sum": 21289,
+     "n": 99,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F00016",
+     "sum": 14552,
+     "n": 47,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02537",
+     "sum": 12439,
+     "n": 40,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02560",
+     "sum": 11971,
+     "n": 40,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 11665,
+     "n": 41,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02540",
+     "sum": 11477,
+     "n": 40,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02557",
+     "sum": 11465,
+     "n": 41,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02676",
+     "sum": 10605,
+     "n": 41,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 8351,
+     "n": 34,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02670",
+     "sum": 7770,
+     "n": 34,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "038717",
+     "sum": 7391,
+     "n": 34,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00047",
+     "sum": 7348,
+     "n": 32,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00095",
+     "sum": 7233,
+     "n": 32,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F02413",
+     "sum": 6825,
+     "n": 30,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "008238",
+     "sum": 6546,
+     "n": 31,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F01098",
+     "sum": 6332,
+     "n": 30,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F02290",
+     "sum": 6240,
+     "n": 30,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F00981",
+     "sum": 6150,
+     "n": 30,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F00097",
+     "sum": 6120,
+     "n": 30,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02592",
+     "sum": 5902,
+     "n": 28,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F00087",
+     "sum": 4692,
+     "n": 24,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F02422",
+     "sum": 4188,
+     "n": 24,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F01059",
+     "sum": 4069,
+     "n": 18,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02626",
+     "sum": 3621,
+     "n": 16,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "011732",
+     "sum": 3216,
+     "n": 24,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 3080,
+     "n": 16,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F02595",
+     "sum": 2673,
+     "n": 22,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F01077",
+     "sum": 2574,
+     "n": 22,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 2519,
+     "n": 22,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01051",
+     "sum": 2287,
+     "n": 12,
+     "name": "Hősök tere M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 17,
+   "n": 700,
+   "avg": 12,
+   "med": 1,
+   "p90": 138,
+   "max": 158,
+   "late": 0,
+   "veh": 214,
+   "res_n": 317,
+   "stops": [
+    {
+     "stop": "F02294",
+     "sum": 18111,
+     "n": 71,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 10431,
+     "n": 61,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F00016",
+     "sum": 10046,
+     "n": 61,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02413",
+     "sum": 10033,
+     "n": 61,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F00047",
+     "sum": 9531,
+     "n": 61,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00095",
+     "sum": 9400,
+     "n": 61,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F02422",
+     "sum": 8904,
+     "n": 61,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "008238",
+     "sum": 8628,
+     "n": 61,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00097",
+     "sum": 8468,
+     "n": 61,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00087",
+     "sum": 8002,
+     "n": 61,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F00981",
+     "sum": 6153,
+     "n": 42,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F01077",
+     "sum": 6120,
+     "n": 61,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 5854,
+     "n": 61,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F02595",
+     "sum": 3999,
+     "n": 36,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "011732",
+     "sum": 3167,
+     "n": 25,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "007979",
+     "sum": 3051,
+     "n": 36,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F01094",
+     "sum": 2225,
+     "n": 27,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01099",
+     "sum": 835,
+     "n": 10,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F02629",
+     "sum": 482,
+     "n": 7,
+     "name": "Vágány utca / Róbert Károly körút"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 16,
+   "n": 790,
+   "avg": 6,
+   "med": 0,
+   "p90": 333,
+   "max": 333,
+   "late": 4,
+   "veh": 258,
+   "res_n": 479,
+   "stops": [
+    {
+     "stop": "F02294",
+     "sum": 9576,
+     "n": 31,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 5140,
+     "n": 29,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F02413",
+     "sum": 4695,
+     "n": 29,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F00016",
+     "sum": 4642,
+     "n": 29,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00095",
+     "sum": 4609,
+     "n": 29,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F02422",
+     "sum": 4600,
+     "n": 29,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F00047",
+     "sum": 4512,
+     "n": 29,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "008238",
+     "sum": 4028,
+     "n": 29,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00097",
+     "sum": 3979,
+     "n": 29,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00087",
+     "sum": 3420,
+     "n": 29,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F01077",
+     "sum": 2313,
+     "n": 28,
+     "name": "Opera M"
+    },
+    {
+     "stop": "007979",
+     "sum": 1994,
+     "n": 27,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 1994,
+     "n": 27,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F02629",
+     "sum": 1946,
+     "n": 27,
+     "name": "Vágány utca / Róbert Károly körút"
+    },
+    {
+     "stop": "038717",
+     "sum": 1678,
+     "n": 5,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F02415",
+     "sum": 1622,
+     "n": 6,
+     "name": "Márvány utca"
+    },
+    {
+     "stop": "F00981",
+     "sum": 1621,
+     "n": 21,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F00979",
+     "sum": 1607,
+     "n": 5,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F00944",
+     "sum": 1576,
+     "n": 4,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00048",
+     "sum": 1492,
+     "n": 4,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00013",
+     "sum": 1441,
+     "n": 5,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02305",
+     "sum": 1439,
+     "n": 5,
+     "name": "Kiss János altábornagy utca"
+    },
+    {
+     "stop": "008218",
+     "sum": 1432,
+     "n": 4,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F01089",
+     "sum": 1424,
+     "n": 4,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F02557",
+     "sum": 1388,
+     "n": 4,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F01098",
+     "sum": 1372,
+     "n": 4,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 1372,
+     "n": 4,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F01097",
+     "sum": 1368,
+     "n": 4,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02551",
+     "sum": 1356,
+     "n": 4,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 1340,
+     "n": 4,
+     "name": "Béke tér"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 15,
+   "n": 666,
+   "avg": 20,
+   "med": 0,
+   "p90": 370,
+   "max": 370,
+   "late": 37,
+   "veh": 207,
+   "res_n": 495,
+   "stops": [
+    {
+     "stop": "F02557",
+     "sum": 14567,
+     "n": 37,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "038717",
+     "sum": 14290,
+     "n": 37,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F02551",
+     "sum": 14271,
+     "n": 37,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F00944",
+     "sum": 14206,
+     "n": 37,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F02588",
+     "sum": 13931,
+     "n": 37,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02540",
+     "sum": 13855,
+     "n": 37,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F00979",
+     "sum": 13844,
+     "n": 37,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F01098",
+     "sum": 13435,
+     "n": 37,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 13122,
+     "n": 37,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02537",
+     "sum": 9552,
+     "n": 24,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02560",
+     "sum": 9396,
+     "n": 24,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 9192,
+     "n": 24,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02670",
+     "sum": 9108,
+     "n": 24,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F01059",
+     "sum": 8772,
+     "n": 24,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02626",
+     "sum": 8688,
+     "n": 24,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F00048",
+     "sum": 4849,
+     "n": 13,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "008218",
+     "sum": 4654,
+     "n": 13,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02415",
+     "sum": 4641,
+     "n": 13,
+     "name": "Márvány utca"
+    },
+    {
+     "stop": "F01089",
+     "sum": 4628,
+     "n": 13,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F02305",
+     "sum": 4407,
+     "n": 13,
+     "name": "Kiss János altábornagy utca"
+    },
+    {
+     "stop": "F00013",
+     "sum": 4329,
+     "n": 13,
+     "name": "Királyhágó utca"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 14,
+   "n": 760,
+   "avg": 35,
+   "med": 333,
+   "p90": 370,
+   "max": 370,
+   "late": 66,
+   "veh": 280,
+   "res_n": 617,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 37082,
+     "n": 88,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "038717",
+     "sum": 28776,
+     "n": 88,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00944",
+     "sum": 28303,
+     "n": 88,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F02557",
+     "sum": 27994,
+     "n": 88,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 27691,
+     "n": 88,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F00979",
+     "sum": 27544,
+     "n": 88,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F02540",
+     "sum": 27484,
+     "n": 88,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02588",
+     "sum": 27066,
+     "n": 88,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F01098",
+     "sum": 26690,
+     "n": 88,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 25963,
+     "n": 88,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 23655,
+     "n": 79,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F02560",
+     "sum": 20211,
+     "n": 64,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F00048",
+     "sum": 18282,
+     "n": 66,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F01089",
+     "sum": 17634,
+     "n": 66,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F02676",
+     "sum": 17355,
+     "n": 55,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02626",
+     "sum": 10315,
+     "n": 31,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F01059",
+     "sum": 8041,
+     "n": 22,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "008218",
+     "sum": 6232,
+     "n": 24,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F01051",
+     "sum": 3060,
+     "n": 12,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01078",
+     "sum": 2981,
+     "n": 12,
+     "name": "Opera M"
+    },
+    {
+     "stop": "007980",
+     "sum": 2225,
+     "n": 9,
+     "name": "Vörösmarty utca M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 13,
+   "n": 696,
+   "avg": 44,
+   "med": 116,
+   "p90": 504,
+   "max": 504,
+   "late": 50,
+   "veh": 246,
+   "res_n": 508,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 55916,
+     "n": 120,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 31740,
+     "n": 120,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F00944",
+     "sum": 31584,
+     "n": 120,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F02588",
+     "sum": 31078,
+     "n": 117,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02557",
+     "sum": 31076,
+     "n": 120,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 30975,
+     "n": 120,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "038717",
+     "sum": 30826,
+     "n": 117,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F01098",
+     "sum": 30557,
+     "n": 120,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 23786,
+     "n": 101,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 21868,
+     "n": 87,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F02676",
+     "sum": 19872,
+     "n": 72,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02560",
+     "sum": 18711,
+     "n": 66,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F01051",
+     "sum": 17634,
+     "n": 66,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F02626",
+     "sum": 17573,
+     "n": 66,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F00979",
+     "sum": 17068,
+     "n": 70,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F02592",
+     "sum": 13910,
+     "n": 53,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F00048",
+     "sum": 11771,
+     "n": 54,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F01089",
+     "sum": 11601,
+     "n": 54,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "008218",
+     "sum": 9999,
+     "n": 48,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F01078",
+     "sum": 7770,
+     "n": 36,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F02415",
+     "sum": 6250,
+     "n": 33,
+     "name": "Márvány utca"
+    },
+    {
+     "stop": "F01059",
+     "sum": 5722,
+     "n": 22,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "007980",
+     "sum": 3719,
+     "n": 15,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F00098",
+     "sum": 595,
+     "n": 3,
+     "name": "Ág utca"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 12,
+   "n": 520,
+   "avg": 44,
+   "med": 52,
+   "p90": 504,
+   "max": 504,
+   "late": 27,
+   "veh": 169,
+   "res_n": 326,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 39086,
+     "n": 69,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 26547,
+     "n": 69,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02557",
+     "sum": 25488,
+     "n": 69,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 25337,
+     "n": 69,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 25102,
+     "n": 69,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02560",
+     "sum": 24626,
+     "n": 69,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 23661,
+     "n": 69,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F01098",
+     "sum": 22771,
+     "n": 69,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 21817,
+     "n": 69,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F02626",
+     "sum": 21272,
+     "n": 69,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F02592",
+     "sum": 21096,
+     "n": 69,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F01051",
+     "sum": 21078,
+     "n": 69,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 20900,
+     "n": 69,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F01059",
+     "sum": 20719,
+     "n": 69,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F00944",
+     "sum": 20380,
+     "n": 69,
+     "name": "Bajcsy-Zsilinszky út M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 11,
+   "n": 632,
+   "avg": 31,
+   "med": 18,
+   "p90": 524,
+   "max": 524,
+   "late": 8,
+   "veh": 211,
+   "res_n": 315,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 65326,
+     "n": 85,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 28969,
+     "n": 85,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02560",
+     "sum": 26034,
+     "n": 85,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 24299,
+     "n": 85,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 24243,
+     "n": 85,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 23013,
+     "n": 85,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 21968,
+     "n": 85,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F01098",
+     "sum": 20058,
+     "n": 85,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 19368,
+     "n": 85,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 18508,
+     "n": 85,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F01059",
+     "sum": 17829,
+     "n": 85,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02592",
+     "sum": 17822,
+     "n": 85,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02626",
+     "sum": 17634,
+     "n": 85,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "038717",
+     "sum": 16277,
+     "n": 79,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 12980,
+     "n": 66,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F01051",
+     "sum": 5194,
+     "n": 19,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "007980",
+     "sum": 1547,
+     "n": 4,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F00944",
+     "sum": 750,
+     "n": 2,
+     "name": "Bajcsy-Zsilinszky út M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 10,
+   "n": 778,
+   "avg": 29,
+   "med": 18,
+   "p90": 277,
+   "max": 287,
+   "late": 0,
+   "veh": 235,
+   "res_n": 345,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 100009,
+     "n": 121,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 34167,
+     "n": 121,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02560",
+     "sum": 29554,
+     "n": 121,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02551",
+     "sum": 28210,
+     "n": 121,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02557",
+     "sum": 27748,
+     "n": 121,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 26256,
+     "n": 121,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 24601,
+     "n": 121,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F00979",
+     "sum": 23427,
+     "n": 121,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "038717",
+     "sum": 23368,
+     "n": 121,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F01098",
+     "sum": 21796,
+     "n": 121,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01097",
+     "sum": 19009,
+     "n": 112,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 17217,
+     "n": 103,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F00944",
+     "sum": 15431,
+     "n": 88,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F02592",
+     "sum": 13339,
+     "n": 82,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F00048",
+     "sum": 12871,
+     "n": 78,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00098",
+     "sum": 6434,
+     "n": 39,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02626",
+     "sum": 4912,
+     "n": 31,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F01059",
+     "sum": 4704,
+     "n": 30,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F00083",
+     "sum": 2877,
+     "n": 18,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F00096",
+     "sum": 1494,
+     "n": 9,
+     "name": "Győri út"
+    },
+    {
+     "stop": "008218",
+     "sum": 1413,
+     "n": 9,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F01051",
+     "sum": 1022,
+     "n": 6,
+     "name": "Hősök tere M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 9,
+   "n": 819,
+   "avg": 34,
+   "med": 24,
+   "p90": 287,
+   "max": 287,
+   "late": 0,
+   "veh": 229,
+   "res_n": 359,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 44020,
+     "n": 99,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 25406,
+     "n": 101,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02560",
+     "sum": 19121,
+     "n": 89,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02557",
+     "sum": 17959,
+     "n": 89,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 17736,
+     "n": 89,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F00979",
+     "sum": 17301,
+     "n": 89,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "038717",
+     "sum": 17142,
+     "n": 92,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F02588",
+     "sum": 16595,
+     "n": 89,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F00098",
+     "sum": 16383,
+     "n": 89,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00048",
+     "sum": 15921,
+     "n": 89,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 15218,
+     "n": 89,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F00083",
+     "sum": 14861,
+     "n": 89,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F00096",
+     "sum": 14839,
+     "n": 89,
+     "name": "Győri út"
+    },
+    {
+     "stop": "008218",
+     "sum": 13200,
+     "n": 83,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00047",
+     "sum": 8671,
+     "n": 45,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F01098",
+     "sum": 8084,
+     "n": 51,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F00016",
+     "sum": 6883,
+     "n": 36,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02290",
+     "sum": 6570,
+     "n": 30,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F02294",
+     "sum": 6422,
+     "n": 52,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02422",
+     "sum": 6230,
+     "n": 30,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F02413",
+     "sum": 5880,
+     "n": 30,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "008238",
+     "sum": 5704,
+     "n": 30,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00981",
+     "sum": 5670,
+     "n": 30,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "011732",
+     "sum": 5600,
+     "n": 30,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00095",
+     "sum": 5594,
+     "n": 30,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F01088",
+     "sum": 5520,
+     "n": 30,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01077",
+     "sum": 5420,
+     "n": 30,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F00945",
+     "sum": 4842,
+     "n": 27,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00944",
+     "sum": 3613,
+     "n": 23,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00087",
+     "sum": 2963,
+     "n": 18,
+     "name": "Krisztina tér"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 8,
+   "n": 390,
+   "avg": 31,
+   "med": 30,
+   "p90": 205,
+   "max": 314,
+   "late": 3,
+   "veh": 117,
+   "res_n": 174,
+   "stops": [
+    {
+     "stop": "F00047",
+     "sum": 8728,
+     "n": 39,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F02294",
+     "sum": 8678,
+     "n": 63,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "008238",
+     "sum": 8264,
+     "n": 39,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 8165,
+     "n": 35,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F00981",
+     "sum": 7908,
+     "n": 39,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "011732",
+     "sum": 7875,
+     "n": 39,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F02422",
+     "sum": 7845,
+     "n": 35,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F00945",
+     "sum": 7553,
+     "n": 39,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00095",
+     "sum": 7547,
+     "n": 37,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F02413",
+     "sum": 7529,
+     "n": 35,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F00016",
+     "sum": 7527,
+     "n": 35,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F01077",
+     "sum": 7072,
+     "n": 37,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 6607,
+     "n": 35,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F00087",
+     "sum": 5273,
+     "n": 29,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F00097",
+     "sum": 5008,
+     "n": 27,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02537",
+     "sum": 2541,
+     "n": 12,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02540",
+     "sum": 1934,
+     "n": 8,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F00098",
+     "sum": 872,
+     "n": 4,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02595",
+     "sum": 678,
+     "n": 4,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02675",
+     "sum": 640,
+     "n": 4,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02586",
+     "sum": 636,
+     "n": 4,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02560",
+     "sum": 438,
+     "n": 2,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "007979",
+     "sum": 298,
+     "n": 2,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F01055",
+     "sum": 271,
+     "n": 2,
+     "name": "Hősök tere M"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 7,
+   "n": 681,
+   "avg": 21,
+   "med": 19,
+   "p90": 136,
+   "max": 207,
+   "late": 0,
+   "veh": 245,
+   "res_n": 273,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 18874,
+     "n": 55,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02560",
+     "sum": 11698,
+     "n": 55,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02540",
+     "sum": 11601,
+     "n": 55,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02557",
+     "sum": 11177,
+     "n": 54,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 11085,
+     "n": 55,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02588",
+     "sum": 9493,
+     "n": 54,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 8009,
+     "n": 48,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F01077",
+     "sum": 7929,
+     "n": 46,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 7014,
+     "n": 45,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F00096",
+     "sum": 4821,
+     "n": 43,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00048",
+     "sum": 4588,
+     "n": 44,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F00098",
+     "sum": 4489,
+     "n": 41,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F02670",
+     "sum": 4186,
+     "n": 39,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F02294",
+     "sum": 4149,
+     "n": 48,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F02592",
+     "sum": 4022,
+     "n": 39,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "008238",
+     "sum": 3620,
+     "n": 26,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 3569,
+     "n": 23,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F00083",
+     "sum": 3504,
+     "n": 35,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F02413",
+     "sum": 3252,
+     "n": 24,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F02422",
+     "sum": 2987,
+     "n": 22,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F00016",
+     "sum": 2149,
+     "n": 16,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02595",
+     "sum": 2111,
+     "n": 15,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F00047",
+     "sum": 2078,
+     "n": 15,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F02675",
+     "sum": 2018,
+     "n": 15,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F00981",
+     "sum": 1774,
+     "n": 13,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "011732",
+     "sum": 1756,
+     "n": 13,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00095",
+     "sum": 1612,
+     "n": 12,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F02586",
+     "sum": 1523,
+     "n": 11,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02626",
+     "sum": 1124,
+     "n": 12,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F00087",
+     "sum": 687,
+     "n": 4,
+     "name": "Krisztina tér"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 6,
+   "n": 1198,
+   "avg": 22,
+   "med": 11,
+   "p90": 126,
+   "max": 169,
+   "late": 0,
+   "veh": 388,
+   "res_n": 401,
+   "stops": [
+    {
+     "stop": "F02537",
+     "sum": 91961,
+     "n": 123,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F02557",
+     "sum": 30152,
+     "n": 123,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 29503,
+     "n": 123,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02560",
+     "sum": 28694,
+     "n": 123,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02540",
+     "sum": 27446,
+     "n": 123,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F02588",
+     "sum": 25586,
+     "n": 123,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02676",
+     "sum": 25038,
+     "n": 123,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02592",
+     "sum": 16184,
+     "n": 121,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F01077",
+     "sum": 13244,
+     "n": 70,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F02670",
+     "sum": 12956,
+     "n": 106,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F00048",
+     "sum": 11987,
+     "n": 106,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F01088",
+     "sum": 11777,
+     "n": 66,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F02626",
+     "sum": 10763,
+     "n": 98,
+     "name": "Lehel utca / Dózsa György út"
+    },
+    {
+     "stop": "F00981",
+     "sum": 10103,
+     "n": 64,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "011732",
+     "sum": 8108,
+     "n": 54,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "007979",
+     "sum": 3663,
+     "n": 22,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F00979",
+     "sum": 3376,
+     "n": 34,
+     "name": "József nádor tér"
+    },
+    {
+     "stop": "F00945",
+     "sum": 3218,
+     "n": 21,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "038717",
+     "sum": 2946,
+     "n": 29,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00016",
+     "sum": 2859,
+     "n": 19,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F00096",
+     "sum": 2641,
+     "n": 26,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F00083",
+     "sum": 1689,
+     "n": 17,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "008218",
+     "sum": 1672,
+     "n": 16,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00098",
+     "sum": 1385,
+     "n": 14,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "008238",
+     "sum": 1143,
+     "n": 8,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02413",
+     "sum": 424,
+     "n": 3,
+     "name": "Királyhágó tér"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 5,
+   "n": 1283,
+   "avg": 25,
+   "med": 21,
+   "p90": 141,
+   "max": 172,
+   "late": 0,
+   "veh": 417,
+   "res_n": 348,
+   "stops": [
+    {
+     "stop": "F02294",
+     "sum": 33356,
+     "n": 160,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F01088",
+     "sum": 20794,
+     "n": 134,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01077",
+     "sum": 20550,
+     "n": 134,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F00016",
+     "sum": 18929,
+     "n": 130,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "008238",
+     "sum": 17464,
+     "n": 120,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F02413",
+     "sum": 17019,
+     "n": 117,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F00981",
+     "sum": 13279,
+     "n": 99,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F02537",
+     "sum": 12427,
+     "n": 42,
+     "name": "Gyöngyösi utca M"
+    },
+    {
+     "stop": "F00095",
+     "sum": 12402,
+     "n": 89,
+     "name": "Győri út"
+    },
+    {
+     "stop": "011732",
+     "sum": 11485,
+     "n": 89,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00047",
+     "sum": 11038,
+     "n": 87,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F02557",
+     "sum": 10254,
+     "n": 45,
+     "name": "Násznagy utca"
+    },
+    {
+     "stop": "F02551",
+     "sum": 9812,
+     "n": 44,
+     "name": "Fiastyúk utca"
+    },
+    {
+     "stop": "F02560",
+     "sum": 9592,
+     "n": 44,
+     "name": "József Attila tér"
+    },
+    {
+     "stop": "F02290",
+     "sum": 9012,
+     "n": 68,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F02540",
+     "sum": 8917,
+     "n": 42,
+     "name": "Cziffra György park"
+    },
+    {
+     "stop": "F00945",
+     "sum": 8151,
+     "n": 64,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "F00097",
+     "sum": 8053,
+     "n": 65,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F01055",
+     "sum": 7799,
+     "n": 60,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F02676",
+     "sum": 7603,
+     "n": 38,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "007979",
+     "sum": 7583,
+     "n": 59,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F00087",
+     "sum": 7535,
+     "n": 58,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F02588",
+     "sum": 6506,
+     "n": 32,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02586",
+     "sum": 5949,
+     "n": 51,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F01099",
+     "sum": 4629,
+     "n": 37,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F01094",
+     "sum": 4200,
+     "n": 37,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F02422",
+     "sum": 3091,
+     "n": 24,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F02592",
+     "sum": 2946,
+     "n": 20,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02670",
+     "sum": 2332,
+     "n": 18,
+     "name": "Hun utca"
+    },
+    {
+     "stop": "F02595",
+     "sum": 1900,
+     "n": 15,
+     "name": "Lehel utca / Róbert Károly körút"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 4,
+   "n": 884,
+   "avg": 17,
+   "med": 0,
+   "p90": 128,
+   "max": 170,
+   "late": 0,
+   "veh": 334,
+   "res_n": 181,
+   "stops": [
+    {
+     "stop": "F02294",
+     "sum": 23027,
+     "n": 105,
+     "name": "Apor Vilmos tér"
+    },
+    {
+     "stop": "F01077",
+     "sum": 19166,
+     "n": 116,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 18820,
+     "n": 116,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "F01055",
+     "sum": 17049,
+     "n": 116,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "007979",
+     "sum": 16601,
+     "n": 116,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "008238",
+     "sum": 15927,
+     "n": 116,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F01099",
+     "sum": 15497,
+     "n": 116,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F00945",
+     "sum": 14789,
+     "n": 116,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "011732",
+     "sum": 14583,
+     "n": 116,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "F00981",
+     "sum": 14557,
+     "n": 116,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F00047",
+     "sum": 13313,
+     "n": 116,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F01094",
+     "sum": 12720,
+     "n": 110,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F00016",
+     "sum": 12540,
+     "n": 115,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02586",
+     "sum": 9727,
+     "n": 92,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F01057",
+     "sum": 8244,
+     "n": 81,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F02422",
+     "sum": 4691,
+     "n": 44,
+     "name": "Agárdi út"
+    },
+    {
+     "stop": "F02290",
+     "sum": 3085,
+     "n": 28,
+     "name": "Németvölgyi út"
+    },
+    {
+     "stop": "F02595",
+     "sum": 331,
+     "n": 4,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02629",
+     "sum": 87,
+     "n": 1,
+     "name": "Vágány utca / Róbert Károly körút"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 3,
+   "n": 539,
+   "avg": 5,
+   "med": 0,
+   "p90": 165,
+   "max": 172,
+   "late": 0,
+   "veh": 99,
+   "res_n": 265,
+   "stops": [
+    {
+     "stop": "F01077",
+     "sum": 3195,
+     "n": 19,
+     "name": "Opera M"
+    },
+    {
+     "stop": "F01055",
+     "sum": 3189,
+     "n": 19,
+     "name": "Hősök tere M"
+    },
+    {
+     "stop": "F01088",
+     "sum": 3167,
+     "n": 19,
+     "name": "Oktogon M"
+    },
+    {
+     "stop": "007979",
+     "sum": 3102,
+     "n": 19,
+     "name": "Vörösmarty utca M"
+    },
+    {
+     "stop": "F01099",
+     "sum": 2806,
+     "n": 18,
+     "name": "Bajza utca M"
+    },
+    {
+     "stop": "F00945",
+     "sum": 2509,
+     "n": 19,
+     "name": "Bajcsy-Zsilinszky út M"
+    },
+    {
+     "stop": "011732",
+     "sum": 2427,
+     "n": 19,
+     "name": "Deák Ferenc tér M"
+    },
+    {
+     "stop": "008238",
+     "sum": 2403,
+     "n": 19,
+     "name": "Széchenyi István tér"
+    },
+    {
+     "stop": "F00981",
+     "sum": 2379,
+     "n": 19,
+     "name": "Hild tér"
+    },
+    {
+     "stop": "F00047",
+     "sum": 2174,
+     "n": 17,
+     "name": "Clark Ádám tér"
+    },
+    {
+     "stop": "F01094",
+     "sum": 1970,
+     "n": 14,
+     "name": "Kodály körönd M"
+    },
+    {
+     "stop": "F00087",
+     "sum": 1916,
+     "n": 14,
+     "name": "Krisztina tér"
+    },
+    {
+     "stop": "F00097",
+     "sum": 1826,
+     "n": 13,
+     "name": "Ág utca"
+    },
+    {
+     "stop": "F00095",
+     "sum": 1717,
+     "n": 12,
+     "name": "Győri út"
+    },
+    {
+     "stop": "F01057",
+     "sum": 1305,
+     "n": 11,
+     "name": "Vágány utca / Dózsa György út"
+    },
+    {
+     "stop": "F00016",
+     "sum": 1250,
+     "n": 8,
+     "name": "Királyhágó utca"
+    },
+    {
+     "stop": "F02413",
+     "sum": 770,
+     "n": 5,
+     "name": "Királyhágó tér"
+    },
+    {
+     "stop": "F02586",
+     "sum": 762,
+     "n": 7,
+     "name": "Béke tér"
+    },
+    {
+     "stop": "F02595",
+     "sum": 596,
+     "n": 6,
+     "name": "Lehel utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02629",
+     "sum": 500,
+     "n": 5,
+     "name": "Vágány utca / Róbert Károly körút"
+    },
+    {
+     "stop": "F02675",
+     "sum": 182,
+     "n": 2,
+     "name": "Frangepán utca"
+    },
+    {
+     "stop": "F02422",
+     "sum": 172,
+     "n": 1,
+     "name": "Agárdi út"
+    }
+   ]
+  },
+  {
+   "day": "2026-11-30",
+   "hour": 2,
+   "n": 71,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 0,
+   "res_n": 53,
+   "stops": []
+  },
+  {
+   "day": "2026-11-26",
+   "hour": 5,
+   "n": 0,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 8,
+   "res_n": 0,
+   "stops": []
+  },
+  {
+   "day": "2026-11-26",
+   "hour": 4,
+   "n": 502,
+   "avg": 44,
+   "med": 5,
+   "p90": 194,
+   "max": 228,
+   "late": 0,
+   "veh": 295,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 22107,
+     "n": 109
+    },
+    {
+     "stop": 1,
+     "sum": 21219,
+     "n": 118
+    },
+    {
+     "stop": 2,
+     "sum": 19619,
+     "n": 118
+    },
+    {
+     "stop": 3,
+     "sum": 19058,
+     "n": 118
+    },
+    {
+     "stop": 4,
+     "sum": 18596,
+     "n": 114
+    },
+    {
+     "stop": 5,
+     "sum": 18385,
+     "n": 110
+    },
+    {
+     "stop": 6,
+     "sum": 18048,
+     "n": 115
+    },
+    {
+     "stop": 7,
+     "sum": 17824,
+     "n": 114
+    },
+    {
+     "stop": 8,
+     "sum": 17535,
+     "n": 118
+    },
+    {
+     "stop": 9,
+     "sum": 17304,
+     "n": 119
+    },
+    {
+     "stop": 10,
+     "sum": 17065,
+     "n": 123
+    },
+    {
+     "stop": 11,
+     "sum": 16783,
+     "n": 121
+    },
+    {
+     "stop": 12,
+     "sum": 16646,
+     "n": 125
+    },
+    {
+     "stop": 13,
+     "sum": 16530,
+     "n": 115
+    },
+    {
+     "stop": 14,
+     "sum": 16385,
+     "n": 125
+    },
+    {
+     "stop": 15,
+     "sum": 16223,
+     "n": 114
+    },
+    {
+     "stop": 16,
+     "sum": 16021,
+     "n": 119
+    },
+    {
+     "stop": 17,
+     "sum": 15790,
+     "n": 115
+    },
+    {
+     "stop": 18,
+     "sum": 15564,
+     "n": 120
+    },
+    {
+     "stop": 19,
+     "sum": 14590,
+     "n": 110
+    },
+    {
+     "stop": 20,
+     "sum": 13866,
+     "n": 110
+    },
+    {
+     "stop": 21,
+     "sum": 12834,
+     "n": 111
+    },
+    {
+     "stop": 22,
+     "sum": 12612,
+     "n": 106
+    },
+    {
+     "stop": 23,
+     "sum": 12373,
+     "n": 101
+    },
+    {
+     "stop": 24,
+     "sum": 11572,
+     "n": 105
+    },
+    {
+     "stop": 25,
+     "sum": 10775,
+     "n": 113
+    },
+    {
+     "stop": 26,
+     "sum": 9472,
+     "n": 87
+    },
+    {
+     "stop": 27,
+     "sum": 8631,
+     "n": 96
+    },
+    {
+     "stop": 28,
+     "sum": 8040,
+     "n": 93
+    },
+    {
+     "stop": 29,
+     "sum": 7621,
+     "n": 71
+    }
+   ]
+  },
+  {
+   "day": "2026-11-26",
+   "hour": 3,
+   "n": 279,
+   "avg": 12,
+   "med": 0,
+   "p90": 222,
+   "max": 222,
+   "late": 0,
+   "veh": 98,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 3800,
+     "n": 20
+    },
+    {
+     "stop": 1,
+     "sum": 3755,
+     "n": 20
+    },
+    {
+     "stop": 2,
+     "sum": 3526,
+     "n": 20
+    },
+    {
+     "stop": 3,
+     "sum": 3501,
+     "n": 20
+    },
+    {
+     "stop": 4,
+     "sum": 3475,
+     "n": 20
+    },
+    {
+     "stop": 5,
+     "sum": 3442,
+     "n": 20
+    },
+    {
+     "stop": 6,
+     "sum": 3294,
+     "n": 20
+    },
+    {
+     "stop": 7,
+     "sum": 3268,
+     "n": 20
+    },
+    {
+     "stop": 8,
+     "sum": 3243,
+     "n": 20
+    },
+    {
+     "stop": 9,
+     "sum": 3228,
+     "n": 20
+    },
+    {
+     "stop": 10,
+     "sum": 3161,
+     "n": 20
+    },
+    {
+     "stop": 11,
+     "sum": 3114,
+     "n": 20
+    },
+    {
+     "stop": 12,
+     "sum": 3114,
+     "n": 20
+    },
+    {
+     "stop": 13,
+     "sum": 3101,
+     "n": 20
+    },
+    {
+     "stop": 14,
+     "sum": 3078,
+     "n": 20
+    },
+    {
+     "stop": 15,
+     "sum": 3031,
+     "n": 20
+    },
+    {
+     "stop": 16,
+     "sum": 3021,
+     "n": 20
+    },
+    {
+     "stop": 17,
+     "sum": 3005,
+     "n": 20
+    },
+    {
+     "stop": 18,
+     "sum": 2927,
+     "n": 20
+    },
+    {
+     "stop": 19,
+     "sum": 2367,
+     "n": 20
+    },
+    {
+     "stop": 20,
+     "sum": 2143,
+     "n": 20
+    },
+    {
+     "stop": 21,
+     "sum": 1848,
+     "n": 20
+    },
+    {
+     "stop": 22,
+     "sum": 1788,
+     "n": 20
+    },
+    {
+     "stop": 23,
+     "sum": 1618,
+     "n": 20
+    },
+    {
+     "stop": 24,
+     "sum": 1300,
+     "n": 20
+    },
+    {
+     "stop": 25,
+     "sum": 1020,
+     "n": 20
+    },
+    {
+     "stop": 26,
+     "sum": 440,
+     "n": 20
+    },
+    {
+     "stop": 27,
+     "sum": 380,
+     "n": 20
+    },
+    {
+     "stop": 28,
+     "sum": 140,
+     "n": 20
+    }
+   ]
+  },
+  {
+   "day": "2026-11-26",
+   "hour": 2,
+   "n": 17,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 0,
+   "res_n": 0,
+   "stops": []
+  },
+  {
+   "day": "2026-11-24",
+   "hour": 4,
+   "n": 444,
+   "avg": 22,
+   "med": 0,
+   "p90": 142,
+   "max": 174,
+   "late": 0,
+   "veh": 208,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 10793,
+     "n": 69
+    },
+    {
+     "stop": 1,
+     "sum": 10420,
+     "n": 69
+    },
+    {
+     "stop": 2,
+     "sum": 10014,
+     "n": 69
+    },
+    {
+     "stop": 3,
+     "sum": 9483,
+     "n": 69
+    },
+    {
+     "stop": 4,
+     "sum": 9315,
+     "n": 69
+    },
+    {
+     "stop": 5,
+     "sum": 8956,
+     "n": 69
+    },
+    {
+     "stop": 6,
+     "sum": 8747,
+     "n": 69
+    },
+    {
+     "stop": 7,
+     "sum": 8039,
+     "n": 69
+    },
+    {
+     "stop": 8,
+     "sum": 7891,
+     "n": 69
+    },
+    {
+     "stop": 9,
+     "sum": 7794,
+     "n": 69
+    },
+    {
+     "stop": 10,
+     "sum": 7593,
+     "n": 69
+    },
+    {
+     "stop": 11,
+     "sum": 7445,
+     "n": 69
+    },
+    {
+     "stop": 12,
+     "sum": 7264,
+     "n": 69
+    },
+    {
+     "stop": 13,
+     "sum": 7081,
+     "n": 69
+    },
+    {
+     "stop": 14,
+     "sum": 6913,
+     "n": 69
+    },
+    {
+     "stop": 15,
+     "sum": 6755,
+     "n": 69
+    },
+    {
+     "stop": 16,
+     "sum": 6545,
+     "n": 69
+    },
+    {
+     "stop": 17,
+     "sum": 6231,
+     "n": 69
+    },
+    {
+     "stop": 18,
+     "sum": 5871,
+     "n": 69
+    },
+    {
+     "stop": 19,
+     "sum": 5491,
+     "n": 69
+    },
+    {
+     "stop": 20,
+     "sum": 5079,
+     "n": 69
+    },
+    {
+     "stop": 21,
+     "sum": 4867,
+     "n": 69
+    },
+    {
+     "stop": 22,
+     "sum": 4822,
+     "n": 69
+    },
+    {
+     "stop": 23,
+     "sum": 4626,
+     "n": 69
+    },
+    {
+     "stop": 24,
+     "sum": 2731,
+     "n": 69
+    },
+    {
+     "stop": 25,
+     "sum": 2258,
+     "n": 69
+    },
+    {
+     "stop": 26,
+     "sum": 1194,
+     "n": 69
+    },
+    {
+     "stop": 27,
+     "sum": 909,
+     "n": 69
+    },
+    {
+     "stop": 28,
+     "sum": 565,
+     "n": 69
+    }
+   ]
+  },
+  {
+   "day": "2026-11-24",
+   "hour": 3,
+   "n": 309,
+   "avg": 8,
+   "med": 0,
+   "p90": 127,
+   "max": 127,
+   "late": 0,
+   "veh": 99,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 2166,
+     "n": 16
+    },
+    {
+     "stop": 1,
+     "sum": 1944,
+     "n": 16
+    },
+    {
+     "stop": 2,
+     "sum": 1887,
+     "n": 16
+    },
+    {
+     "stop": 3,
+     "sum": 1837,
+     "n": 16
+    },
+    {
+     "stop": 4,
+     "sum": 1832,
+     "n": 16
+    },
+    {
+     "stop": 5,
+     "sum": 1827,
+     "n": 16
+    },
+    {
+     "stop": 6,
+     "sum": 1794,
+     "n": 16
+    },
+    {
+     "stop": 7,
+     "sum": 1785,
+     "n": 16
+    },
+    {
+     "stop": 8,
+     "sum": 1775,
+     "n": 16
+    },
+    {
+     "stop": 9,
+     "sum": 1757,
+     "n": 16
+    },
+    {
+     "stop": 10,
+     "sum": 1702,
+     "n": 16
+    },
+    {
+     "stop": 11,
+     "sum": 1578,
+     "n": 16
+    },
+    {
+     "stop": 12,
+     "sum": 1570,
+     "n": 16
+    },
+    {
+     "stop": 13,
+     "sum": 1563,
+     "n": 16
+    },
+    {
+     "stop": 14,
+     "sum": 1543,
+     "n": 16
+    },
+    {
+     "stop": 15,
+     "sum": 1475,
+     "n": 16
+    },
+    {
+     "stop": 16,
+     "sum": 1457,
+     "n": 16
+    },
+    {
+     "stop": 17,
+     "sum": 1433,
+     "n": 16
+    },
+    {
+     "stop": 18,
+     "sum": 1409,
+     "n": 16
+    },
+    {
+     "stop": 19,
+     "sum": 1353,
+     "n": 16
+    },
+    {
+     "stop": 20,
+     "sum": 1305,
+     "n": 16
+    },
+    {
+     "stop": 21,
+     "sum": 1269,
+     "n": 16
+    },
+    {
+     "stop": 22,
+     "sum": 1260,
+     "n": 16
+    },
+    {
+     "stop": 23,
+     "sum": 982,
+     "n": 16
+    },
+    {
+     "stop": 24,
+     "sum": 672,
+     "n": 16
+    },
+    {
+     "stop": 25,
+     "sum": 528,
+     "n": 16
+    },
+    {
+     "stop": 26,
+     "sum": 432,
+     "n": 16
+    },
+    {
+     "stop": 27,
+     "sum": 224,
+     "n": 16
+    },
+    {
+     "stop": 28,
+     "sum": 144,
+     "n": 16
+    }
+   ]
+  },
+  {
+   "day": "2026-11-24",
+   "hour": 2,
+   "n": 13,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 0,
+   "res_n": 0,
+   "stops": []
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 15,
+   "n": 595,
+   "avg": 66,
+   "med": 19,
+   "p90": 276,
+   "max": 346,
+   "late": 3,
+   "veh": 331,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 36395,
+     "n": 81
+    },
+    {
+     "stop": 1,
+     "sum": 34914,
+     "n": 92
+    },
+    {
+     "stop": 2,
+     "sum": 34559,
+     "n": 92
+    },
+    {
+     "stop": 3,
+     "sum": 34433,
+     "n": 83
+    },
+    {
+     "stop": 4,
+     "sum": 34089,
+     "n": 80
+    },
+    {
+     "stop": 5,
+     "sum": 33356,
+     "n": 78
+    },
+    {
+     "stop": 6,
+     "sum": 31767,
+     "n": 80
+    },
+    {
+     "stop": 7,
+     "sum": 30561,
+     "n": 83
+    },
+    {
+     "stop": 8,
+     "sum": 30109,
+     "n": 86
+    },
+    {
+     "stop": 9,
+     "sum": 29685,
+     "n": 81
+    },
+    {
+     "stop": 10,
+     "sum": 29219,
+     "n": 75
+    },
+    {
+     "stop": 11,
+     "sum": 28735,
+     "n": 73
+    },
+    {
+     "stop": 12,
+     "sum": 27894,
+     "n": 74
+    },
+    {
+     "stop": 13,
+     "sum": 26434,
+     "n": 76
+    },
+    {
+     "stop": 14,
+     "sum": 25102,
+     "n": 78
+    },
+    {
+     "stop": 15,
+     "sum": 24625,
+     "n": 76
+    },
+    {
+     "stop": 16,
+     "sum": 23378,
+     "n": 83
+    },
+    {
+     "stop": 17,
+     "sum": 22388,
+     "n": 77
+    },
+    {
+     "stop": 18,
+     "sum": 21817,
+     "n": 81
+    },
+    {
+     "stop": 19,
+     "sum": 21328,
+     "n": 76
+    },
+    {
+     "stop": 20,
+     "sum": 21006,
+     "n": 80
+    },
+    {
+     "stop": 21,
+     "sum": 20668,
+     "n": 77
+    },
+    {
+     "stop": 22,
+     "sum": 20151,
+     "n": 78
+    },
+    {
+     "stop": 23,
+     "sum": 19352,
+     "n": 75
+    },
+    {
+     "stop": 24,
+     "sum": 18841,
+     "n": 79
+    },
+    {
+     "stop": 25,
+     "sum": 18111,
+     "n": 75
+    },
+    {
+     "stop": 26,
+     "sum": 17775,
+     "n": 75
+    },
+    {
+     "stop": 27,
+     "sum": 17481,
+     "n": 73
+    },
+    {
+     "stop": 28,
+     "sum": 16662,
+     "n": 75
+    },
+    {
+     "stop": 29,
+     "sum": 16385,
+     "n": 74
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 14,
+   "n": 311,
+   "avg": 17,
+   "med": 0,
+   "p90": 276,
+   "max": 276,
+   "late": 0,
+   "veh": 324,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 5320,
+     "n": 25
+    },
+    {
+     "stop": 1,
+     "sum": 5175,
+     "n": 25
+    },
+    {
+     "stop": 2,
+     "sum": 5079,
+     "n": 25
+    },
+    {
+     "stop": 3,
+     "sum": 4980,
+     "n": 25
+    },
+    {
+     "stop": 4,
+     "sum": 4905,
+     "n": 25
+    },
+    {
+     "stop": 5,
+     "sum": 4895,
+     "n": 25
+    },
+    {
+     "stop": 6,
+     "sum": 4864,
+     "n": 25
+    },
+    {
+     "stop": 7,
+     "sum": 4763,
+     "n": 25
+    },
+    {
+     "stop": 8,
+     "sum": 4743,
+     "n": 25
+    },
+    {
+     "stop": 9,
+     "sum": 4621,
+     "n": 25
+    },
+    {
+     "stop": 10,
+     "sum": 4613,
+     "n": 25
+    },
+    {
+     "stop": 11,
+     "sum": 4571,
+     "n": 25
+    },
+    {
+     "stop": 12,
+     "sum": 4571,
+     "n": 25
+    },
+    {
+     "stop": 13,
+     "sum": 4494,
+     "n": 25
+    },
+    {
+     "stop": 14,
+     "sum": 4305,
+     "n": 25
+    },
+    {
+     "stop": 15,
+     "sum": 4281,
+     "n": 25
+    },
+    {
+     "stop": 16,
+     "sum": 4099,
+     "n": 25
+    },
+    {
+     "stop": 17,
+     "sum": 3725,
+     "n": 25
+    },
+    {
+     "stop": 18,
+     "sum": 3586,
+     "n": 25
+    },
+    {
+     "stop": 19,
+     "sum": 3554,
+     "n": 25
+    },
+    {
+     "stop": 20,
+     "sum": 3391,
+     "n": 25
+    },
+    {
+     "stop": 21,
+     "sum": 3319,
+     "n": 25
+    },
+    {
+     "stop": 22,
+     "sum": 3186,
+     "n": 25
+    },
+    {
+     "stop": 23,
+     "sum": 3147,
+     "n": 25
+    },
+    {
+     "stop": 24,
+     "sum": 2926,
+     "n": 25
+    },
+    {
+     "stop": 25,
+     "sum": 2614,
+     "n": 25
+    },
+    {
+     "stop": 26,
+     "sum": 2598,
+     "n": 25
+    },
+    {
+     "stop": 27,
+     "sum": 2274,
+     "n": 25
+    },
+    {
+     "stop": 28,
+     "sum": 2208,
+     "n": 25
+    },
+    {
+     "stop": 29,
+     "sum": 1375,
+     "n": 25
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 13,
+   "n": 159,
+   "avg": 15,
+   "med": 76,
+   "p90": 76,
+   "max": 76,
+   "late": 0,
+   "veh": 338,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 56211,
+     "n": 41
+    },
+    {
+     "stop": 1,
+     "sum": 8569,
+     "n": 41
+    },
+    {
+     "stop": 2,
+     "sum": 8487,
+     "n": 41
+    },
+    {
+     "stop": 3,
+     "sum": 8323,
+     "n": 41
+    },
+    {
+     "stop": 4,
+     "sum": 7913,
+     "n": 41
+    },
+    {
+     "stop": 5,
+     "sum": 7380,
+     "n": 41
+    },
+    {
+     "stop": 6,
+     "sum": 5945,
+     "n": 41
+    },
+    {
+     "stop": 7,
+     "sum": 5904,
+     "n": 41
+    },
+    {
+     "stop": 8,
+     "sum": 5863,
+     "n": 41
+    },
+    {
+     "stop": 9,
+     "sum": 5617,
+     "n": 41
+    },
+    {
+     "stop": 10,
+     "sum": 5330,
+     "n": 41
+    },
+    {
+     "stop": 11,
+     "sum": 4100,
+     "n": 41
+    },
+    {
+     "stop": 12,
+     "sum": 3649,
+     "n": 41
+    },
+    {
+     "stop": 13,
+     "sum": 3403,
+     "n": 41
+    },
+    {
+     "stop": 14,
+     "sum": 3116,
+     "n": 41
+    },
+    {
+     "stop": 15,
+     "sum": 2583,
+     "n": 41
+    },
+    {
+     "stop": 16,
+     "sum": 2255,
+     "n": 41
+    },
+    {
+     "stop": 17,
+     "sum": 1681,
+     "n": 41
+    },
+    {
+     "stop": 18,
+     "sum": 1394,
+     "n": 41
+    },
+    {
+     "stop": 19,
+     "sum": 1230,
+     "n": 41
+    },
+    {
+     "stop": 20,
+     "sum": 1107,
+     "n": 41
+    },
+    {
+     "stop": 21,
+     "sum": 779,
+     "n": 41
+    },
+    {
+     "stop": 22,
+     "sum": 574,
+     "n": 41
+    },
+    {
+     "stop": 23,
+     "sum": 369,
+     "n": 41
+    },
+    {
+     "stop": 24,
+     "sum": 287,
+     "n": 41
+    },
+    {
+     "stop": 25,
+     "sum": 123,
+     "n": 41
+    },
+    {
+     "stop": 26,
+     "sum": -123,
+     "n": 41
+    },
+    {
+     "stop": 27,
+     "sum": -246,
+     "n": 41
+    },
+    {
+     "stop": 28,
+     "sum": -287,
+     "n": 41
+    },
+    {
+     "stop": 29,
+     "sum": -1394,
+     "n": 41
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 12,
+   "n": 258,
+   "avg": 77,
+   "med": 76,
+   "p90": 319,
+   "max": 319,
+   "late": 28,
+   "veh": 323,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 87386,
+     "n": 94
+    },
+    {
+     "stop": 1,
+     "sum": 42578,
+     "n": 150
+    },
+    {
+     "stop": 2,
+     "sum": 31760,
+     "n": 94
+    },
+    {
+     "stop": 3,
+     "sum": 30572,
+     "n": 94
+    },
+    {
+     "stop": 4,
+     "sum": 29536,
+     "n": 94
+    },
+    {
+     "stop": 5,
+     "sum": 27828,
+     "n": 94
+    },
+    {
+     "stop": 6,
+     "sum": 26186,
+     "n": 94
+    },
+    {
+     "stop": 7,
+     "sum": 25276,
+     "n": 94
+    },
+    {
+     "stop": 8,
+     "sum": 24228,
+     "n": 94
+    },
+    {
+     "stop": 9,
+     "sum": 23837,
+     "n": 96
+    },
+    {
+     "stop": 10,
+     "sum": 22895,
+     "n": 94
+    },
+    {
+     "stop": 11,
+     "sum": 20983,
+     "n": 88
+    },
+    {
+     "stop": 12,
+     "sum": 20380,
+     "n": 88
+    },
+    {
+     "stop": 13,
+     "sum": 20112,
+     "n": 94
+    },
+    {
+     "stop": 14,
+     "sum": 18547,
+     "n": 88
+    },
+    {
+     "stop": 15,
+     "sum": 16404,
+     "n": 94
+    },
+    {
+     "stop": 16,
+     "sum": 15856,
+     "n": 88
+    },
+    {
+     "stop": 17,
+     "sum": 15049,
+     "n": 94
+    },
+    {
+     "stop": 18,
+     "sum": 14298,
+     "n": 88
+    },
+    {
+     "stop": 19,
+     "sum": 13504,
+     "n": 88
+    },
+    {
+     "stop": 20,
+     "sum": 13212,
+     "n": 88
+    },
+    {
+     "stop": 21,
+     "sum": 12828,
+     "n": 88
+    },
+    {
+     "stop": 22,
+     "sum": 12377,
+     "n": 100
+    },
+    {
+     "stop": 23,
+     "sum": 12198,
+     "n": 94
+    },
+    {
+     "stop": 24,
+     "sum": 11849,
+     "n": 94
+    },
+    {
+     "stop": 25,
+     "sum": 11584,
+     "n": 94
+    },
+    {
+     "stop": 26,
+     "sum": 10948,
+     "n": 94
+    },
+    {
+     "stop": 27,
+     "sum": 10682,
+     "n": 94
+    },
+    {
+     "stop": 28,
+     "sum": 10294,
+     "n": 88
+    },
+    {
+     "stop": 29,
+     "sum": 9326,
+     "n": 94
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 11,
+   "n": 383,
+   "avg": 107,
+   "med": 106,
+   "p90": 399,
+   "max": 399,
+   "late": 66,
+   "veh": 330,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 96921,
+     "n": 142
+    },
+    {
+     "stop": 1,
+     "sum": 61562,
+     "n": 212
+    },
+    {
+     "stop": 2,
+     "sum": 47281,
+     "n": 130
+    },
+    {
+     "stop": 3,
+     "sum": 45852,
+     "n": 128
+    },
+    {
+     "stop": 4,
+     "sum": 44788,
+     "n": 128
+    },
+    {
+     "stop": 5,
+     "sum": 42688,
+     "n": 124
+    },
+    {
+     "stop": 6,
+     "sum": 41476,
+     "n": 122
+    },
+    {
+     "stop": 7,
+     "sum": 39776,
+     "n": 122
+    },
+    {
+     "stop": 8,
+     "sum": 38554,
+     "n": 126
+    },
+    {
+     "stop": 9,
+     "sum": 37717,
+     "n": 122
+    },
+    {
+     "stop": 10,
+     "sum": 34358,
+     "n": 122
+    },
+    {
+     "stop": 11,
+     "sum": 31757,
+     "n": 121
+    },
+    {
+     "stop": 12,
+     "sum": 31460,
+     "n": 116
+    },
+    {
+     "stop": 13,
+     "sum": 31212,
+     "n": 121
+    },
+    {
+     "stop": 14,
+     "sum": 29144,
+     "n": 108
+    },
+    {
+     "stop": 15,
+     "sum": 28829,
+     "n": 114
+    },
+    {
+     "stop": 16,
+     "sum": 28275,
+     "n": 122
+    },
+    {
+     "stop": 17,
+     "sum": 27041,
+     "n": 121
+    },
+    {
+     "stop": 18,
+     "sum": 26427,
+     "n": 122
+    },
+    {
+     "stop": 19,
+     "sum": 25698,
+     "n": 120
+    },
+    {
+     "stop": 20,
+     "sum": 25389,
+     "n": 115
+    },
+    {
+     "stop": 21,
+     "sum": 24741,
+     "n": 109
+    },
+    {
+     "stop": 22,
+     "sum": 24137,
+     "n": 127
+    },
+    {
+     "stop": 23,
+     "sum": 23736,
+     "n": 122
+    },
+    {
+     "stop": 24,
+     "sum": 22915,
+     "n": 114
+    },
+    {
+     "stop": 25,
+     "sum": 22293,
+     "n": 112
+    },
+    {
+     "stop": 26,
+     "sum": 21913,
+     "n": 114
+    },
+    {
+     "stop": 27,
+     "sum": 21338,
+     "n": 114
+    },
+    {
+     "stop": 28,
+     "sum": 21124,
+     "n": 109
+    },
+    {
+     "stop": 29,
+     "sum": 20702,
+     "n": 119
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 10,
+   "n": 535,
+   "avg": 80,
+   "med": 30,
+   "p90": 399,
+   "max": 399,
+   "late": 63,
+   "veh": 376,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 136331,
+     "n": 134
+    },
+    {
+     "stop": 1,
+     "sum": 53109,
+     "n": 211
+    },
+    {
+     "stop": 2,
+     "sum": 44832,
+     "n": 90
+    },
+    {
+     "stop": 3,
+     "sum": 44358,
+     "n": 94
+    },
+    {
+     "stop": 4,
+     "sum": 43410,
+     "n": 92
+    },
+    {
+     "stop": 5,
+     "sum": 41845,
+     "n": 91
+    },
+    {
+     "stop": 6,
+     "sum": 40541,
+     "n": 90
+    },
+    {
+     "stop": 7,
+     "sum": 40086,
+     "n": 90
+    },
+    {
+     "stop": 8,
+     "sum": 39916,
+     "n": 90
+    },
+    {
+     "stop": 9,
+     "sum": 39741,
+     "n": 100
+    },
+    {
+     "stop": 10,
+     "sum": 37941,
+     "n": 90
+    },
+    {
+     "stop": 11,
+     "sum": 34984,
+     "n": 122
+    },
+    {
+     "stop": 12,
+     "sum": 33665,
+     "n": 122
+    },
+    {
+     "stop": 13,
+     "sum": 33321,
+     "n": 123
+    },
+    {
+     "stop": 14,
+     "sum": 32902,
+     "n": 127
+    },
+    {
+     "stop": 15,
+     "sum": 31834,
+     "n": 91
+    },
+    {
+     "stop": 16,
+     "sum": 31387,
+     "n": 97
+    },
+    {
+     "stop": 17,
+     "sum": 31066,
+     "n": 101
+    },
+    {
+     "stop": 18,
+     "sum": 30353,
+     "n": 99
+    },
+    {
+     "stop": 19,
+     "sum": 29521,
+     "n": 129
+    },
+    {
+     "stop": 20,
+     "sum": 28532,
+     "n": 97
+    },
+    {
+     "stop": 21,
+     "sum": 27797,
+     "n": 127
+    },
+    {
+     "stop": 22,
+     "sum": 27147,
+     "n": 94
+    },
+    {
+     "stop": 23,
+     "sum": 26156,
+     "n": 102
+    },
+    {
+     "stop": 24,
+     "sum": 24998,
+     "n": 99
+    },
+    {
+     "stop": 25,
+     "sum": 23633,
+     "n": 131
+    },
+    {
+     "stop": 26,
+     "sum": 21726,
+     "n": 132
+    },
+    {
+     "stop": 27,
+     "sum": 21157,
+     "n": 132
+    },
+    {
+     "stop": 28,
+     "sum": 20669,
+     "n": 100
+    },
+    {
+     "stop": 29,
+     "sum": 20086,
+     "n": 127
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 9,
+   "n": 633,
+   "avg": 39,
+   "med": 30,
+   "p90": 399,
+   "max": 399,
+   "late": 28,
+   "veh": 327,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 20385,
+     "n": 68
+    },
+    {
+     "stop": 1,
+     "sum": 18891,
+     "n": 55
+    },
+    {
+     "stop": 2,
+     "sum": 18756,
+     "n": 54
+    },
+    {
+     "stop": 3,
+     "sum": 18625,
+     "n": 54
+    },
+    {
+     "stop": 4,
+     "sum": 18516,
+     "n": 55
+    },
+    {
+     "stop": 5,
+     "sum": 18231,
+     "n": 54
+    },
+    {
+     "stop": 6,
+     "sum": 17929,
+     "n": 60
+    },
+    {
+     "stop": 7,
+     "sum": 17585,
+     "n": 58
+    },
+    {
+     "stop": 8,
+     "sum": 17421,
+     "n": 52
+    },
+    {
+     "stop": 9,
+     "sum": 17242,
+     "n": 56
+    },
+    {
+     "stop": 10,
+     "sum": 16884,
+     "n": 57
+    },
+    {
+     "stop": 11,
+     "sum": 16207,
+     "n": 65
+    },
+    {
+     "stop": 12,
+     "sum": 15831,
+     "n": 66
+    },
+    {
+     "stop": 13,
+     "sum": 15624,
+     "n": 63
+    },
+    {
+     "stop": 14,
+     "sum": 15210,
+     "n": 65
+    },
+    {
+     "stop": 15,
+     "sum": 14624,
+     "n": 56
+    },
+    {
+     "stop": 16,
+     "sum": 14397,
+     "n": 53
+    },
+    {
+     "stop": 17,
+     "sum": 14220,
+     "n": 52
+    },
+    {
+     "stop": 18,
+     "sum": 14083,
+     "n": 53
+    },
+    {
+     "stop": 19,
+     "sum": 13820,
+     "n": 53
+    },
+    {
+     "stop": 20,
+     "sum": 13501,
+     "n": 55
+    },
+    {
+     "stop": 21,
+     "sum": 13164,
+     "n": 54
+    },
+    {
+     "stop": 22,
+     "sum": 12834,
+     "n": 51
+    },
+    {
+     "stop": 23,
+     "sum": 12412,
+     "n": 52
+    },
+    {
+     "stop": 24,
+     "sum": 11923,
+     "n": 56
+    },
+    {
+     "stop": 25,
+     "sum": 10965,
+     "n": 65
+    },
+    {
+     "stop": 26,
+     "sum": 10262,
+     "n": 67
+    },
+    {
+     "stop": 27,
+     "sum": 10203,
+     "n": 68
+    },
+    {
+     "stop": 28,
+     "sum": 9806,
+     "n": 66
+    },
+    {
+     "stop": 29,
+     "sum": 9372,
+     "n": 59
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 8,
+   "n": 821,
+   "avg": 16,
+   "med": 2,
+   "p90": 89,
+   "max": 125,
+   "late": 0,
+   "veh": 390,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 76509,
+     "n": 55
+    },
+    {
+     "stop": 1,
+     "sum": 12464,
+     "n": 55
+    },
+    {
+     "stop": 2,
+     "sum": 12115,
+     "n": 55
+    },
+    {
+     "stop": 3,
+     "sum": 12007,
+     "n": 55
+    },
+    {
+     "stop": 4,
+     "sum": 10794,
+     "n": 55
+    },
+    {
+     "stop": 5,
+     "sum": 10374,
+     "n": 55
+    },
+    {
+     "stop": 6,
+     "sum": 8632,
+     "n": 55
+    },
+    {
+     "stop": 7,
+     "sum": 8358,
+     "n": 55
+    },
+    {
+     "stop": 8,
+     "sum": 7339,
+     "n": 55
+    },
+    {
+     "stop": 9,
+     "sum": 7222,
+     "n": 55
+    },
+    {
+     "stop": 10,
+     "sum": 6942,
+     "n": 55
+    },
+    {
+     "stop": 11,
+     "sum": 6717,
+     "n": 55
+    },
+    {
+     "stop": 12,
+     "sum": 6407,
+     "n": 55
+    },
+    {
+     "stop": 13,
+     "sum": 6177,
+     "n": 55
+    },
+    {
+     "stop": 14,
+     "sum": 5646,
+     "n": 55
+    },
+    {
+     "stop": 15,
+     "sum": 5387,
+     "n": 55
+    },
+    {
+     "stop": 16,
+     "sum": 5263,
+     "n": 55
+    },
+    {
+     "stop": 17,
+     "sum": 5189,
+     "n": 55
+    },
+    {
+     "stop": 18,
+     "sum": 5048,
+     "n": 55
+    },
+    {
+     "stop": 19,
+     "sum": 4751,
+     "n": 55
+    },
+    {
+     "stop": 20,
+     "sum": 4384,
+     "n": 39
+    },
+    {
+     "stop": 21,
+     "sum": 4302,
+     "n": 33
+    },
+    {
+     "stop": 22,
+     "sum": 4165,
+     "n": 33
+    },
+    {
+     "stop": 23,
+     "sum": 3907,
+     "n": 49
+    },
+    {
+     "stop": 24,
+     "sum": 3771,
+     "n": 39
+    },
+    {
+     "stop": 25,
+     "sum": 3583,
+     "n": 39
+    },
+    {
+     "stop": 26,
+     "sum": 3494,
+     "n": 49
+    },
+    {
+     "stop": 27,
+     "sum": 3450,
+     "n": 33
+    },
+    {
+     "stop": 28,
+     "sum": 3174,
+     "n": 49
+    },
+    {
+     "stop": 29,
+     "sum": 3109,
+     "n": 39
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 7,
+   "n": 968,
+   "avg": 28,
+   "med": 17,
+   "p90": 113,
+   "max": 125,
+   "late": 0,
+   "veh": 439,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 129850,
+     "n": 126
+    },
+    {
+     "stop": 1,
+     "sum": 27893,
+     "n": 126
+    },
+    {
+     "stop": 2,
+     "sum": 27252,
+     "n": 126
+    },
+    {
+     "stop": 3,
+     "sum": 27081,
+     "n": 126
+    },
+    {
+     "stop": 4,
+     "sum": 24223,
+     "n": 126
+    },
+    {
+     "stop": 5,
+     "sum": 23763,
+     "n": 126
+    },
+    {
+     "stop": 6,
+     "sum": 19767,
+     "n": 126
+    },
+    {
+     "stop": 7,
+     "sum": 19450,
+     "n": 126
+    },
+    {
+     "stop": 8,
+     "sum": 16437,
+     "n": 126
+    },
+    {
+     "stop": 9,
+     "sum": 16209,
+     "n": 126
+    },
+    {
+     "stop": 10,
+     "sum": 15891,
+     "n": 126
+    },
+    {
+     "stop": 11,
+     "sum": 15270,
+     "n": 126
+    },
+    {
+     "stop": 12,
+     "sum": 14360,
+     "n": 126
+    },
+    {
+     "stop": 13,
+     "sum": 13835,
+     "n": 126
+    },
+    {
+     "stop": 14,
+     "sum": 12456,
+     "n": 126
+    },
+    {
+     "stop": 15,
+     "sum": 11858,
+     "n": 126
+    },
+    {
+     "stop": 16,
+     "sum": 11571,
+     "n": 126
+    },
+    {
+     "stop": 17,
+     "sum": 11393,
+     "n": 126
+    },
+    {
+     "stop": 18,
+     "sum": 11229,
+     "n": 126
+    },
+    {
+     "stop": 19,
+     "sum": 10410,
+     "n": 126
+    },
+    {
+     "stop": 20,
+     "sum": 9715,
+     "n": 72
+    },
+    {
+     "stop": 21,
+     "sum": 9580,
+     "n": 72
+    },
+    {
+     "stop": 22,
+     "sum": 9400,
+     "n": 72
+    },
+    {
+     "stop": 23,
+     "sum": 8638,
+     "n": 124
+    },
+    {
+     "stop": 24,
+     "sum": 8539,
+     "n": 68
+    },
+    {
+     "stop": 25,
+     "sum": 8402,
+     "n": 66
+    },
+    {
+     "stop": 26,
+     "sum": 8326,
+     "n": 114
+    },
+    {
+     "stop": 27,
+     "sum": 8263,
+     "n": 64
+    },
+    {
+     "stop": 28,
+     "sum": 7623,
+     "n": 123
+    },
+    {
+     "stop": 29,
+     "sum": 7484,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 6,
+   "n": 795,
+   "avg": 19,
+   "med": 2,
+   "p90": 108,
+   "max": 178,
+   "late": 0,
+   "veh": 451,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 10573,
+     "n": 65
+    },
+    {
+     "stop": 1,
+     "sum": 10216,
+     "n": 65
+    },
+    {
+     "stop": 2,
+     "sum": 9837,
+     "n": 65
+    },
+    {
+     "stop": 3,
+     "sum": 9584,
+     "n": 65
+    },
+    {
+     "stop": 4,
+     "sum": 9404,
+     "n": 65
+    },
+    {
+     "stop": 5,
+     "sum": 9106,
+     "n": 65
+    },
+    {
+     "stop": 6,
+     "sum": 8449,
+     "n": 65
+    },
+    {
+     "stop": 7,
+     "sum": 8044,
+     "n": 65
+    },
+    {
+     "stop": 8,
+     "sum": 7739,
+     "n": 65
+    },
+    {
+     "stop": 9,
+     "sum": 7552,
+     "n": 65
+    },
+    {
+     "stop": 10,
+     "sum": 7251,
+     "n": 65
+    },
+    {
+     "stop": 11,
+     "sum": 7088,
+     "n": 65
+    },
+    {
+     "stop": 12,
+     "sum": 6654,
+     "n": 65
+    },
+    {
+     "stop": 13,
+     "sum": 6435,
+     "n": 65
+    },
+    {
+     "stop": 14,
+     "sum": 6259,
+     "n": 65
+    },
+    {
+     "stop": 15,
+     "sum": 5961,
+     "n": 65
+    },
+    {
+     "stop": 16,
+     "sum": 5706,
+     "n": 66
+    },
+    {
+     "stop": 17,
+     "sum": 5487,
+     "n": 64
+    },
+    {
+     "stop": 18,
+     "sum": 5243,
+     "n": 62
+    },
+    {
+     "stop": 19,
+     "sum": 5011,
+     "n": 60
+    },
+    {
+     "stop": 20,
+     "sum": 4715,
+     "n": 60
+    },
+    {
+     "stop": 21,
+     "sum": 4549,
+     "n": 60
+    },
+    {
+     "stop": 22,
+     "sum": 4300,
+     "n": 61
+    },
+    {
+     "stop": 23,
+     "sum": 4074,
+     "n": 56
+    },
+    {
+     "stop": 24,
+     "sum": 3781,
+     "n": 58
+    },
+    {
+     "stop": 25,
+     "sum": 3563,
+     "n": 56
+    },
+    {
+     "stop": 26,
+     "sum": 3336,
+     "n": 55
+    },
+    {
+     "stop": 27,
+     "sum": 3150,
+     "n": 56
+    },
+    {
+     "stop": 28,
+     "sum": 2724,
+     "n": 59
+    },
+    {
+     "stop": 29,
+     "sum": 1842,
+     "n": 55
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 5,
+   "n": 666,
+   "avg": 20,
+   "med": 0,
+   "p90": 177,
+   "max": 177,
+   "late": 0,
+   "veh": 327,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 18018,
+     "n": 90
+    },
+    {
+     "stop": 1,
+     "sum": 16995,
+     "n": 90
+    },
+    {
+     "stop": 2,
+     "sum": 16224,
+     "n": 90
+    },
+    {
+     "stop": 3,
+     "sum": 15663,
+     "n": 90
+    },
+    {
+     "stop": 4,
+     "sum": 15393,
+     "n": 90
+    },
+    {
+     "stop": 5,
+     "sum": 14886,
+     "n": 90
+    },
+    {
+     "stop": 6,
+     "sum": 14367,
+     "n": 90
+    },
+    {
+     "stop": 7,
+     "sum": 14097,
+     "n": 90
+    },
+    {
+     "stop": 8,
+     "sum": 13173,
+     "n": 90
+    },
+    {
+     "stop": 9,
+     "sum": 12849,
+     "n": 90
+    },
+    {
+     "stop": 10,
+     "sum": 12540,
+     "n": 90
+    },
+    {
+     "stop": 11,
+     "sum": 11889,
+     "n": 90
+    },
+    {
+     "stop": 12,
+     "sum": 11727,
+     "n": 90
+    },
+    {
+     "stop": 13,
+     "sum": 11166,
+     "n": 90
+    },
+    {
+     "stop": 14,
+     "sum": 10209,
+     "n": 90
+    },
+    {
+     "stop": 15,
+     "sum": 9945,
+     "n": 90
+    },
+    {
+     "stop": 16,
+     "sum": 9492,
+     "n": 90
+    },
+    {
+     "stop": 17,
+     "sum": 9435,
+     "n": 90
+    },
+    {
+     "stop": 18,
+     "sum": 8982,
+     "n": 90
+    },
+    {
+     "stop": 19,
+     "sum": 8454,
+     "n": 90
+    },
+    {
+     "stop": 20,
+     "sum": 7626,
+     "n": 90
+    },
+    {
+     "stop": 21,
+     "sum": 6723,
+     "n": 90
+    },
+    {
+     "stop": 22,
+     "sum": 4296,
+     "n": 90
+    },
+    {
+     "stop": 23,
+     "sum": 3681,
+     "n": 90
+    },
+    {
+     "stop": 24,
+     "sum": 2931,
+     "n": 90
+    },
+    {
+     "stop": 25,
+     "sum": 2808,
+     "n": 90
+    },
+    {
+     "stop": 26,
+     "sum": 1560,
+     "n": 90
+    },
+    {
+     "stop": 27,
+     "sum": -18,
+     "n": 90
+    },
+    {
+     "stop": 28,
+     "sum": -840,
+     "n": 90
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 4,
+   "n": 506,
+   "avg": 34,
+   "med": 25,
+   "p90": 249,
+   "max": 249,
+   "late": 0,
+   "veh": 324,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 20301,
+     "n": 89
+    },
+    {
+     "stop": 1,
+     "sum": 19405,
+     "n": 89
+    },
+    {
+     "stop": 2,
+     "sum": 18682,
+     "n": 89
+    },
+    {
+     "stop": 3,
+     "sum": 18246,
+     "n": 89
+    },
+    {
+     "stop": 4,
+     "sum": 17917,
+     "n": 89
+    },
+    {
+     "stop": 5,
+     "sum": 17366,
+     "n": 89
+    },
+    {
+     "stop": 6,
+     "sum": 16685,
+     "n": 89
+    },
+    {
+     "stop": 7,
+     "sum": 16307,
+     "n": 89
+    },
+    {
+     "stop": 8,
+     "sum": 15859,
+     "n": 89
+    },
+    {
+     "stop": 9,
+     "sum": 15538,
+     "n": 89
+    },
+    {
+     "stop": 10,
+     "sum": 15204,
+     "n": 89
+    },
+    {
+     "stop": 11,
+     "sum": 14782,
+     "n": 89
+    },
+    {
+     "stop": 12,
+     "sum": 14610,
+     "n": 89
+    },
+    {
+     "stop": 13,
+     "sum": 14107,
+     "n": 89
+    },
+    {
+     "stop": 14,
+     "sum": 13286,
+     "n": 89
+    },
+    {
+     "stop": 15,
+     "sum": 12930,
+     "n": 89
+    },
+    {
+     "stop": 16,
+     "sum": 12451,
+     "n": 89
+    },
+    {
+     "stop": 17,
+     "sum": 12049,
+     "n": 89
+    },
+    {
+     "stop": 18,
+     "sum": 11742,
+     "n": 89
+    },
+    {
+     "stop": 19,
+     "sum": 11042,
+     "n": 89
+    },
+    {
+     "stop": 20,
+     "sum": 10149,
+     "n": 89
+    },
+    {
+     "stop": 21,
+     "sum": 9552,
+     "n": 89
+    },
+    {
+     "stop": 22,
+     "sum": 5798,
+     "n": 89
+    },
+    {
+     "stop": 23,
+     "sum": 4492,
+     "n": 89
+    },
+    {
+     "stop": 24,
+     "sum": 3783,
+     "n": 89
+    },
+    {
+     "stop": 25,
+     "sum": 3258,
+     "n": 89
+    },
+    {
+     "stop": 26,
+     "sum": 1834,
+     "n": 89
+    },
+    {
+     "stop": 27,
+     "sum": -170,
+     "n": 89
+    },
+    {
+     "stop": 28,
+     "sum": -1338,
+     "n": 89
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 3,
+   "n": 236,
+   "avg": 3,
+   "med": 0,
+   "p90": 111,
+   "max": 111,
+   "late": 0,
+   "veh": 97,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 1,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 2,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 3,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 4,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 5,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 6,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 7,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 8,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 9,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 10,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 11,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 12,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 13,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 14,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 15,
+     "sum": 111,
+     "n": 1
+    },
+    {
+     "stop": 16,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 17,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 18,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 19,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 20,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 21,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 22,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 23,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 24,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 25,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 26,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 27,
+     "sum": 81,
+     "n": 1
+    },
+    {
+     "stop": 28,
+     "sum": 81,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "day": "2026-11-22",
+   "hour": 2,
+   "n": 25,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 0,
+   "res_n": 0,
+   "stops": []
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 23,
+   "n": 75,
+   "avg": 60,
+   "med": 0,
+   "p90": 160,
+   "max": 160,
+   "late": 0,
+   "veh": 63,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 7853,
+     "n": 33
+    },
+    {
+     "stop": 1,
+     "sum": 7303,
+     "n": 33
+    },
+    {
+     "stop": 2,
+     "sum": 7149,
+     "n": 33
+    },
+    {
+     "stop": 3,
+     "sum": 6764,
+     "n": 33
+    },
+    {
+     "stop": 4,
+     "sum": 6588,
+     "n": 33
+    },
+    {
+     "stop": 5,
+     "sum": 6577,
+     "n": 33
+    },
+    {
+     "stop": 6,
+     "sum": 6401,
+     "n": 33
+    },
+    {
+     "stop": 7,
+     "sum": 6247,
+     "n": 33
+    },
+    {
+     "stop": 8,
+     "sum": 6059,
+     "n": 33
+    },
+    {
+     "stop": 9,
+     "sum": 5691,
+     "n": 33
+    },
+    {
+     "stop": 10,
+     "sum": 5514,
+     "n": 33
+    },
+    {
+     "stop": 11,
+     "sum": 5490,
+     "n": 33
+    },
+    {
+     "stop": 12,
+     "sum": 5397,
+     "n": 33
+    },
+    {
+     "stop": 13,
+     "sum": 4947,
+     "n": 33
+    },
+    {
+     "stop": 14,
+     "sum": 4327,
+     "n": 33
+    },
+    {
+     "stop": 15,
+     "sum": 3796,
+     "n": 33
+    },
+    {
+     "stop": 16,
+     "sum": 3185,
+     "n": 33
+    },
+    {
+     "stop": 17,
+     "sum": 2662,
+     "n": 33
+    },
+    {
+     "stop": 18,
+     "sum": 2387,
+     "n": 33
+    },
+    {
+     "stop": 19,
+     "sum": 2035,
+     "n": 33
+    },
+    {
+     "stop": 20,
+     "sum": 1749,
+     "n": 33
+    },
+    {
+     "stop": 21,
+     "sum": 1529,
+     "n": 33
+    },
+    {
+     "stop": 22,
+     "sum": 1507,
+     "n": 33
+    },
+    {
+     "stop": 23,
+     "sum": 1320,
+     "n": 33
+    },
+    {
+     "stop": 24,
+     "sum": 935,
+     "n": 33
+    },
+    {
+     "stop": 25,
+     "sum": 649,
+     "n": 33
+    },
+    {
+     "stop": 26,
+     "sum": 429,
+     "n": 33
+    },
+    {
+     "stop": 27,
+     "sum": 341,
+     "n": 33
+    },
+    {
+     "stop": 28,
+     "sum": 121,
+     "n": 33
+    },
+    {
+     "stop": 29,
+     "sum": -110,
+     "n": 33
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 22,
+   "n": 404,
+   "avg": 44,
+   "med": 40,
+   "p90": 197,
+   "max": 197,
+   "late": 0,
+   "veh": 397,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 50465,
+     "n": 119
+    },
+    {
+     "stop": 1,
+     "sum": 26093,
+     "n": 119
+    },
+    {
+     "stop": 2,
+     "sum": 25609,
+     "n": 119
+    },
+    {
+     "stop": 3,
+     "sum": 24442,
+     "n": 119
+    },
+    {
+     "stop": 4,
+     "sum": 24002,
+     "n": 119
+    },
+    {
+     "stop": 5,
+     "sum": 23718,
+     "n": 119
+    },
+    {
+     "stop": 6,
+     "sum": 23085,
+     "n": 119
+    },
+    {
+     "stop": 7,
+     "sum": 22525,
+     "n": 119
+    },
+    {
+     "stop": 8,
+     "sum": 21812,
+     "n": 119
+    },
+    {
+     "stop": 9,
+     "sum": 20371,
+     "n": 119
+    },
+    {
+     "stop": 10,
+     "sum": 19622,
+     "n": 119
+    },
+    {
+     "stop": 11,
+     "sum": 19034,
+     "n": 119
+    },
+    {
+     "stop": 12,
+     "sum": 18705,
+     "n": 119
+    },
+    {
+     "stop": 13,
+     "sum": 16912,
+     "n": 119
+    },
+    {
+     "stop": 14,
+     "sum": 15367,
+     "n": 119
+    },
+    {
+     "stop": 15,
+     "sum": 13920,
+     "n": 119
+    },
+    {
+     "stop": 16,
+     "sum": 11272,
+     "n": 119
+    },
+    {
+     "stop": 17,
+     "sum": 11087,
+     "n": 119
+    },
+    {
+     "stop": 18,
+     "sum": 9797,
+     "n": 119
+    },
+    {
+     "stop": 19,
+     "sum": 9023,
+     "n": 119
+    },
+    {
+     "stop": 20,
+     "sum": 8783,
+     "n": 119
+    },
+    {
+     "stop": 21,
+     "sum": 8100,
+     "n": 119
+    },
+    {
+     "stop": 22,
+     "sum": 6497,
+     "n": 119
+    },
+    {
+     "stop": 23,
+     "sum": 5870,
+     "n": 119
+    },
+    {
+     "stop": 24,
+     "sum": 5587,
+     "n": 119
+    },
+    {
+     "stop": 25,
+     "sum": 3942,
+     "n": 119
+    },
+    {
+     "stop": 26,
+     "sum": 3308,
+     "n": 119
+    },
+    {
+     "stop": 27,
+     "sum": 1915,
+     "n": 119
+    },
+    {
+     "stop": 28,
+     "sum": 1693,
+     "n": 119
+    },
+    {
+     "stop": 29,
+     "sum": 115,
+     "n": 119
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 21,
+   "n": 479,
+   "avg": 55,
+   "med": 9,
+   "p90": 197,
+   "max": 197,
+   "late": 0,
+   "veh": 623,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 166629,
+     "n": 120
+    },
+    {
+     "stop": 1,
+     "sum": 49050,
+     "n": 174
+    },
+    {
+     "stop": 2,
+     "sum": 33654,
+     "n": 120
+    },
+    {
+     "stop": 3,
+     "sum": 33390,
+     "n": 120
+    },
+    {
+     "stop": 4,
+     "sum": 31482,
+     "n": 120
+    },
+    {
+     "stop": 5,
+     "sum": 31188,
+     "n": 120
+    },
+    {
+     "stop": 6,
+     "sum": 29994,
+     "n": 120
+    },
+    {
+     "stop": 7,
+     "sum": 29898,
+     "n": 120
+    },
+    {
+     "stop": 8,
+     "sum": 29418,
+     "n": 120
+    },
+    {
+     "stop": 9,
+     "sum": 28290,
+     "n": 120
+    },
+    {
+     "stop": 10,
+     "sum": 26394,
+     "n": 120
+    },
+    {
+     "stop": 11,
+     "sum": 26136,
+     "n": 120
+    },
+    {
+     "stop": 12,
+     "sum": 24162,
+     "n": 120
+    },
+    {
+     "stop": 13,
+     "sum": 22836,
+     "n": 120
+    },
+    {
+     "stop": 14,
+     "sum": 22026,
+     "n": 120
+    },
+    {
+     "stop": 15,
+     "sum": 21486,
+     "n": 120
+    },
+    {
+     "stop": 16,
+     "sum": 20916,
+     "n": 120
+    },
+    {
+     "stop": 17,
+     "sum": 20496,
+     "n": 66
+    },
+    {
+     "stop": 18,
+     "sum": 20046,
+     "n": 120
+    },
+    {
+     "stop": 19,
+     "sum": 19662,
+     "n": 120
+    },
+    {
+     "stop": 20,
+     "sum": 19416,
+     "n": 66
+    },
+    {
+     "stop": 21,
+     "sum": 18588,
+     "n": 120
+    },
+    {
+     "stop": 22,
+     "sum": 18354,
+     "n": 66
+    },
+    {
+     "stop": 23,
+     "sum": 18324,
+     "n": 120
+    },
+    {
+     "stop": 24,
+     "sum": 17982,
+     "n": 120
+    },
+    {
+     "stop": 25,
+     "sum": 15240,
+     "n": 66
+    },
+    {
+     "stop": 26,
+     "sum": 14376,
+     "n": 66
+    },
+    {
+     "stop": 27,
+     "sum": 13932,
+     "n": 120
+    },
+    {
+     "stop": 28,
+     "sum": 12828,
+     "n": 66
+    },
+    {
+     "stop": 29,
+     "sum": 11748,
+     "n": 120
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 20,
+   "n": 370,
+   "avg": 94,
+   "med": 86,
+   "p90": 280,
+   "max": 280,
+   "late": 0,
+   "veh": 659,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 51065,
+     "n": 152
+    },
+    {
+     "stop": 1,
+     "sum": 47457,
+     "n": 154
+    },
+    {
+     "stop": 2,
+     "sum": 46386,
+     "n": 152
+    },
+    {
+     "stop": 3,
+     "sum": 46210,
+     "n": 152
+    },
+    {
+     "stop": 4,
+     "sum": 45614,
+     "n": 152
+    },
+    {
+     "stop": 5,
+     "sum": 44402,
+     "n": 152
+    },
+    {
+     "stop": 6,
+     "sum": 42044,
+     "n": 152
+    },
+    {
+     "stop": 7,
+     "sum": 38374,
+     "n": 157
+    },
+    {
+     "stop": 8,
+     "sum": 37842,
+     "n": 152
+    },
+    {
+     "stop": 9,
+     "sum": 37283,
+     "n": 152
+    },
+    {
+     "stop": 10,
+     "sum": 36493,
+     "n": 152
+    },
+    {
+     "stop": 11,
+     "sum": 35778,
+     "n": 153
+    },
+    {
+     "stop": 12,
+     "sum": 34199,
+     "n": 152
+    },
+    {
+     "stop": 13,
+     "sum": 32645,
+     "n": 153
+    },
+    {
+     "stop": 14,
+     "sum": 31714,
+     "n": 152
+    },
+    {
+     "stop": 15,
+     "sum": 30035,
+     "n": 153
+    },
+    {
+     "stop": 16,
+     "sum": 28906,
+     "n": 152
+    },
+    {
+     "stop": 17,
+     "sum": 28045,
+     "n": 151
+    },
+    {
+     "stop": 18,
+     "sum": 27186,
+     "n": 152
+    },
+    {
+     "stop": 19,
+     "sum": 26468,
+     "n": 153
+    },
+    {
+     "stop": 20,
+     "sum": 24747,
+     "n": 150
+    },
+    {
+     "stop": 21,
+     "sum": 23811,
+     "n": 153
+    },
+    {
+     "stop": 22,
+     "sum": 20054,
+     "n": 152
+    },
+    {
+     "stop": 23,
+     "sum": 18285,
+     "n": 156
+    },
+    {
+     "stop": 24,
+     "sum": 17747,
+     "n": 124
+    },
+    {
+     "stop": 25,
+     "sum": 14465,
+     "n": 151
+    },
+    {
+     "stop": 26,
+     "sum": 12764,
+     "n": 143
+    },
+    {
+     "stop": 27,
+     "sum": 11688,
+     "n": 113
+    },
+    {
+     "stop": 28,
+     "sum": 10413,
+     "n": 105
+    },
+    {
+     "stop": 29,
+     "sum": 7599,
+     "n": 92
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 19,
+   "n": 236,
+   "avg": 43,
+   "med": 0,
+   "p90": 287,
+   "max": 287,
+   "late": 0,
+   "veh": 544,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 13466,
+     "n": 44
+    },
+    {
+     "stop": 1,
+     "sum": 13238,
+     "n": 44
+    },
+    {
+     "stop": 2,
+     "sum": 12896,
+     "n": 44
+    },
+    {
+     "stop": 3,
+     "sum": 12808,
+     "n": 44
+    },
+    {
+     "stop": 4,
+     "sum": 12694,
+     "n": 44
+    },
+    {
+     "stop": 5,
+     "sum": 12463,
+     "n": 44
+    },
+    {
+     "stop": 6,
+     "sum": 12000,
+     "n": 44
+    },
+    {
+     "stop": 7,
+     "sum": 11007,
+     "n": 44
+    },
+    {
+     "stop": 8,
+     "sum": 10890,
+     "n": 44
+    },
+    {
+     "stop": 9,
+     "sum": 10859,
+     "n": 44
+    },
+    {
+     "stop": 10,
+     "sum": 10791,
+     "n": 44
+    },
+    {
+     "stop": 11,
+     "sum": 10764,
+     "n": 44
+    },
+    {
+     "stop": 12,
+     "sum": 10329,
+     "n": 44
+    },
+    {
+     "stop": 13,
+     "sum": 10204,
+     "n": 44
+    },
+    {
+     "stop": 14,
+     "sum": 9988,
+     "n": 44
+    },
+    {
+     "stop": 15,
+     "sum": 9205,
+     "n": 44
+    },
+    {
+     "stop": 16,
+     "sum": 8689,
+     "n": 44
+    },
+    {
+     "stop": 17,
+     "sum": 8599,
+     "n": 44
+    },
+    {
+     "stop": 18,
+     "sum": 8403,
+     "n": 44
+    },
+    {
+     "stop": 19,
+     "sum": 8365,
+     "n": 44
+    },
+    {
+     "stop": 20,
+     "sum": 6559,
+     "n": 44
+    },
+    {
+     "stop": 21,
+     "sum": 6083,
+     "n": 44
+    },
+    {
+     "stop": 22,
+     "sum": 5937,
+     "n": 44
+    },
+    {
+     "stop": 23,
+     "sum": 5541,
+     "n": 44
+    },
+    {
+     "stop": 24,
+     "sum": 5541,
+     "n": 44
+    },
+    {
+     "stop": 25,
+     "sum": 3520,
+     "n": 44
+    },
+    {
+     "stop": 26,
+     "sum": 2200,
+     "n": 44
+    },
+    {
+     "stop": 27,
+     "sum": 1892,
+     "n": 44
+    },
+    {
+     "stop": 28,
+     "sum": 748,
+     "n": 44
+    },
+    {
+     "stop": 29,
+     "sum": 44,
+     "n": 44
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 18,
+   "n": 58,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 454,
+   "res_n": 0,
+   "stops": []
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 16,
+   "n": 111,
+   "avg": 333,
+   "med": 454,
+   "p90": 454,
+   "max": 454,
+   "late": 49,
+   "veh": 382,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 59764,
+     "n": 110
+    },
+    {
+     "stop": 1,
+     "sum": 45619,
+     "n": 60
+    },
+    {
+     "stop": 2,
+     "sum": 44379,
+     "n": 60
+    },
+    {
+     "stop": 3,
+     "sum": 44205,
+     "n": 60
+    },
+    {
+     "stop": 4,
+     "sum": 43583,
+     "n": 60
+    },
+    {
+     "stop": 5,
+     "sum": 41819,
+     "n": 60
+    },
+    {
+     "stop": 6,
+     "sum": 40875,
+     "n": 60
+    },
+    {
+     "stop": 7,
+     "sum": 37646,
+     "n": 61
+    },
+    {
+     "stop": 8,
+     "sum": 36511,
+     "n": 62
+    },
+    {
+     "stop": 9,
+     "sum": 35430,
+     "n": 63
+    },
+    {
+     "stop": 10,
+     "sum": 33206,
+     "n": 60
+    },
+    {
+     "stop": 11,
+     "sum": 32552,
+     "n": 62
+    },
+    {
+     "stop": 12,
+     "sum": 31113,
+     "n": 63
+    },
+    {
+     "stop": 13,
+     "sum": 30600,
+     "n": 63
+    },
+    {
+     "stop": 14,
+     "sum": 29578,
+     "n": 63
+    },
+    {
+     "stop": 15,
+     "sum": 28905,
+     "n": 63
+    },
+    {
+     "stop": 16,
+     "sum": 28592,
+     "n": 61
+    },
+    {
+     "stop": 17,
+     "sum": 26820,
+     "n": 63
+    },
+    {
+     "stop": 18,
+     "sum": 25220,
+     "n": 63
+    },
+    {
+     "stop": 19,
+     "sum": 25074,
+     "n": 63
+    },
+    {
+     "stop": 20,
+     "sum": 22437,
+     "n": 63
+    },
+    {
+     "stop": 21,
+     "sum": 22391,
+     "n": 63
+    },
+    {
+     "stop": 22,
+     "sum": 21741,
+     "n": 62
+    },
+    {
+     "stop": 23,
+     "sum": 20893,
+     "n": 63
+    },
+    {
+     "stop": 24,
+     "sum": 19735,
+     "n": 62
+    },
+    {
+     "stop": 25,
+     "sum": 18338,
+     "n": 61
+    },
+    {
+     "stop": 26,
+     "sum": 17632,
+     "n": 62
+    },
+    {
+     "stop": 27,
+     "sum": 17388,
+     "n": 62
+    },
+    {
+     "stop": 28,
+     "sum": 16715,
+     "n": 63
+    },
+    {
+     "stop": 29,
+     "sum": 15455,
+     "n": 63
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 15,
+   "n": 265,
+   "avg": 249,
+   "med": 292,
+   "p90": 420,
+   "max": 420,
+   "late": 85,
+   "veh": 342,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 109402,
+     "n": 145
+    },
+    {
+     "stop": 1,
+     "sum": 85619,
+     "n": 144
+    },
+    {
+     "stop": 2,
+     "sum": 80977,
+     "n": 144
+    },
+    {
+     "stop": 3,
+     "sum": 80005,
+     "n": 144
+    },
+    {
+     "stop": 4,
+     "sum": 79822,
+     "n": 144
+    },
+    {
+     "stop": 5,
+     "sum": 77085,
+     "n": 144
+    },
+    {
+     "stop": 6,
+     "sum": 73151,
+     "n": 144
+    },
+    {
+     "stop": 7,
+     "sum": 65276,
+     "n": 144
+    },
+    {
+     "stop": 8,
+     "sum": 64325,
+     "n": 154
+    },
+    {
+     "stop": 9,
+     "sum": 63712,
+     "n": 144
+    },
+    {
+     "stop": 10,
+     "sum": 63245,
+     "n": 144
+    },
+    {
+     "stop": 11,
+     "sum": 63052,
+     "n": 144
+    },
+    {
+     "stop": 12,
+     "sum": 59370,
+     "n": 146
+    },
+    {
+     "stop": 13,
+     "sum": 55947,
+     "n": 145
+    },
+    {
+     "stop": 14,
+     "sum": 51601,
+     "n": 147
+    },
+    {
+     "stop": 15,
+     "sum": 46882,
+     "n": 136
+    },
+    {
+     "stop": 16,
+     "sum": 44975,
+     "n": 136
+    },
+    {
+     "stop": 17,
+     "sum": 41647,
+     "n": 115
+    },
+    {
+     "stop": 18,
+     "sum": 41176,
+     "n": 112
+    },
+    {
+     "stop": 19,
+     "sum": 40694,
+     "n": 107
+    },
+    {
+     "stop": 20,
+     "sum": 35894,
+     "n": 111
+    },
+    {
+     "stop": 21,
+     "sum": 35092,
+     "n": 102
+    },
+    {
+     "stop": 22,
+     "sum": 32740,
+     "n": 123
+    },
+    {
+     "stop": 23,
+     "sum": 31299,
+     "n": 137
+    },
+    {
+     "stop": 24,
+     "sum": 29457,
+     "n": 108
+    },
+    {
+     "stop": 25,
+     "sum": 27553,
+     "n": 99
+    },
+    {
+     "stop": 26,
+     "sum": 26248,
+     "n": 118
+    },
+    {
+     "stop": 27,
+     "sum": 25725,
+     "n": 113
+    },
+    {
+     "stop": 28,
+     "sum": 25427,
+     "n": 91
+    },
+    {
+     "stop": 29,
+     "sum": 24926,
+     "n": 105
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 14,
+   "n": 339,
+   "avg": 264,
+   "med": 360,
+   "p90": 420,
+   "max": 420,
+   "late": 169,
+   "veh": 348,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 115779,
+     "n": 207
+    },
+    {
+     "stop": 1,
+     "sum": 99192,
+     "n": 207
+    },
+    {
+     "stop": 2,
+     "sum": 98004,
+     "n": 207
+    },
+    {
+     "stop": 3,
+     "sum": 96166,
+     "n": 207
+    },
+    {
+     "stop": 4,
+     "sum": 95970,
+     "n": 207
+    },
+    {
+     "stop": 5,
+     "sum": 93851,
+     "n": 207
+    },
+    {
+     "stop": 6,
+     "sum": 90264,
+     "n": 207
+    },
+    {
+     "stop": 7,
+     "sum": 83356,
+     "n": 207
+    },
+    {
+     "stop": 8,
+     "sum": 82469,
+     "n": 207
+    },
+    {
+     "stop": 9,
+     "sum": 82140,
+     "n": 207
+    },
+    {
+     "stop": 10,
+     "sum": 81712,
+     "n": 207
+    },
+    {
+     "stop": 11,
+     "sum": 80742,
+     "n": 207
+    },
+    {
+     "stop": 12,
+     "sum": 75266,
+     "n": 205
+    },
+    {
+     "stop": 13,
+     "sum": 72428,
+     "n": 205
+    },
+    {
+     "stop": 14,
+     "sum": 66578,
+     "n": 199
+    },
+    {
+     "stop": 15,
+     "sum": 60065,
+     "n": 191
+    },
+    {
+     "stop": 16,
+     "sum": 56840,
+     "n": 188
+    },
+    {
+     "stop": 17,
+     "sum": 52903,
+     "n": 144
+    },
+    {
+     "stop": 18,
+     "sum": 52062,
+     "n": 138
+    },
+    {
+     "stop": 19,
+     "sum": 50775,
+     "n": 135
+    },
+    {
+     "stop": 20,
+     "sum": 48847,
+     "n": 85
+    },
+    {
+     "stop": 21,
+     "sum": 48033,
+     "n": 104
+    },
+    {
+     "stop": 22,
+     "sum": 47392,
+     "n": 97
+    },
+    {
+     "stop": 23,
+     "sum": 47012,
+     "n": 101
+    },
+    {
+     "stop": 24,
+     "sum": 46042,
+     "n": 70
+    },
+    {
+     "stop": 25,
+     "sum": 45640,
+     "n": 132
+    },
+    {
+     "stop": 26,
+     "sum": 45087,
+     "n": 81
+    },
+    {
+     "stop": 27,
+     "sum": 44752,
+     "n": 218
+    },
+    {
+     "stop": 28,
+     "sum": 43671,
+     "n": 72
+    },
+    {
+     "stop": 29,
+     "sum": 41990,
+     "n": 103
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 13,
+   "n": 403,
+   "avg": 147,
+   "med": 141,
+   "p90": 379,
+   "max": 379,
+   "late": 92,
+   "veh": 347,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 71874,
+     "n": 158
+    },
+    {
+     "stop": 1,
+     "sum": 64781,
+     "n": 151
+    },
+    {
+     "stop": 2,
+     "sum": 64199,
+     "n": 151
+    },
+    {
+     "stop": 3,
+     "sum": 63752,
+     "n": 151
+    },
+    {
+     "stop": 4,
+     "sum": 63295,
+     "n": 151
+    },
+    {
+     "stop": 5,
+     "sum": 62550,
+     "n": 151
+    },
+    {
+     "stop": 6,
+     "sum": 59421,
+     "n": 153
+    },
+    {
+     "stop": 7,
+     "sum": 53727,
+     "n": 151
+    },
+    {
+     "stop": 8,
+     "sum": 53542,
+     "n": 150
+    },
+    {
+     "stop": 9,
+     "sum": 53029,
+     "n": 150
+    },
+    {
+     "stop": 10,
+     "sum": 51779,
+     "n": 149
+    },
+    {
+     "stop": 11,
+     "sum": 51330,
+     "n": 149
+    },
+    {
+     "stop": 12,
+     "sum": 48286,
+     "n": 150
+    },
+    {
+     "stop": 13,
+     "sum": 46377,
+     "n": 150
+    },
+    {
+     "stop": 14,
+     "sum": 41512,
+     "n": 147
+    },
+    {
+     "stop": 15,
+     "sum": 38745,
+     "n": 144
+    },
+    {
+     "stop": 16,
+     "sum": 36366,
+     "n": 144
+    },
+    {
+     "stop": 17,
+     "sum": 35073,
+     "n": 141
+    },
+    {
+     "stop": 18,
+     "sum": 34375,
+     "n": 127
+    },
+    {
+     "stop": 19,
+     "sum": 33474,
+     "n": 123
+    },
+    {
+     "stop": 20,
+     "sum": 32961,
+     "n": 120
+    },
+    {
+     "stop": 21,
+     "sum": 32493,
+     "n": 108
+    },
+    {
+     "stop": 22,
+     "sum": 31897,
+     "n": 95
+    },
+    {
+     "stop": 23,
+     "sum": 30968,
+     "n": 98
+    },
+    {
+     "stop": 24,
+     "sum": 30480,
+     "n": 117
+    },
+    {
+     "stop": 25,
+     "sum": 30007,
+     "n": 97
+    },
+    {
+     "stop": 26,
+     "sum": 29499,
+     "n": 104
+    },
+    {
+     "stop": 27,
+     "sum": 28991,
+     "n": 118
+    },
+    {
+     "stop": 28,
+     "sum": 28415,
+     "n": 118
+    },
+    {
+     "stop": 29,
+     "sum": 27729,
+     "n": 109
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 12,
+   "n": 515,
+   "avg": 142,
+   "med": 141,
+   "p90": 442,
+   "max": 442,
+   "late": 63,
+   "veh": 343,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 114711,
+     "n": 165
+    },
+    {
+     "stop": 1,
+     "sum": 89855,
+     "n": 216
+    },
+    {
+     "stop": 2,
+     "sum": 76097,
+     "n": 157
+    },
+    {
+     "stop": 3,
+     "sum": 75193,
+     "n": 153
+    },
+    {
+     "stop": 4,
+     "sum": 73948,
+     "n": 149
+    },
+    {
+     "stop": 5,
+     "sum": 72645,
+     "n": 162
+    },
+    {
+     "stop": 6,
+     "sum": 70598,
+     "n": 155
+    },
+    {
+     "stop": 7,
+     "sum": 68460,
+     "n": 159
+    },
+    {
+     "stop": 8,
+     "sum": 67251,
+     "n": 146
+    },
+    {
+     "stop": 9,
+     "sum": 66377,
+     "n": 146
+    },
+    {
+     "stop": 10,
+     "sum": 65653,
+     "n": 147
+    },
+    {
+     "stop": 11,
+     "sum": 64813,
+     "n": 147
+    },
+    {
+     "stop": 12,
+     "sum": 63712,
+     "n": 157
+    },
+    {
+     "stop": 13,
+     "sum": 62268,
+     "n": 144
+    },
+    {
+     "stop": 14,
+     "sum": 60744,
+     "n": 154
+    },
+    {
+     "stop": 15,
+     "sum": 58806,
+     "n": 137
+    },
+    {
+     "stop": 16,
+     "sum": 56720,
+     "n": 137
+    },
+    {
+     "stop": 17,
+     "sum": 53980,
+     "n": 139
+    },
+    {
+     "stop": 18,
+     "sum": 53275,
+     "n": 135
+    },
+    {
+     "stop": 19,
+     "sum": 52325,
+     "n": 135
+    },
+    {
+     "stop": 20,
+     "sum": 51768,
+     "n": 133
+    },
+    {
+     "stop": 21,
+     "sum": 50065,
+     "n": 133
+    },
+    {
+     "stop": 22,
+     "sum": 48926,
+     "n": 134
+    },
+    {
+     "stop": 23,
+     "sum": 46536,
+     "n": 134
+    },
+    {
+     "stop": 24,
+     "sum": 43480,
+     "n": 141
+    },
+    {
+     "stop": 25,
+     "sum": 42076,
+     "n": 147
+    },
+    {
+     "stop": 26,
+     "sum": 40983,
+     "n": 147
+    },
+    {
+     "stop": 27,
+     "sum": 39336,
+     "n": 150
+    },
+    {
+     "stop": 28,
+     "sum": 38333,
+     "n": 151
+    },
+    {
+     "stop": 29,
+     "sum": 36548,
+     "n": 150
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 11,
+   "n": 466,
+   "avg": 157,
+   "med": 150,
+   "p90": 442,
+   "max": 442,
+   "late": 84,
+   "veh": 363,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 129748,
+     "n": 129
+    },
+    {
+     "stop": 1,
+     "sum": 76052,
+     "n": 196
+    },
+    {
+     "stop": 2,
+     "sum": 66512,
+     "n": 130
+    },
+    {
+     "stop": 3,
+     "sum": 65474,
+     "n": 132
+    },
+    {
+     "stop": 4,
+     "sum": 64796,
+     "n": 128
+    },
+    {
+     "stop": 5,
+     "sum": 64240,
+     "n": 130
+    },
+    {
+     "stop": 6,
+     "sum": 63655,
+     "n": 131
+    },
+    {
+     "stop": 7,
+     "sum": 62600,
+     "n": 131
+    },
+    {
+     "stop": 8,
+     "sum": 61876,
+     "n": 140
+    },
+    {
+     "stop": 9,
+     "sum": 60883,
+     "n": 158
+    },
+    {
+     "stop": 10,
+     "sum": 59090,
+     "n": 132
+    },
+    {
+     "stop": 11,
+     "sum": 55769,
+     "n": 129
+    },
+    {
+     "stop": 12,
+     "sum": 54080,
+     "n": 129
+    },
+    {
+     "stop": 13,
+     "sum": 51693,
+     "n": 129
+    },
+    {
+     "stop": 14,
+     "sum": 50741,
+     "n": 128
+    },
+    {
+     "stop": 15,
+     "sum": 49081,
+     "n": 132
+    },
+    {
+     "stop": 16,
+     "sum": 47640,
+     "n": 123
+    },
+    {
+     "stop": 17,
+     "sum": 46100,
+     "n": 124
+    },
+    {
+     "stop": 18,
+     "sum": 45539,
+     "n": 123
+    },
+    {
+     "stop": 19,
+     "sum": 44182,
+     "n": 127
+    },
+    {
+     "stop": 20,
+     "sum": 43609,
+     "n": 120
+    },
+    {
+     "stop": 21,
+     "sum": 42876,
+     "n": 120
+    },
+    {
+     "stop": 22,
+     "sum": 41408,
+     "n": 121
+    },
+    {
+     "stop": 23,
+     "sum": 40220,
+     "n": 127
+    },
+    {
+     "stop": 24,
+     "sum": 38845,
+     "n": 123
+    },
+    {
+     "stop": 25,
+     "sum": 36846,
+     "n": 124
+    },
+    {
+     "stop": 26,
+     "sum": 35776,
+     "n": 124
+    },
+    {
+     "stop": 27,
+     "sum": 35102,
+     "n": 123
+    },
+    {
+     "stop": 28,
+     "sum": 34332,
+     "n": 123
+    },
+    {
+     "stop": 29,
+     "sum": 33371,
+     "n": 121
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 10,
+   "n": 542,
+   "avg": 105,
+   "med": 53,
+   "p90": 442,
+   "max": 442,
+   "late": 132,
+   "veh": 380,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 160216,
+     "n": 114
+    },
+    {
+     "stop": 1,
+     "sum": 91636,
+     "n": 159
+    },
+    {
+     "stop": 2,
+     "sum": 90289,
+     "n": 170
+    },
+    {
+     "stop": 3,
+     "sum": 88132,
+     "n": 168
+    },
+    {
+     "stop": 4,
+     "sum": 86726,
+     "n": 161
+    },
+    {
+     "stop": 5,
+     "sum": 85858,
+     "n": 159
+    },
+    {
+     "stop": 6,
+     "sum": 84814,
+     "n": 161
+    },
+    {
+     "stop": 7,
+     "sum": 83716,
+     "n": 161
+    },
+    {
+     "stop": 8,
+     "sum": 82774,
+     "n": 159
+    },
+    {
+     "stop": 9,
+     "sum": 81781,
+     "n": 223
+    },
+    {
+     "stop": 10,
+     "sum": 76384,
+     "n": 159
+    },
+    {
+     "stop": 11,
+     "sum": 65212,
+     "n": 159
+    },
+    {
+     "stop": 12,
+     "sum": 60668,
+     "n": 159
+    },
+    {
+     "stop": 13,
+     "sum": 54209,
+     "n": 159
+    },
+    {
+     "stop": 14,
+     "sum": 51194,
+     "n": 135
+    },
+    {
+     "stop": 15,
+     "sum": 43968,
+     "n": 159
+    },
+    {
+     "stop": 16,
+     "sum": 42019,
+     "n": 159
+    },
+    {
+     "stop": 17,
+     "sum": 39314,
+     "n": 159
+    },
+    {
+     "stop": 18,
+     "sum": 36195,
+     "n": 159
+    },
+    {
+     "stop": 19,
+     "sum": 28900,
+     "n": 158
+    },
+    {
+     "stop": 20,
+     "sum": 28036,
+     "n": 157
+    },
+    {
+     "stop": 21,
+     "sum": 27612,
+     "n": 154
+    },
+    {
+     "stop": 22,
+     "sum": 26831,
+     "n": 154
+    },
+    {
+     "stop": 23,
+     "sum": 23778,
+     "n": 149
+    },
+    {
+     "stop": 24,
+     "sum": 19615,
+     "n": 146
+    },
+    {
+     "stop": 25,
+     "sum": 18325,
+     "n": 147
+    },
+    {
+     "stop": 26,
+     "sum": 15723,
+     "n": 143
+    },
+    {
+     "stop": 27,
+     "sum": 14694,
+     "n": 91
+    },
+    {
+     "stop": 28,
+     "sum": 14082,
+     "n": 133
+    },
+    {
+     "stop": 29,
+     "sum": 13549,
+     "n": 90
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 9,
+   "n": 569,
+   "avg": 87,
+   "med": 65,
+   "p90": 313,
+   "max": 416,
+   "late": 39,
+   "veh": 348,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 154418,
+     "n": 215
+    },
+    {
+     "stop": 1,
+     "sum": 65812,
+     "n": 319
+    },
+    {
+     "stop": 2,
+     "sum": 64401,
+     "n": 223
+    },
+    {
+     "stop": 3,
+     "sum": 63047,
+     "n": 204
+    },
+    {
+     "stop": 4,
+     "sum": 62435,
+     "n": 198
+    },
+    {
+     "stop": 5,
+     "sum": 61810,
+     "n": 198
+    },
+    {
+     "stop": 6,
+     "sum": 61083,
+     "n": 198
+    },
+    {
+     "stop": 7,
+     "sum": 60422,
+     "n": 196
+    },
+    {
+     "stop": 8,
+     "sum": 59680,
+     "n": 198
+    },
+    {
+     "stop": 9,
+     "sum": 58537,
+     "n": 198
+    },
+    {
+     "stop": 10,
+     "sum": 54276,
+     "n": 188
+    },
+    {
+     "stop": 11,
+     "sum": 50702,
+     "n": 194
+    },
+    {
+     "stop": 12,
+     "sum": 48473,
+     "n": 196
+    },
+    {
+     "stop": 13,
+     "sum": 46912,
+     "n": 197
+    },
+    {
+     "stop": 14,
+     "sum": 43858,
+     "n": 190
+    },
+    {
+     "stop": 15,
+     "sum": 41930,
+     "n": 197
+    },
+    {
+     "stop": 16,
+     "sum": 40204,
+     "n": 200
+    },
+    {
+     "stop": 17,
+     "sum": 38368,
+     "n": 213
+    },
+    {
+     "stop": 18,
+     "sum": 36298,
+     "n": 178
+    },
+    {
+     "stop": 19,
+     "sum": 32960,
+     "n": 201
+    },
+    {
+     "stop": 20,
+     "sum": 31774,
+     "n": 192
+    },
+    {
+     "stop": 21,
+     "sum": 30237,
+     "n": 212
+    },
+    {
+     "stop": 22,
+     "sum": 29634,
+     "n": 204
+    },
+    {
+     "stop": 23,
+     "sum": 27729,
+     "n": 198
+    },
+    {
+     "stop": 24,
+     "sum": 25294,
+     "n": 168
+    },
+    {
+     "stop": 25,
+     "sum": 23793,
+     "n": 170
+    },
+    {
+     "stop": 26,
+     "sum": 21751,
+     "n": 199
+    },
+    {
+     "stop": 27,
+     "sum": 20800,
+     "n": 149
+    },
+    {
+     "stop": 28,
+     "sum": 19422,
+     "n": 178
+    },
+    {
+     "stop": 29,
+     "sum": 17858,
+     "n": 181
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 8,
+   "n": 902,
+   "avg": 92,
+   "med": 60,
+   "p90": 337,
+   "max": 442,
+   "late": 106,
+   "veh": 451,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 277607,
+     "n": 300
+    },
+    {
+     "stop": 1,
+     "sum": 97686,
+     "n": 421
+    },
+    {
+     "stop": 2,
+     "sum": 66917,
+     "n": 231
+    },
+    {
+     "stop": 3,
+     "sum": 66066,
+     "n": 233
+    },
+    {
+     "stop": 4,
+     "sum": 64109,
+     "n": 220
+    },
+    {
+     "stop": 5,
+     "sum": 63569,
+     "n": 230
+    },
+    {
+     "stop": 6,
+     "sum": 61243,
+     "n": 214
+    },
+    {
+     "stop": 7,
+     "sum": 60616,
+     "n": 215
+    },
+    {
+     "stop": 8,
+     "sum": 59344,
+     "n": 207
+    },
+    {
+     "stop": 9,
+     "sum": 57603,
+     "n": 210
+    },
+    {
+     "stop": 10,
+     "sum": 56678,
+     "n": 215
+    },
+    {
+     "stop": 11,
+     "sum": 55501,
+     "n": 218
+    },
+    {
+     "stop": 12,
+     "sum": 54166,
+     "n": 215
+    },
+    {
+     "stop": 13,
+     "sum": 52729,
+     "n": 214
+    },
+    {
+     "stop": 14,
+     "sum": 51475,
+     "n": 214
+    },
+    {
+     "stop": 15,
+     "sum": 50779,
+     "n": 207
+    },
+    {
+     "stop": 16,
+     "sum": 49005,
+     "n": 203
+    },
+    {
+     "stop": 17,
+     "sum": 47568,
+     "n": 215
+    },
+    {
+     "stop": 18,
+     "sum": 46300,
+     "n": 204
+    },
+    {
+     "stop": 19,
+     "sum": 45714,
+     "n": 215
+    },
+    {
+     "stop": 20,
+     "sum": 43873,
+     "n": 218
+    },
+    {
+     "stop": 21,
+     "sum": 41635,
+     "n": 231
+    },
+    {
+     "stop": 22,
+     "sum": 40151,
+     "n": 257
+    },
+    {
+     "stop": 23,
+     "sum": 38587,
+     "n": 226
+    },
+    {
+     "stop": 24,
+     "sum": 37262,
+     "n": 249
+    },
+    {
+     "stop": 25,
+     "sum": 36254,
+     "n": 243
+    },
+    {
+     "stop": 26,
+     "sum": 35207,
+     "n": 241
+    },
+    {
+     "stop": 27,
+     "sum": 34372,
+     "n": 232
+    },
+    {
+     "stop": 28,
+     "sum": 33305,
+     "n": 260
+    },
+    {
+     "stop": 29,
+     "sum": 32156,
+     "n": 258
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 7,
+   "n": 990,
+   "avg": 65,
+   "med": 53,
+   "p90": 337,
+   "max": 442,
+   "late": 58,
+   "veh": 532,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 65358,
+     "n": 223
+    },
+    {
+     "stop": 1,
+     "sum": 62132,
+     "n": 239
+    },
+    {
+     "stop": 2,
+     "sum": 57413,
+     "n": 199
+    },
+    {
+     "stop": 3,
+     "sum": 56685,
+     "n": 199
+    },
+    {
+     "stop": 4,
+     "sum": 55749,
+     "n": 199
+    },
+    {
+     "stop": 5,
+     "sum": 52234,
+     "n": 203
+    },
+    {
+     "stop": 6,
+     "sum": 47630,
+     "n": 205
+    },
+    {
+     "stop": 7,
+     "sum": 43317,
+     "n": 210
+    },
+    {
+     "stop": 8,
+     "sum": 39166,
+     "n": 193
+    },
+    {
+     "stop": 9,
+     "sum": 37101,
+     "n": 187
+    },
+    {
+     "stop": 10,
+     "sum": 36232,
+     "n": 189
+    },
+    {
+     "stop": 11,
+     "sum": 35319,
+     "n": 184
+    },
+    {
+     "stop": 12,
+     "sum": 34453,
+     "n": 186
+    },
+    {
+     "stop": 13,
+     "sum": 33217,
+     "n": 189
+    },
+    {
+     "stop": 14,
+     "sum": 32387,
+     "n": 188
+    },
+    {
+     "stop": 15,
+     "sum": 31425,
+     "n": 190
+    },
+    {
+     "stop": 16,
+     "sum": 30592,
+     "n": 190
+    },
+    {
+     "stop": 17,
+     "sum": 30127,
+     "n": 190
+    },
+    {
+     "stop": 18,
+     "sum": 29706,
+     "n": 186
+    },
+    {
+     "stop": 19,
+     "sum": 29180,
+     "n": 190
+    },
+    {
+     "stop": 20,
+     "sum": 28740,
+     "n": 188
+    },
+    {
+     "stop": 21,
+     "sum": 27947,
+     "n": 192
+    },
+    {
+     "stop": 22,
+     "sum": 27247,
+     "n": 187
+    },
+    {
+     "stop": 23,
+     "sum": 26613,
+     "n": 178
+    },
+    {
+     "stop": 24,
+     "sum": 25902,
+     "n": 185
+    },
+    {
+     "stop": 25,
+     "sum": 25287,
+     "n": 195
+    },
+    {
+     "stop": 26,
+     "sum": 24436,
+     "n": 183
+    },
+    {
+     "stop": 27,
+     "sum": 23553,
+     "n": 194
+    },
+    {
+     "stop": 28,
+     "sum": 22930,
+     "n": 191
+    },
+    {
+     "stop": 29,
+     "sum": 22327,
+     "n": 179
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 6,
+   "n": 893,
+   "avg": 26,
+   "med": 0,
+   "p90": 123,
+   "max": 240,
+   "late": 0,
+   "veh": 471,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 66360,
+     "n": 166
+    },
+    {
+     "stop": 1,
+     "sum": 23183,
+     "n": 112
+    },
+    {
+     "stop": 2,
+     "sum": 22514,
+     "n": 112
+    },
+    {
+     "stop": 3,
+     "sum": 21923,
+     "n": 112
+    },
+    {
+     "stop": 4,
+     "sum": 21522,
+     "n": 112
+    },
+    {
+     "stop": 5,
+     "sum": 21122,
+     "n": 112
+    },
+    {
+     "stop": 6,
+     "sum": 20632,
+     "n": 112
+    },
+    {
+     "stop": 7,
+     "sum": 20081,
+     "n": 115
+    },
+    {
+     "stop": 8,
+     "sum": 19662,
+     "n": 115
+    },
+    {
+     "stop": 9,
+     "sum": 18968,
+     "n": 116
+    },
+    {
+     "stop": 10,
+     "sum": 18431,
+     "n": 116
+    },
+    {
+     "stop": 11,
+     "sum": 17781,
+     "n": 115
+    },
+    {
+     "stop": 12,
+     "sum": 17190,
+     "n": 112
+    },
+    {
+     "stop": 13,
+     "sum": 16970,
+     "n": 112
+    },
+    {
+     "stop": 14,
+     "sum": 16690,
+     "n": 107
+    },
+    {
+     "stop": 15,
+     "sum": 16406,
+     "n": 104
+    },
+    {
+     "stop": 16,
+     "sum": 16024,
+     "n": 112
+    },
+    {
+     "stop": 17,
+     "sum": 15324,
+     "n": 104
+    },
+    {
+     "stop": 18,
+     "sum": 15041,
+     "n": 99
+    },
+    {
+     "stop": 19,
+     "sum": 14409,
+     "n": 89
+    },
+    {
+     "stop": 20,
+     "sum": 14126,
+     "n": 86
+    },
+    {
+     "stop": 21,
+     "sum": 13622,
+     "n": 86
+    },
+    {
+     "stop": 22,
+     "sum": 12648,
+     "n": 87
+    },
+    {
+     "stop": 23,
+     "sum": 12188,
+     "n": 84
+    },
+    {
+     "stop": 24,
+     "sum": 11614,
+     "n": 90
+    },
+    {
+     "stop": 25,
+     "sum": 10755,
+     "n": 100
+    },
+    {
+     "stop": 26,
+     "sum": 10092,
+     "n": 110
+    },
+    {
+     "stop": 27,
+     "sum": 9486,
+     "n": 105
+    },
+    {
+     "stop": 28,
+     "sum": 9010,
+     "n": 80
+    },
+    {
+     "stop": 29,
+     "sum": 6893,
+     "n": 94
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 5,
+   "n": 657,
+   "avg": 69,
+   "med": 64,
+   "p90": 298,
+   "max": 298,
+   "late": 0,
+   "veh": 321,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 73523,
+     "n": 253
+    },
+    {
+     "stop": 1,
+     "sum": 58198,
+     "n": 186
+    },
+    {
+     "stop": 2,
+     "sum": 52387,
+     "n": 199
+    },
+    {
+     "stop": 3,
+     "sum": 51140,
+     "n": 185
+    },
+    {
+     "stop": 4,
+     "sum": 48524,
+     "n": 202
+    },
+    {
+     "stop": 5,
+     "sum": 47381,
+     "n": 208
+    },
+    {
+     "stop": 6,
+     "sum": 46653,
+     "n": 208
+    },
+    {
+     "stop": 7,
+     "sum": 45841,
+     "n": 208
+    },
+    {
+     "stop": 8,
+     "sum": 45395,
+     "n": 208
+    },
+    {
+     "stop": 9,
+     "sum": 44971,
+     "n": 208
+    },
+    {
+     "stop": 10,
+     "sum": 44415,
+     "n": 208
+    },
+    {
+     "stop": 11,
+     "sum": 43571,
+     "n": 208
+    },
+    {
+     "stop": 12,
+     "sum": 42719,
+     "n": 208
+    },
+    {
+     "stop": 13,
+     "sum": 41597,
+     "n": 205
+    },
+    {
+     "stop": 14,
+     "sum": 40608,
+     "n": 208
+    },
+    {
+     "stop": 15,
+     "sum": 39699,
+     "n": 205
+    },
+    {
+     "stop": 16,
+     "sum": 37851,
+     "n": 208
+    },
+    {
+     "stop": 17,
+     "sum": 33639,
+     "n": 208
+    },
+    {
+     "stop": 18,
+     "sum": 32724,
+     "n": 205
+    },
+    {
+     "stop": 19,
+     "sum": 31051,
+     "n": 194
+    },
+    {
+     "stop": 20,
+     "sum": 28586,
+     "n": 193
+    },
+    {
+     "stop": 21,
+     "sum": 26945,
+     "n": 193
+    },
+    {
+     "stop": 22,
+     "sum": 25309,
+     "n": 160
+    },
+    {
+     "stop": 23,
+     "sum": 21370,
+     "n": 141
+    },
+    {
+     "stop": 24,
+     "sum": 19999,
+     "n": 156
+    },
+    {
+     "stop": 25,
+     "sum": 18906,
+     "n": 126
+    },
+    {
+     "stop": 26,
+     "sum": 18003,
+     "n": 103
+    },
+    {
+     "stop": 27,
+     "sum": 17145,
+     "n": 153
+    },
+    {
+     "stop": 28,
+     "sum": 15300,
+     "n": 107
+    },
+    {
+     "stop": 29,
+     "sum": 13575,
+     "n": 140
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 4,
+   "n": 619,
+   "avg": 61,
+   "med": 4,
+   "p90": 674,
+   "max": 674,
+   "late": 29,
+   "veh": 316,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 41751,
+     "n": 107
+    },
+    {
+     "stop": 1,
+     "sum": 39229,
+     "n": 126
+    },
+    {
+     "stop": 2,
+     "sum": 37814,
+     "n": 115
+    },
+    {
+     "stop": 3,
+     "sum": 37296,
+     "n": 115
+    },
+    {
+     "stop": 4,
+     "sum": 36298,
+     "n": 113
+    },
+    {
+     "stop": 5,
+     "sum": 35984,
+     "n": 114
+    },
+    {
+     "stop": 6,
+     "sum": 35727,
+     "n": 113
+    },
+    {
+     "stop": 7,
+     "sum": 35205,
+     "n": 113
+    },
+    {
+     "stop": 8,
+     "sum": 34958,
+     "n": 113
+    },
+    {
+     "stop": 9,
+     "sum": 34626,
+     "n": 113
+    },
+    {
+     "stop": 10,
+     "sum": 34352,
+     "n": 116
+    },
+    {
+     "stop": 11,
+     "sum": 33918,
+     "n": 115
+    },
+    {
+     "stop": 12,
+     "sum": 33535,
+     "n": 114
+    },
+    {
+     "stop": 13,
+     "sum": 32686,
+     "n": 113
+    },
+    {
+     "stop": 14,
+     "sum": 31855,
+     "n": 113
+    },
+    {
+     "stop": 15,
+     "sum": 31033,
+     "n": 113
+    },
+    {
+     "stop": 16,
+     "sum": 29768,
+     "n": 113
+    },
+    {
+     "stop": 17,
+     "sum": 29131,
+     "n": 113
+    },
+    {
+     "stop": 18,
+     "sum": 28555,
+     "n": 113
+    },
+    {
+     "stop": 19,
+     "sum": 26852,
+     "n": 113
+    },
+    {
+     "stop": 20,
+     "sum": 26124,
+     "n": 113
+    },
+    {
+     "stop": 21,
+     "sum": 25236,
+     "n": 112
+    },
+    {
+     "stop": 22,
+     "sum": 24197,
+     "n": 113
+    },
+    {
+     "stop": 23,
+     "sum": 22750,
+     "n": 101
+    },
+    {
+     "stop": 24,
+     "sum": 21724,
+     "n": 114
+    },
+    {
+     "stop": 25,
+     "sum": 20725,
+     "n": 114
+    },
+    {
+     "stop": 26,
+     "sum": 19709,
+     "n": 72
+    },
+    {
+     "stop": 27,
+     "sum": 18738,
+     "n": 95
+    },
+    {
+     "stop": 28,
+     "sum": 18497,
+     "n": 62
+    },
+    {
+     "stop": 29,
+     "sum": 9126,
+     "n": 46
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 3,
+   "n": 289,
+   "avg": 7,
+   "med": 0,
+   "p90": 408,
+   "max": 408,
+   "late": 2,
+   "veh": 86,
+   "res_n": 0,
+   "stops": [
+    {
+     "stop": 0,
+     "sum": 2115,
+     "n": 12
+    },
+    {
+     "stop": 1,
+     "sum": 2015,
+     "n": 12
+    },
+    {
+     "stop": 2,
+     "sum": 1980,
+     "n": 12
+    },
+    {
+     "stop": 3,
+     "sum": 1961,
+     "n": 12
+    },
+    {
+     "stop": 4,
+     "sum": 1948,
+     "n": 12
+    },
+    {
+     "stop": 5,
+     "sum": 1873,
+     "n": 12
+    },
+    {
+     "stop": 6,
+     "sum": 1823,
+     "n": 12
+    },
+    {
+     "stop": 7,
+     "sum": 1771,
+     "n": 12
+    },
+    {
+     "stop": 8,
+     "sum": 1764,
+     "n": 12
+    },
+    {
+     "stop": 9,
+     "sum": 1727,
+     "n": 12
+    },
+    {
+     "stop": 10,
+     "sum": 1721,
+     "n": 12
+    },
+    {
+     "stop": 11,
+     "sum": 1721,
+     "n": 12
+    },
+    {
+     "stop": 12,
+     "sum": 1661,
+     "n": 12
+    },
+    {
+     "stop": 13,
+     "sum": 1661,
+     "n": 12
+    },
+    {
+     "stop": 14,
+     "sum": 1661,
+     "n": 12
+    },
+    {
+     "stop": 15,
+     "sum": 1661,
+     "n": 12
+    },
+    {
+     "stop": 16,
+     "sum": 1601,
+     "n": 12
+    },
+    {
+     "stop": 17,
+     "sum": 1601,
+     "n": 12
+    },
+    {
+     "stop": 18,
+     "sum": 1594,
+     "n": 12
+    },
+    {
+     "stop": 19,
+     "sum": 1575,
+     "n": 12
+    },
+    {
+     "stop": 20,
+     "sum": 1538,
+     "n": 12
+    },
+    {
+     "stop": 21,
+     "sum": 1529,
+     "n": 12
+    },
+    {
+     "stop": 22,
+     "sum": 1414,
+     "n": 12
+    },
+    {
+     "stop": 23,
+     "sum": 1148,
+     "n": 12
+    },
+    {
+     "stop": 24,
+     "sum": 1108,
+     "n": 12
+    },
+    {
+     "stop": 25,
+     "sum": 1076,
+     "n": 12
+    },
+    {
+     "stop": 26,
+     "sum": 1068,
+     "n": 12
+    },
+    {
+     "stop": 27,
+     "sum": 1020,
+     "n": 12
+    },
+    {
+     "stop": 28,
+     "sum": 724,
+     "n": 12
+    },
+    {
+     "stop": 29,
+     "sum": 120,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "day": "2026-11-21",
+   "hour": 2,
+   "n": 21,
+   "avg": 0,
+   "med": 0,
+   "p90": 0,
+   "max": 0,
+   "late": 0,
+   "veh": 0,
+   "res_n": 0,
+   "stops": []
+  }
+ ],
+ "days": [
+  {
+   "day": "2026-11-30",
+   "n": 16872,
+   "avg": 21,
+   "med": 1,
+   "p90": 524,
+   "max": 524,
+   "late": 195,
+   "veh": 5368,
+   "res_n": 8890
+  },
+  {
+   "day": "2026-11-26",
+   "n": 798,
+   "avg": 32,
+   "med": 0,
+   "p90": 222,
+   "max": 228,
+   "late": 0,
+   "veh": 401,
+   "res_n": 0
+  },
+  {
+   "day": "2026-11-24",
+   "n": 766,
+   "avg": 16,
+   "med": 0,
+   "p90": 142,
+   "max": 174,
+   "late": 0,
+   "veh": 307,
+   "res_n": 0
+  },
+  {
+   "day": "2026-11-22",
+   "n": 6891,
+   "avg": 38,
+   "med": 19,
+   "p90": 399,
+   "max": 399,
+   "late": 188,
+   "veh": 4377,
+   "res_n": 0
+  },
+  {
+   "day": "2026-11-21",
+   "n": 9203,
+   "avg": 93,
+   "med": 53,
+   "p90": 674,
+   "max": 674,
+   "late": 908,
+   "veh": 7770,
+   "res_n": 0
+  },
+  {
+   "day": "2026-11-18",
+   "n": 23126,
+   "avg": 25,
+   "med": 12,
+   "p90": 376,
+   "max": 391,
+   "late": 237,
+   "veh": 7377,
+   "res_n": 13204
+  },
+  {
+   "day": "2026-11-17",
+   "n": 9135,
+   "avg": 70,
+   "med": 0,
+   "p90": 784,
+   "max": 987,
+   "late": 721,
+   "veh": 2856,
+   "res_n": 4727
+  }
+ ],
+ "minutes": [
+  {
+   "t": "00:00",
+   "med": null
+  },
+  {
+   "t": "00:01",
+   "med": null
+  },
+  {
+   "t": "00:02",
+   "med": null
+  },
+  {
+   "t": "00:03",
+   "med": null
+  },
+  {
+   "t": "00:04",
+   "med": null
+  },
+  {
+   "t": "00:05",
+   "med": null
+  },
+  {
+   "t": "00:06",
+   "med": null
+  },
+  {
+   "t": "00:07",
+   "med": null
+  },
+  {
+   "t": "00:08",
+   "med": null
+  },
+  {
+   "t": "00:09",
+   "med": null
+  },
+  {
+   "t": "00:10",
+   "med": null
+  },
+  {
+   "t": "00:11",
+   "med": null
+  },
+  {
+   "t": "00:12",
+   "med": null
+  },
+  {
+   "t": "00:13",
+   "med": null
+  },
+  {
+   "t": "00:14",
+   "med": null
+  },
+  {
+   "t": "00:15",
+   "med": null
+  },
+  {
+   "t": "00:16",
+   "med": null
+  },
+  {
+   "t": "00:17",
+   "med": null
+  },
+  {
+   "t": "00:18",
+   "med": null
+  },
+  {
+   "t": "00:19",
+   "med": null
+  },
+  {
+   "t": "00:20",
+   "med": null
+  },
+  {
+   "t": "00:21",
+   "med": null
+  },
+  {
+   "t": "00:22",
+   "med": null
+  },
+  {
+   "t": "00:23",
+   "med": null
+  },
+  {
+   "t": "00:24",
+   "med": null
+  },
+  {
+   "t": "00:25",
+   "med": null
+  },
+  {
+   "t": "00:26",
+   "med": null
+  },
+  {
+   "t": "00:27",
+   "med": null
+  },
+  {
+   "t": "00:28",
+   "med": null
+  },
+  {
+   "t": "00:29",
+   "med": null
+  },
+  {
+   "t": "00:30",
+   "med": null
+  },
+  {
+   "t": "00:31",
+   "med": null
+  },
+  {
+   "t": "00:32",
+   "med": null
+  },
+  {
+   "t": "00:33",
+   "med": null
+  },
+  {
+   "t": "00:34",
+   "med": null
+  },
+  {
+   "t": "00:35",
+   "med": null
+  },
+  {
+   "t": "00:36",
+   "med": null
+  },
+  {
+   "t": "00:37",
+   "med": null
+  },
+  {
+   "t": "00:38",
+   "med": null
+  },
+  {
+   "t": "00:39",
+   "med": null
+  },
+  {
+   "t": "00:40",
+   "med": null
+  },
+  {
+   "t": "00:41",
+   "med": null
+  },
+  {
+   "t": "00:42",
+   "med": null
+  },
+  {
+   "t": "00:43",
+   "med": null
+  },
+  {
+   "t": "00:44",
+   "med": null
+  },
+  {
+   "t": "00:45",
+   "med": null
+  },
+  {
+   "t": "00:46",
+   "med": null
+  },
+  {
+   "t": "00:47",
+   "med": null
+  },
+  {
+   "t": "00:48",
+   "med": null
+  },
+  {
+   "t": "00:49",
+   "med": null
+  },
+  {
+   "t": "00:50",
+   "med": null
+  },
+  {
+   "t": "00:51",
+   "med": null
+  },
+  {
+   "t": "00:52",
+   "med": null
+  },
+  {
+   "t": "00:53",
+   "med": null
+  },
+  {
+   "t": "00:54",
+   "med": null
+  },
+  {
+   "t": "00:55",
+   "med": null
+  },
+  {
+   "t": "00:56",
+   "med": null
+  },
+  {
+   "t": "00:57",
+   "med": null
+  },
+  {
+   "t": "00:58",
+   "med": null
+  },
+  {
+   "t": "00:59",
+   "med": null
+  },
+  {
+   "t": "01:00",
+   "med": null
+  },
+  {
+   "t": "01:01",
+   "med": null
+  },
+  {
+   "t": "01:02",
+   "med": null
+  },
+  {
+   "t": "01:03",
+   "med": null
+  },
+  {
+   "t": "01:04",
+   "med": null
+  },
+  {
+   "t": "01:05",
+   "med": null
+  },
+  {
+   "t": "01:06",
+   "med": null
+  },
+  {
+   "t": "01:07",
+   "med": null
+  },
+  {
+   "t": "01:08",
+   "med": null
+  },
+  {
+   "t": "01:09",
+   "med": null
+  },
+  {
+   "t": "01:10",
+   "med": null
+  },
+  {
+   "t": "01:11",
+   "med": null
+  },
+  {
+   "t": "01:12",
+   "med": null
+  },
+  {
+   "t": "01:13",
+   "med": null
+  },
+  {
+   "t": "01:14",
+   "med": null
+  },
+  {
+   "t": "01:15",
+   "med": null
+  },
+  {
+   "t": "01:16",
+   "med": null
+  },
+  {
+   "t": "01:17",
+   "med": null
+  },
+  {
+   "t": "01:18",
+   "med": null
+  },
+  {
+   "t": "01:19",
+   "med": null
+  },
+  {
+   "t": "01:20",
+   "med": null
+  },
+  {
+   "t": "01:21",
+   "med": null
+  },
+  {
+   "t": "01:22",
+   "med": null
+  },
+  {
+   "t": "01:23",
+   "med": null
+  },
+  {
+   "t": "01:24",
+   "med": null
+  },
+  {
+   "t": "01:25",
+   "med": null
+  },
+  {
+   "t": "01:26",
+   "med": null
+  },
+  {
+   "t": "01:27",
+   "med": null
+  },
+  {
+   "t": "01:28",
+   "med": null
+  },
+  {
+   "t": "01:29",
+   "med": null
+  },
+  {
+   "t": "01:30",
+   "med": null
+  },
+  {
+   "t": "01:31",
+   "med": null
+  },
+  {
+   "t": "01:32",
+   "med": null
+  },
+  {
+   "t": "01:33",
+   "med": null
+  },
+  {
+   "t": "01:34",
+   "med": null
+  },
+  {
+   "t": "01:35",
+   "med": null
+  },
+  {
+   "t": "01:36",
+   "med": null
+  },
+  {
+   "t": "01:37",
+   "med": null
+  },
+  {
+   "t": "01:38",
+   "med": null
+  },
+  {
+   "t": "01:39",
+   "med": null
+  },
+  {
+   "t": "01:40",
+   "med": null
+  },
+  {
+   "t": "01:41",
+   "med": null
+  },
+  {
+   "t": "01:42",
+   "med": null
+  },
+  {
+   "t": "01:43",
+   "med": null
+  },
+  {
+   "t": "01:44",
+   "med": null
+  },
+  {
+   "t": "01:45",
+   "med": null
+  },
+  {
+   "t": "01:46",
+   "med": null
+  },
+  {
+   "t": "01:47",
+   "med": null
+  },
+  {
+   "t": "01:48",
+   "med": null
+  },
+  {
+   "t": "01:49",
+   "med": null
+  },
+  {
+   "t": "01:50",
+   "med": null
+  },
+  {
+   "t": "01:51",
+   "med": null
+  },
+  {
+   "t": "01:52",
+   "med": null
+  },
+  {
+   "t": "01:53",
+   "med": null
+  },
+  {
+   "t": "01:54",
+   "med": null
+  },
+  {
+   "t": "01:55",
+   "med": null
+  },
+  {
+   "t": "01:56",
+   "med": null
+  },
+  {
+   "t": "01:57",
+   "med": null
+  },
+  {
+   "t": "01:58",
+   "med": null
+  },
+  {
+   "t": "01:59",
+   "med": null
+  },
+  {
+   "t": "02:00",
+   "med": null
+  },
+  {
+   "t": "02:01",
+   "med": null
+  },
+  {
+   "t": "02:02",
+   "med": null
+  },
+  {
+   "t": "02:03",
+   "med": null
+  },
+  {
+   "t": "02:04",
+   "med": null
+  },
+  {
+   "t": "02:05",
+   "med": null
+  },
+  {
+   "t": "02:06",
+   "med": null
+  },
+  {
+   "t": "02:07",
+   "med": null
+  },
+  {
+   "t": "02:08",
+   "med": null
+  },
+  {
+   "t": "02:09",
+   "med": null
+  },
+  {
+   "t": "02:10",
+   "med": null
+  },
+  {
+   "t": "02:11",
+   "med": null
+  },
+  {
+   "t": "02:12",
+   "med": null
+  },
+  {
+   "t": "02:13",
+   "med": null
+  },
+  {
+   "t": "02:14",
+   "med": null
+  },
+  {
+   "t": "02:15",
+   "med": null
+  },
+  {
+   "t": "02:16",
+   "med": null
+  },
+  {
+   "t": "02:17",
+   "med": null
+  },
+  {
+   "t": "02:18",
+   "med": null
+  },
+  {
+   "t": "02:19",
+   "med": null
+  },
+  {
+   "t": "02:20",
+   "med": null
+  },
+  {
+   "t": "02:21",
+   "med": null
+  },
+  {
+   "t": "02:22",
+   "med": null
+  },
+  {
+   "t": "02:23",
+   "med": null
+  },
+  {
+   "t": "02:24",
+   "med": null
+  },
+  {
+   "t": "02:25",
+   "med": null
+  },
+  {
+   "t": "02:26",
+   "med": null
+  },
+  {
+   "t": "02:27",
+   "med": null
+  },
+  {
+   "t": "02:28",
+   "med": null
+  },
+  {
+   "t": "02:29",
+   "med": null
+  },
+  {
+   "t": "02:30",
+   "med": null
+  },
+  {
+   "t": "02:31",
+   "med": null
+  },
+  {
+   "t": "02:32",
+   "med": null
+  },
+  {
+   "t": "02:33",
+   "med": null
+  },
+  {
+   "t": "02:34",
+   "med": null
+  },
+  {
+   "t": "02:35",
+   "med": null
+  },
+  {
+   "t": "02:36",
+   "med": null
+  },
+  {
+   "t": "02:37",
+   "med": null
+  },
+  {
+   "t": "02:38",
+   "med": null
+  },
+  {
+   "t": "02:39",
+   "med": null
+  },
+  {
+   "t": "02:40",
+   "med": null
+  },
+  {
+   "t": "02:41",
+   "med": null
+  },
+  {
+   "t": "02:42",
+   "med": null
+  },
+  {
+   "t": "02:43",
+   "med": null
+  },
+  {
+   "t": "02:44",
+   "med": 0
+  },
+  {
+   "t": "02:45",
+   "med": 0
+  },
+  {
+   "t": "02:46",
+   "med": 0
+  },
+  {
+   "t": "02:47",
+   "med": 0
+  },
+  {
+   "t": "02:48",
+   "med": 0
+  },
+  {
+   "t": "02:49",
+   "med": 0
+  },
+  {
+   "t": "02:50",
+   "med": 0
+  },
+  {
+   "t": "02:51",
+   "med": 0
+  },
+  {
+   "t": "02:52",
+   "med": 0
+  },
+  {
+   "t": "02:53",
+   "med": 0
+  },
+  {
+   "t": "02:54",
+   "med": 0
+  },
+  {
+   "t": "02:55",
+   "med": 0
+  },
+  {
+   "t": "02:56",
+   "med": 0
+  },
+  {
+   "t": "02:57",
+   "med": 0
+  },
+  {
+   "t": "02:58",
+   "med": 0
+  },
+  {
+   "t": "02:59",
+   "med": 0
+  },
+  {
+   "t": "03:00",
+   "med": 0
+  },
+  {
+   "t": "03:01",
+   "med": 0
+  },
+  {
+   "t": "03:02",
+   "med": 0
+  },
+  {
+   "t": "03:03",
+   "med": 0
+  },
+  {
+   "t": "03:04",
+   "med": 0
+  },
+  {
+   "t": "03:05",
+   "med": 0
+  },
+  {
+   "t": "03:06",
+   "med": 0
+  },
+  {
+   "t": "03:07",
+   "med": 0
+  },
+  {
+   "t": "03:08",
+   "med": 0
+  },
+  {
+   "t": "03:09",
+   "med": 0
+  },
+  {
+   "t": "03:10",
+   "med": 0
+  },
+  {
+   "t": "03:11",
+   "med": 0
+  },
+  {
+   "t": "03:12",
+   "med": 0
+  },
+  {
+   "t": "03:13",
+   "med": 0
+  },
+  {
+   "t": "03:14",
+   "med": 0
+  },
+  {
+   "t": "03:15",
+   "med": null
+  },
+  {
+   "t": "03:16",
+   "med": 0
+  },
+  {
+   "t": "03:17",
+   "med": 0
+  },
+  {
+   "t": "03:18",
+   "med": 0
+  },
+  {
+   "t": "03:19",
+   "med": 0
+  },
+  {
+   "t": "03:20",
+   "med": null
+  },
+  {
+   "t": "03:21",
+   "med": null
+  },
+  {
+   "t": "03:22",
+   "med": null
+  },
+  {
+   "t": "03:23",
+   "med": null
+  },
+  {
+   "t": "03:24",
+   "med": 0
+  },
+  {
+   "t": "03:25",
+   "med": 0
+  },
+  {
+   "t": "03:26",
+   "med": 0
+  },
+  {
+   "t": "03:27",
+   "med": 0
+  },
+  {
+   "t": "03:28",
+   "med": 0
+  },
+  {
+   "t": "03:29",
+   "med": 0
+  },
+  {
+   "t": "03:30",
+   "med": 0
+  },
+  {
+   "t": "03:31",
+   "med": 0
+  },
+  {
+   "t": "03:32",
+   "med": 0
+  },
+  {
+   "t": "03:33",
+   "med": 0
+  },
+  {
+   "t": "03:34",
+   "med": 0
+  },
+  {
+   "t": "03:35",
+   "med": 0
+  },
+  {
+   "t": "03:36",
+   "med": 0
+  },
+  {
+   "t": "03:37",
+   "med": 0
+  },
+  {
+   "t": "03:38",
+   "med": 0
+  },
+  {
+   "t": "03:39",
+   "med": 0
+  },
+  {
+   "t": "03:40",
+   "med": 0
+  },
+  {
+   "t": "03:41",
+   "med": 0
+  },
+  {
+   "t": "03:42",
+   "med": 0
+  },
+  {
+   "t": "03:43",
+   "med": 0
+  },
+  {
+   "t": "03:44",
+   "med": 0
+  },
+  {
+   "t": "03:45",
+   "med": 0
+  },
+  {
+   "t": "03:46",
+   "med": 14
+  },
+  {
+   "t": "03:47",
+   "med": 0
+  },
+  {
+   "t": "03:48",
+   "med": 0
+  },
+  {
+   "t": "03:49",
+   "med": 0
+  },
+  {
+   "t": "03:50",
+   "med": 0
+  },
+  {
+   "t": "03:51",
+   "med": 0
+  },
+  {
+   "t": "03:52",
+   "med": 0
+  },
+  {
+   "t": "03:53",
+   "med": 0
+  },
+  {
+   "t": "03:54",
+   "med": 0
+  },
+  {
+   "t": "03:55",
+   "med": 0
+  },
+  {
+   "t": "03:56",
+   "med": 0
+  },
+  {
+   "t": "03:57",
+   "med": 30
+  },
+  {
+   "t": "03:58",
+   "med": 0
+  },
+  {
+   "t": "03:59",
+   "med": 30
+  },
+  {
+   "t": "04:00",
+   "med": 30
+  },
+  {
+   "t": "04:01",
+   "med": 0
+  },
+  {
+   "t": "04:02",
+   "med": 0
+  },
+  {
+   "t": "04:03",
+   "med": 53
+  },
+  {
+   "t": "04:04",
+   "med": 53
+  },
+  {
+   "t": "04:05",
+   "med": 0
+  },
+  {
+   "t": "04:06",
+   "med": 53
+  },
+  {
+   "t": "04:07",
+   "med": 0
+  },
+  {
+   "t": "04:08",
+   "med": 0
+  },
+  {
+   "t": "04:09",
+   "med": 0
+  },
+  {
+   "t": "04:10",
+   "med": 0
+  },
+  {
+   "t": "04:11",
+   "med": 310
+  },
+  {
+   "t": "04:12",
+   "med": 274
+  },
+  {
+   "t": "04:13",
+   "med": 272
+  },
+  {
+   "t": "04:14",
+   "med": 291
+  },
+  {
+   "t": "04:15",
+   "med": 0
+  },
+  {
+   "t": "04:16",
+   "med": 0
+  },
+  {
+   "t": "04:17",
+   "med": 0
+  },
+  {
+   "t": "04:18",
+   "med": 0
+  },
+  {
+   "t": "04:19",
+   "med": 0
+  },
+  {
+   "t": "04:20",
+   "med": 0
+  },
+  {
+   "t": "04:21",
+   "med": 0
+  },
+  {
+   "t": "04:22",
+   "med": 0
+  },
+  {
+   "t": "04:23",
+   "med": 10
+  },
+  {
+   "t": "04:24",
+   "med": 0
+  },
+  {
+   "t": "04:25",
+   "med": 0
+  },
+  {
+   "t": "04:26",
+   "med": 3
+  },
+  {
+   "t": "04:27",
+   "med": 42
+  },
+  {
+   "t": "04:28",
+   "med": 0
+  },
+  {
+   "t": "04:29",
+   "med": 0
+  },
+  {
+   "t": "04:30",
+   "med": 0
+  },
+  {
+   "t": "04:31",
+   "med": 0
+  },
+  {
+   "t": "04:32",
+   "med": 0
+  },
+  {
+   "t": "04:33",
+   "med": 0
+  },
+  {
+   "t": "04:34",
+   "med": 0
+  },
+  {
+   "t": "04:35",
+   "med": 9
+  },
+  {
+   "t": "04:36",
+   "med": 17
+  },
+  {
+   "t": "04:37",
+   "med": 0
+  },
+  {
+   "t": "04:38",
+   "med": 0
+  },
+  {
+   "t": "04:39",
+   "med": 51
+  },
+  {
+   "t": "04:40",
+   "med": 0
+  },
+  {
+   "t": "04:41",
+   "med": 0
+  },
+  {
+   "t": "04:42",
+   "med": 0
+  },
+  {
+   "t": "04:43",
+   "med": 0
+  },
+  {
+   "t": "04:44",
+   "med": 7
+  },
+  {
+   "t": "04:45",
+   "med": 34
+  },
+  {
+   "t": "04:46",
+   "med": 0
+  },
+  {
+   "t": "04:47",
+   "med": 34
+  },
+  {
+   "t": "04:48",
+   "med": 0
+  },
+  {
+   "t": "04:49",
+   "med": 0
+  },
+  {
+   "t": "04:50",
+   "med": 53
+  },
+  {
+   "t": "04:51",
+   "med": 125
+  },
+  {
+   "t": "04:52",
+   "med": 125
+  },
+  {
+   "t": "04:53",
+   "med": 125
+  },
+  {
+   "t": "04:54",
+   "med": 53
+  },
+  {
+   "t": "04:55",
+   "med": 5
+  },
+  {
+   "t": "04:56",
+   "med": 0
+  },
+  {
+   "t": "04:57",
+   "med": 5
+  },
+  {
+   "t": "04:58",
+   "med": 0
+  },
+  {
+   "t": "04:59",
+   "med": 0
+  },
+  {
+   "t": "05:00",
+   "med": 0
+  },
+  {
+   "t": "05:01",
+   "med": 0
+  },
+  {
+   "t": "05:02",
+   "med": 0
+  },
+  {
+   "t": "05:04",
+   "med": 71
+  },
+  {
+   "t": "05:05",
+   "med": 71
+  },
+  {
+   "t": "05:06",
+   "med": 71
+  },
+  {
+   "t": "05:07",
+   "med": 34
+  },
+  {
+   "t": "05:08",
+   "med": 0
+  },
+  {
+   "t": "05:10",
+   "med": 5
+  },
+  {
+   "t": "05:11",
+   "med": 5
+  },
+  {
+   "t": "05:12",
+   "med": 5
+  },
+  {
+   "t": "05:13",
+   "med": 35
+  },
+  {
+   "t": "05:14",
+   "med": 5
+  },
+  {
+   "t": "05:15",
+   "med": 34
+  },
+  {
+   "t": "05:17",
+   "med": 34
+  },
+  {
+   "t": "05:19",
+   "med": 0
+  },
+  {
+   "t": "05:20",
+   "med": 167
+  },
+  {
+   "t": "05:21",
+   "med": 34
+  },
+  {
+   "t": "05:22",
+   "med": 42
+  },
+  {
+   "t": "05:24",
+   "med": 0
+  },
+  {
+   "t": "05:25",
+   "med": 0
+  },
+  {
+   "t": "05:26",
+   "med": 69
+  },
+  {
+   "t": "05:28",
+   "med": 61
+  },
+  {
+   "t": "05:29",
+   "med": 0
+  },
+  {
+   "t": "05:31",
+   "med": 5
+  },
+  {
+   "t": "05:32",
+   "med": 147
+  },
+  {
+   "t": "05:33",
+   "med": 8
+  },
+  {
+   "t": "05:34",
+   "med": 47
+  },
+  {
+   "t": "05:35",
+   "med": 34
+  },
+  {
+   "t": "05:36",
+   "med": 8
+  },
+  {
+   "t": "05:37",
+   "med": 35
+  },
+  {
+   "t": "05:41",
+   "med": 0
+  },
+  {
+   "t": "05:42",
+   "med": 30
+  },
+  {
+   "t": "05:46",
+   "med": 30
+  },
+  {
+   "t": "05:52",
+   "med": 24
+  },
+  {
+   "t": "05:53",
+   "med": 24
+  },
+  {
+   "t": "05:55",
+   "med": 24
+  },
+  {
+   "t": "06:03",
+   "med": 5
+  },
+  {
+   "t": "06:04",
+   "med": 18
+  },
+  {
+   "t": "06:07",
+   "med": 0
+  },
+  {
+   "t": "06:10",
+   "med": 0
+  },
+  {
+   "t": "06:11",
+   "med": 132
+  },
+  {
+   "t": "06:13",
+   "med": 157
+  },
+  {
+   "t": "06:14",
+   "med": 40
+  },
+  {
+   "t": "06:16",
+   "med": 18
+  },
+  {
+   "t": "06:18",
+   "med": 0
+  },
+  {
+   "t": "06:20",
+   "med": 24
+  },
+  {
+   "t": "06:21",
+   "med": 0
+  },
+  {
+   "t": "06:22",
+   "med": 24
+  },
+  {
+   "t": "06:23",
+   "med": 18
+  },
+  {
+   "t": "06:24",
+   "med": 18
+  },
+  {
+   "t": "06:25",
+   "med": 24
+  },
+  {
+   "t": "06:26",
+   "med": 11
+  },
+  {
+   "t": "06:27",
+   "med": 0
+  },
+  {
+   "t": "06:28",
+   "med": 18
+  },
+  {
+   "t": "06:29",
+   "med": 11
+  },
+  {
+   "t": "06:30",
+   "med": 0
+  },
+  {
+   "t": "06:31",
+   "med": 0
+  },
+  {
+   "t": "06:32",
+   "med": 0
+  },
+  {
+   "t": "06:33",
+   "med": 0
+  },
+  {
+   "t": "06:34",
+   "med": 0
+  },
+  {
+   "t": "06:35",
+   "med": 0
+  },
+  {
+   "t": "06:36",
+   "med": 8
+  },
+  {
+   "t": "06:37",
+   "med": 8
+  },
+  {
+   "t": "06:38",
+   "med": 8
+  },
+  {
+   "t": "06:39",
+   "med": 40
+  },
+  {
+   "t": "06:40",
+   "med": 0
+  },
+  {
+   "t": "06:41",
+   "med": -22
+  },
+  {
+   "t": "06:42",
+   "med": 24
+  },
+  {
+   "t": "06:43",
+   "med": 0
+  },
+  {
+   "t": "06:44",
+   "med": 0
+  },
+  {
+   "t": "06:45",
+   "med": 0
+  },
+  {
+   "t": "06:46",
+   "med": 0
+  },
+  {
+   "t": "06:47",
+   "med": 0
+  },
+  {
+   "t": "06:48",
+   "med": 89
+  },
+  {
+   "t": "06:49",
+   "med": 89
+  },
+  {
+   "t": "06:50",
+   "med": 40
+  },
+  {
+   "t": "06:51",
+   "med": 0
+  },
+  {
+   "t": "06:52",
+   "med": 0
+  },
+  {
+   "t": "06:53",
+   "med": 0
+  },
+  {
+   "t": "06:54",
+   "med": 89
+  },
+  {
+   "t": "06:55",
+   "med": 0
+  },
+  {
+   "t": "06:56",
+   "med": 89
+  },
+  {
+   "t": "06:57",
+   "med": 0
+  },
+  {
+   "t": "06:58",
+   "med": 40
+  },
+  {
+   "t": "06:59",
+   "med": 89
+  },
+  {
+   "t": "07:00",
+   "med": 40
+  },
+  {
+   "t": "07:01",
+   "med": 24
+  },
+  {
+   "t": "07:02",
+   "med": 0
+  },
+  {
+   "t": "07:03",
+   "med": 143
+  },
+  {
+   "t": "07:04",
+   "med": 40
+  },
+  {
+   "t": "07:05",
+   "med": 40
+  },
+  {
+   "t": "07:06",
+   "med": 158
+  },
+  {
+   "t": "07:07",
+   "med": 24
+  },
+  {
+   "t": "07:08",
+   "med": 0
+  },
+  {
+   "t": "07:09",
+   "med": 24
+  },
+  {
+   "t": "07:10",
+   "med": 0
+  },
+  {
+   "t": "07:11",
+   "med": 0
+  },
+  {
+   "t": "07:12",
+   "med": 0
+  },
+  {
+   "t": "07:13",
+   "med": 0
+  },
+  {
+   "t": "07:14",
+   "med": 0
+  },
+  {
+   "t": "07:15",
+   "med": 0
+  },
+  {
+   "t": "07:17",
+   "med": 18
+  },
+  {
+   "t": "07:18",
+   "med": 0
+  },
+  {
+   "t": "07:20",
+   "med": 0
+  },
+  {
+   "t": "07:21",
+   "med": 62
+  },
+  {
+   "t": "07:23",
+   "med": 28
+  },
+  {
+   "t": "07:24",
+   "med": 0
+  },
+  {
+   "t": "07:25",
+   "med": 28
+  },
+  {
+   "t": "07:26",
+   "med": 28
+  },
+  {
+   "t": "07:27",
+   "med": 89
+  },
+  {
+   "t": "07:29",
+   "med": 28
+  },
+  {
+   "t": "07:31",
+   "med": 28
+  },
+  {
+   "t": "07:33",
+   "med": 40
+  },
+  {
+   "t": "07:34",
+   "med": -7
+  },
+  {
+   "t": "07:36",
+   "med": 0
+  },
+  {
+   "t": "07:37",
+   "med": 260
+  },
+  {
+   "t": "07:38",
+   "med": 89
+  },
+  {
+   "t": "07:39",
+   "med": 24
+  },
+  {
+   "t": "07:40",
+   "med": 89
+  },
+  {
+   "t": "07:41",
+   "med": 89
+  },
+  {
+   "t": "07:42",
+   "med": 23
+  },
+  {
+   "t": "07:43",
+   "med": 0
+  },
+  {
+   "t": "07:45",
+   "med": 0
+  },
+  {
+   "t": "07:46",
+   "med": 0
+  },
+  {
+   "t": "07:48",
+   "med": 26
+  },
+  {
+   "t": "07:49",
+   "med": 260
+  },
+  {
+   "t": "07:50",
+   "med": 36
+  },
+  {
+   "t": "07:51",
+   "med": 23
+  },
+  {
+   "t": "07:52",
+   "med": 36
+  },
+  {
+   "t": "07:53",
+   "med": 36
+  },
+  {
+   "t": "07:54",
+   "med": 36
+  },
+  {
+   "t": "07:58",
+   "med": 28
+  },
+  {
+   "t": "08:00",
+   "med": 160
+  },
+  {
+   "t": "08:01",
+   "med": 9
+  },
+  {
+   "t": "08:02",
+   "med": 160
+  },
+  {
+   "t": "08:05",
+   "med": 36
+  },
+  {
+   "t": "08:06",
+   "med": 0
+  },
+  {
+   "t": "08:08",
+   "med": 160
+  },
+  {
+   "t": "08:10",
+   "med": 293
+  },
+  {
+   "t": "08:11",
+   "med": 0
+  },
+  {
+   "t": "08:12",
+   "med": 0
+  },
+  {
+   "t": "08:13",
+   "med": 0
+  },
+  {
+   "t": "08:14",
+   "med": 2
+  },
+  {
+   "t": "08:15",
+   "med": 160
+  },
+  {
+   "t": "08:17",
+   "med": 56
+  },
+  {
+   "t": "08:18",
+   "med": 48
+  },
+  {
+   "t": "08:20",
+   "med": 36
+  },
+  {
+   "t": "08:22",
+   "med": 160
+  },
+  {
+   "t": "08:23",
+   "med": 99
+  },
+  {
+   "t": "08:26",
+   "med": 86
+  },
+  {
+   "t": "08:27",
+   "med": 56
+  },
+  {
+   "t": "08:28",
+   "med": 36
+  },
+  {
+   "t": "08:30",
+   "med": 160
+  },
+  {
+   "t": "08:31",
+   "med": 260
+  },
+  {
+   "t": "08:32",
+   "med": 52
+  },
+  {
+   "t": "08:33",
+   "med": 62
+  },
+  {
+   "t": "08:34",
+   "med": 50
+  },
+  {
+   "t": "08:35",
+   "med": 52
+  },
+  {
+   "t": "08:36",
+   "med": 0
+  },
+  {
+   "t": "08:37",
+   "med": 0
+  },
+  {
+   "t": "08:38",
+   "med": 53
+  },
+  {
+   "t": "08:39",
+   "med": 160
+  },
+  {
+   "t": "08:40",
+   "med": 160
+  },
+  {
+   "t": "08:41",
+   "med": 193
+  },
+  {
+   "t": "08:42",
+   "med": 86
+  },
+  {
+   "t": "08:43",
+   "med": 293
+  },
+  {
+   "t": "08:44",
+   "med": 36
+  },
+  {
+   "t": "08:45",
+   "med": 86
+  },
+  {
+   "t": "08:46",
+   "med": 36
+  },
+  {
+   "t": "08:47",
+   "med": 160
+  },
+  {
+   "t": "08:48",
+   "med": 0
+  },
+  {
+   "t": "08:49",
+   "med": 0
+  },
+  {
+   "t": "08:50",
+   "med": 36
+  },
+  {
+   "t": "08:51",
+   "med": 193
+  },
+  {
+   "t": "08:52",
+   "med": 193
+  },
+  {
+   "t": "08:53",
+   "med": 107
+  },
+  {
+   "t": "08:54",
+   "med": 193
+  },
+  {
+   "t": "08:55",
+   "med": 86
+  },
+  {
+   "t": "08:56",
+   "med": 114
+  },
+  {
+   "t": "08:57",
+   "med": 286
+  },
+  {
+   "t": "08:58",
+   "med": 286
+  },
+  {
+   "t": "08:59",
+   "med": 86
+  },
+  {
+   "t": "09:00",
+   "med": 86
+  },
+  {
+   "t": "09:01",
+   "med": 114
+  },
+  {
+   "t": "09:02",
+   "med": 259
+  },
+  {
+   "t": "09:03",
+   "med": 86
+  },
+  {
+   "t": "09:04",
+   "med": 267
+  },
+  {
+   "t": "09:05",
+   "med": 0
+  },
+  {
+   "t": "09:06",
+   "med": 86
+  },
+  {
+   "t": "09:07",
+   "med": 154
+  },
+  {
+   "t": "09:08",
+   "med": 153
+  },
+  {
+   "t": "09:09",
+   "med": 439
+  },
+  {
+   "t": "09:10",
+   "med": 267
+  },
+  {
+   "t": "09:11",
+   "med": 86
+  },
+  {
+   "t": "09:12",
+   "med": 180
+  },
+  {
+   "t": "09:13",
+   "med": 267
+  },
+  {
+   "t": "09:14",
+   "med": 86
+  },
+  {
+   "t": "09:15",
+   "med": 86
+  },
+  {
+   "t": "09:16",
+   "med": 86
+  },
+  {
+   "t": "09:17",
+   "med": 193
+  },
+  {
+   "t": "09:18",
+   "med": 193
+  },
+  {
+   "t": "09:19",
+   "med": 109
+  },
+  {
+   "t": "09:20",
+   "med": 116
+  },
+  {
+   "t": "09:21",
+   "med": 179
+  },
+  {
+   "t": "09:22",
+   "med": 0
+  },
+  {
+   "t": "09:23",
+   "med": 212
+  },
+  {
+   "t": "09:24",
+   "med": 0
+  },
+  {
+   "t": "09:25",
+   "med": 86
+  },
+  {
+   "t": "09:26",
+   "med": 0
+  },
+  {
+   "t": "09:27",
+   "med": 212
+  },
+  {
+   "t": "09:28",
+   "med": 0
+  },
+  {
+   "t": "09:29",
+   "med": 97
+  },
+  {
+   "t": "09:30",
+   "med": null
+  },
+  {
+   "t": "09:31",
+   "med": 16
+  },
+  {
+   "t": "09:32",
+   "med": 179
+  },
+  {
+   "t": "09:33",
+   "med": null
+  },
+  {
+   "t": "09:34",
+   "med": 179
+  },
+  {
+   "t": "09:35",
+   "med": 173
+  },
+  {
+   "t": "09:36",
+   "med": null
+  },
+  {
+   "t": "09:37",
+   "med": null
+  },
+  {
+   "t": "09:38",
+   "med": 173
+  },
+  {
+   "t": "09:39",
+   "med": null
+  },
+  {
+   "t": "09:40",
+   "med": 86
+  },
+  {
+   "t": "09:41",
+   "med": 0
+  },
+  {
+   "t": "09:42",
+   "med": 193
+  },
+  {
+   "t": "09:43",
+   "med": 179
+  },
+  {
+   "t": "09:44",
+   "med": 0
+  },
+  {
+   "t": "09:45",
+   "med": 0
+  },
+  {
+   "t": "09:46",
+   "med": 58
+  },
+  {
+   "t": "09:47",
+   "med": 179
+  },
+  {
+   "t": "09:48",
+   "med": 0
+  },
+  {
+   "t": "09:49",
+   "med": 82
+  },
+  {
+   "t": "09:50",
+   "med": 82
+  },
+  {
+   "t": "09:51",
+   "med": 82
+  },
+  {
+   "t": "09:52",
+   "med": 212
+  },
+  {
+   "t": "09:53",
+   "med": 0
+  },
+  {
+   "t": "09:54",
+   "med": 193
+  },
+  {
+   "t": "09:55",
+   "med": 173
+  },
+  {
+   "t": "09:56",
+   "med": 0
+  },
+  {
+   "t": "09:57",
+   "med": 82
+  },
+  {
+   "t": "09:58",
+   "med": 193
+  },
+  {
+   "t": "09:59",
+   "med": 82
+  },
+  {
+   "t": "10:00",
+   "med": 193
+  },
+  {
+   "t": "10:01",
+   "med": 193
+  },
+  {
+   "t": "10:02",
+   "med": 212
+  },
+  {
+   "t": "10:03",
+   "med": 212
+  },
+  {
+   "t": "10:04",
+   "med": 212
+  },
+  {
+   "t": "10:05",
+   "med": 212
+  },
+  {
+   "t": "10:06",
+   "med": 82
+  },
+  {
+   "t": "10:07",
+   "med": 82
+  },
+  {
+   "t": "10:08",
+   "med": 82
+  },
+  {
+   "t": "10:09",
+   "med": 173
+  },
+  {
+   "t": "10:10",
+   "med": 0
+  },
+  {
+   "t": "10:11",
+   "med": 82
+  },
+  {
+   "t": "10:12",
+   "med": 19
+  },
+  {
+   "t": "10:13",
+   "med": 179
+  },
+  {
+   "t": "10:14",
+   "med": 42
+  },
+  {
+   "t": "10:15",
+   "med": 179
+  },
+  {
+   "t": "10:16",
+   "med": 16
+  },
+  {
+   "t": "10:17",
+   "med": 30
+  },
+  {
+   "t": "10:18",
+   "med": 16
+  },
+  {
+   "t": "10:19",
+   "med": 173
+  },
+  {
+   "t": "10:20",
+   "med": 173
+  },
+  {
+   "t": "10:21",
+   "med": 179
+  },
+  {
+   "t": "10:22",
+   "med": 16
+  }
+ ]
+}

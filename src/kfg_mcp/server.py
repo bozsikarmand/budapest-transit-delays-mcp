@@ -187,12 +187,14 @@ async def get_network_overview(top: int = 10) -> dict[str, Any]:
 
 @mcp.tool(annotations=READ_ONLY)
 async def get_line_report(
-    route: str, vehicle_type: VehicleType | None = None, days: int = 7, hours: int = 24
+    route: str, vehicle_type: VehicleType | None = None, days: int = 7, hours: int = 6
 ) -> dict[str, Any]:
     """Delay report for one line: daily summaries, recent hourly summaries with the stops
     where delays accumulated most, and today's per-minute medians.
 
-    `route` may be a line name ('6', '907A') or a route_id ('3060').
+    `route` may be a line name ('6', '907A') or a route_id ('3060'). `days` (max 30) and
+    `hours` (max 72) set how many daily and hourly rows are returned, newest first; each
+    hourly row lists its top 3 delay stops.
     """
     rid, info = await _resolve(route, vehicle_type)
     data = await _get(f"line/{rid}")
@@ -209,7 +211,7 @@ async def get_line_report(
                 "avg_delay_min": _min((s.get("sum") or 0) / s["n"]) if s.get("n") else None,
                 "observations": s.get("n"),
             }
-            for s in (h.get("stops") or [])[:5]
+            for s in (h.get("stops") or [])[:3]
         ]
         return {
             "day_utc": h["day"],
@@ -287,10 +289,15 @@ async def get_live_vehicles(route: str | None = None, limit: int = 50) -> dict[s
             continue
         counts[rid] = counts.get(rid, 0) + 1
     top = sorted(counts.items(), key=lambda kv: -kv[1])[: max(1, min(limit, 200))]
+    listed = sum(n for _, n in top)
     return {
         "as_of_utc": data.get("perc"),
         "total_vehicles": len(vehicles),
         "vehicles_without_line": unassigned,
+        "lines_total": len(counts),
+        # by_line is cut at `limit`; these counts keep the totals explainable
+        "lines_not_listed": len(counts) - len(top),
+        "vehicles_on_unlisted_lines": len(vehicles) - unassigned - listed,
         "by_line": [{**_route_view(rid, routes.get(rid)), "vehicles": n} for rid, n in top],
     }
 
