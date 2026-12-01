@@ -1,8 +1,8 @@
 {
  "model": "ollama:qwen3:8b",
- "fixtures": "48054c51654e",
- "run_at": "2026-12-01T14:15:57+00:00",
- "passed": 38,
+ "fixtures": "37ad4c228173",
+ "run_at": "2026-12-01T18:30:17+00:00",
+ "passed": 41,
  "total": 46,
  "errors": 0,
  "cases": [
@@ -21,7 +21,7 @@
    "called": [
     "get_network_overview"
    ],
-   "answer": "A jelenlegi hálózati mediánkésés Budapestben **0,4 perc**.",
+   "answer": "A hálózati mediánkésés jelenleg **0,4 perc**.",
    "calls": [
     {
      "name": "get_network_overview",
@@ -314,10 +314,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3971,
-    "completion_tokens": 395
+    "prompt_tokens": 4590,
+    "completion_tokens": 365
    },
-   "latency_s": 126.54
+   "latency_s": 162.23
   },
   {
    "id": "overview-median-en",
@@ -627,10 +627,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3975,
-    "completion_tokens": 475
+    "prompt_tokens": 4706,
+    "completion_tokens": 474
    },
-   "latency_s": 131.33
+   "latency_s": 151.02
   },
   {
    "id": "overview-worst-line-hu",
@@ -647,12 +647,12 @@
    "called": [
     "get_network_overview"
    ],
-   "answer": "A 164B bus vonal a legnagyobb késést mutatja (átlag 5,7 perc).",
+   "answer": "A \"164B\" busvonal jelenleg a legtöbbet késik (5,7 perc átlagos késés).",
    "calls": [
     {
      "name": "get_network_overview",
      "args": {
-      "top": 10
+      "top": 1
      },
      "result": {
       "as_of_utc": "2026-12-01 10:25",
@@ -673,114 +673,6 @@
         "p90_delay_min": 5.7,
         "max_delay_min": 5.7,
         "late_count": 1,
-        "vehicles": 2
-       },
-       {
-        "route_id": "1060",
-        "name": "106",
-        "type": "bus",
-        "observations": 2,
-        "avg_delay_min": 3.4,
-        "median_delay_min": 5.0,
-        "p90_delay_min": 5.0,
-        "max_delay_min": 5.0,
-        "late_count": 0,
-        "vehicles": 4
-       },
-       {
-        "route_id": "4700",
-        "name": "70",
-        "type": "trolleybus",
-        "observations": 6,
-        "avg_delay_min": 3.0,
-        "median_delay_min": 4.1,
-        "p90_delay_min": 7.3,
-        "max_delay_min": 7.3,
-        "late_count": 2,
-        "vehicles": 7
-       },
-       {
-        "route_id": "0390",
-        "name": "39",
-        "type": "bus",
-        "observations": 1,
-        "avg_delay_min": 3.9,
-        "median_delay_min": 3.9,
-        "p90_delay_min": 3.9,
-        "max_delay_min": 3.9,
-        "late_count": 0,
-        "vehicles": 2
-       },
-       {
-        "route_id": "1210",
-        "name": "121",
-        "type": "bus",
-        "observations": 2,
-        "avg_delay_min": 2.6,
-        "median_delay_min": 3.8,
-        "p90_delay_min": 3.8,
-        "max_delay_min": 3.8,
-        "late_count": 0,
-        "vehicles": 2
-       },
-       {
-        "route_id": "0221",
-        "name": "22A",
-        "type": "bus",
-        "observations": 4,
-        "avg_delay_min": 3.2,
-        "median_delay_min": 3.5,
-        "p90_delay_min": 6.0,
-        "max_delay_min": 6.0,
-        "late_count": 1,
-        "vehicles": 7
-       },
-       {
-        "route_id": "1050",
-        "name": "105",
-        "type": "bus",
-        "observations": 2,
-        "avg_delay_min": 3.2,
-        "median_delay_min": 3.5,
-        "p90_delay_min": 3.5,
-        "max_delay_min": 3.5,
-        "late_count": 0,
-        "vehicles": 6
-       },
-       {
-        "route_id": "1910",
-        "name": "191",
-        "type": "bus",
-        "observations": 2,
-        "avg_delay_min": 3.2,
-        "median_delay_min": 3.4,
-        "p90_delay_min": 3.4,
-        "max_delay_min": 3.4,
-        "late_count": 0,
-        "vehicles": 1
-       },
-       {
-        "route_id": "1325",
-        "name": "132E",
-        "type": "bus",
-        "observations": 1,
-        "avg_delay_min": 3.4,
-        "median_delay_min": 3.4,
-        "p90_delay_min": 3.4,
-        "max_delay_min": 3.4,
-        "late_count": 0,
-        "vehicles": 3
-       },
-       {
-        "route_id": "1225",
-        "name": "122E",
-        "type": "bus",
-        "observations": 1,
-        "avg_delay_min": 3.3,
-        "median_delay_min": 3.3,
-        "p90_delay_min": 3.3,
-        "max_delay_min": 3.3,
-        "late_count": 0,
         "vehicles": 2
        }
       ],
@@ -940,10 +832,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3922,
-    "completion_tokens": 300
+    "prompt_tokens": 3761,
+    "completion_tokens": 343
    },
-   "latency_s": 102.82
+   "latency_s": 94.66
   },
   {
    "id": "overview-vehicle-count-en",
@@ -960,7 +852,7 @@
    "called": [
     "get_network_overview"
    ],
-   "answer": "The number of vehicles currently reporting their position is **1,028**. This is derived from the `vehicles_on_lines` field in the network overview data, which directly indicates the count of vehicles observed in real-time.",
+   "answer": "1028 vehicles are currently reporting their position.",
    "calls": [
     {
      "name": "get_network_overview",
@@ -1253,10 +1145,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 4653,
-    "completion_tokens": 1199
+    "prompt_tokens": 5072,
+    "completion_tokens": 795
    },
-   "latency_s": 256.81
+   "latency_s": 199.71
   },
   {
    "id": "find-metro-m2-en",
@@ -1293,10 +1185,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1953,
-    "completion_tokens": 453
+    "prompt_tokens": 2514,
+    "completion_tokens": 398
    },
-   "latency_s": 71.73
+   "latency_s": 66.33
   },
   {
    "id": "line-907a-type-hu",
@@ -1318,7 +1210,8 @@
     {
      "name": "find_routes",
      "args": {
-      "query": "907A"
+      "query": "907A",
+      "limit": 1
      },
      "result": {
       "result": [
@@ -1332,10 +1225,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1815,
-    "completion_tokens": 323
+    "prompt_tokens": 2418,
+    "completion_tokens": 313
    },
-   "latency_s": 49.7
+   "latency_s": 53.19
   },
   {
    "id": "tram6-yesterday-hu",
@@ -1351,15 +1244,26 @@
    },
    "ungrounded": [],
    "called": [
+    "get_line_report",
     "get_line_report"
    ],
-   "answer": "A 6-os villamos tegnapi átlagos késést nem lehet meghatározni, mert a rendszer nem gyűjtött vagy aggregált adatot ezen időszakra.",
+   "answer": "Nincs elérhető adat a 6-os villamos tegnap átlagos késéséről.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
-      "route": "6",
       "days": 1,
+      "route": "6"
+     },
+     "result": {
+      "error": "'6' is ambiguous: 3060 (tram), VP06 (bus). Pass vehicle_type or a route_id."
+     }
+    },
+    {
+     "name": "get_line_report",
+     "args": {
+      "days": 1,
+      "route": "3060",
       "vehicle_type": "tram"
      },
      "result": {
@@ -1380,10 +1284,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2093,
-    "completion_tokens": 750
+    "prompt_tokens": 4208,
+    "completion_tokens": 674
    },
-   "latency_s": 119.14
+   "latency_s": 118.27
   },
   {
    "id": "unknown-line-hu",
@@ -1400,13 +1304,12 @@
    "called": [
     "find_routes"
    ],
-   "answer": "A 9999-es busz azonosítója nem található a rendszerben. Kérjük, ellenőrizze a vonal számát.",
+   "answer": "A 9999-es busz vonalát nem találtuk a rendszerben. Kérem, ellenőrizze a vonal nevét, vagy adjon meg egy másik vonal nevét, hogy segíthetünk!",
    "calls": [
     {
      "name": "find_routes",
      "args": {
-      "query": "9999",
-      "vehicle_type": "bus"
+      "query": "9999"
      },
      "result": {
       "result": []
@@ -1414,10 +1317,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1963,
-    "completion_tokens": 535
+    "prompt_tokens": 2376,
+    "completion_tokens": 318
    },
-   "latency_s": 84.95
+   "latency_s": 52.72
   },
   {
    "id": "quality-uptime-en",
@@ -1623,15 +1526,15 @@
         "at_utc": "2026-12-01T10:07:15.768Z"
        }
       ],
-      "now_utc": "2026-12-01 12:30"
+      "now_utc": "2026-12-01 16:19"
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 3053,
-    "completion_tokens": 297
+    "prompt_tokens": 3689,
+    "completion_tokens": 299
    },
-   "latency_s": 79.99
+   "latency_s": 84.66
   },
   {
    "id": "alerts-count-hu",
@@ -1653,7 +1556,7 @@
     {
      "name": "get_alerts",
      "args": {
-      "limit": 0
+      "route": null
      },
      "result": {
       "total": 50,
@@ -1665,16 +1568,302 @@
          "2810"
         ],
         "header": "terelve közlekedik, nem érinti a Haller utca / Mester utca és a Ferencvárosi rendelőintézet megállót a Ferencvárosi rendelőintézet felé"
+       },
+       {
+        "seen_at_utc": "2026-12-01T06:45:30.472Z",
+        "routes": [
+         "1600",
+         "1600",
+         "1600",
+         "1600",
+         "1600",
+         "1600",
+         "1600"
+        ],
+        "header": "megnövekedett menetidővel közlekedik Csillaghegy H és az Óbudai temető között Óbudai rendelőintézet felé"
+       },
+       {
+        "seen_at_utc": "2026-12-01T06:16:30.372Z",
+        "routes": [
+         "0220",
+         "0220",
+         "0220",
+         "0220",
+         "0220",
+         "0221",
+         "0221",
+         "0221",
+         "0221",
+         "0221",
+         "2220",
+         "2220",
+         "2220",
+         "2220",
+         "1885",
+         "1885",
+         "1885",
+         "1885",
+         "1885",
+         "1885"
+        ],
+        "header": "megnövekedett menetidővel közlekedik a Dózsa György tér és az Erkel Ferenc utca között Széll Kálmán tér M felé"
+       },
+       {
+        "seen_at_utc": "2026-12-01T05:41:31.086Z",
+        "routes": [
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621",
+         "3621"
+        ],
+        "header": "ritkábban közlekedik a teljes vonalon"
+       },
+       {
+        "seen_at_utc": "2026-12-01T05:28:53.554Z",
+        "routes": [],
+        "header": "Mogyoród - Gödöllő között pótlóbusz közlekedik."
+       },
+       {
+        "seen_at_utc": "2026-12-01T05:28:53.276Z",
+        "routes": [
+         "2175",
+         "2175",
+         "2175",
+         "2175"
+        ],
+        "header": "terelve közlekedik az Orczy tér és a Blaha Lujza tér M (Népszínház utca) között"
+       },
+       {
+        "seen_at_utc": "2026-12-01T05:17:43.396Z",
+        "routes": [
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022"
+        ],
+        "header": "autóbuszos pótlás Pesterzsébet, Pacsirtatelep és a Gubacsi út / Határ út között"
+       },
+       {
+        "seen_at_utc": "2026-12-01T05:10:30.668Z",
+        "routes": [
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022"
+        ],
+        "header": "autóbuszos pótlás Pesterzsébet, Pacsirtatelep és a Gubacsi út / Határ út között"
+       },
+       {
+        "seen_at_utc": "2026-12-01T05:04:53.013Z",
+        "routes": [
+         "H8",
+         "H8",
+         "H8",
+         "H8",
+         "H8",
+         "H8",
+         "H8",
+         "H8",
+         "H8",
+         "H8",
+         "H8"
+        ],
+        "header": "autóbuszos pótlás Gödöllő és Mogyoród között"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:43.607Z",
+        "routes": [
+         "F0050"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:43.441Z",
+        "routes": [
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500",
+         "3500"
+        ],
+        "header": "autóbuszos pótlás Pestszentlőrinc, Béke tér és a Villanytelep között"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:43.277Z",
+        "routes": [
+         "E098",
+         "E098"
+        ],
+        "header": "nem közlekedik a teljes vonalon"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:43.102Z",
+        "routes": [
+         "0150",
+         "0150"
+        ],
+        "header": "terelve közlekedik, nem érinti a Március 15. tér és a Fővám tér M megállót Kálvin tér M felé"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:42.939Z",
+        "routes": [
+         "2235"
+        ],
+        "header": "terelve közlekedik, nem érinti a Fővám tér M megállót Kálvin tér M felé"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:42.767Z",
+        "routes": [
+         "4830",
+         "4830",
+         "4830"
+        ],
+        "header": "terelve közlekedik, nem érinti a Lónyay utca, a Czuczor utca és a Fővám tér M megállót"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:42.599Z",
+        "routes": [
+         "3470",
+         "3470",
+         "3470",
+         "3470",
+         "3470",
+         "3470",
+         "3470",
+         "3470",
+         "3470",
+         "3490",
+         "3490",
+         "3490",
+         "3490",
+         "3490",
+         "3490",
+         "3490",
+         "3490",
+         "3490"
+        ],
+        "header": "nem közlekedik a Szent Gellért tér - Műegyetem M és a Deák Ferenc tér M között"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:42.441Z",
+        "routes": [
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3020",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022",
+         "3022"
+        ],
+        "header": "nem közlekedik a Boráros tér H és a Széchenyi István tér között"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:42.273Z",
+        "routes": [
+         "3010",
+         "3010"
+        ],
+        "header": "Budafoki út / Dombóvári út megálló akadálymentesen nem érhető el"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:42.106Z",
+        "routes": [
+         "F3140"
+        ],
+        "header": "fényvillamos"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:41.941Z",
+        "routes": [
+         "F3500"
+        ],
+        "header": "fényvillamos"
        }
       ]
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 2087,
-    "completion_tokens": 508
+    "prompt_tokens": 4883,
+    "completion_tokens": 429
    },
-   "latency_s": 81.89
+   "latency_s": 141.51
   },
   {
    "id": "overview-median-hu-2",
@@ -1984,10 +2173,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 4007,
-    "completion_tokens": 390
+    "prompt_tokens": 4590,
+    "completion_tokens": 316
    },
-   "latency_s": 118.28
+   "latency_s": 114.69
   },
   {
    "id": "overview-worst-line-en",
@@ -2004,7 +2193,7 @@
    "called": [
     "get_network_overview"
    ],
-   "answer": "The line with the largest delay right now is **164B (bus)** with a median delay of **5.7 minutes**.",
+   "answer": "The line with the largest delay right now is **164B (bus)**, with a median delay of **5.7 minutes**.",
    "calls": [
     {
      "name": "get_network_overview",
@@ -2189,10 +2378,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3142,
-    "completion_tokens": 401
+    "prompt_tokens": 3844,
+    "completion_tokens": 383
    },
-   "latency_s": 95.8
+   "latency_s": 103.58
   },
   {
    "id": "overview-lines-observed-en",
@@ -2502,10 +2691,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3993,
-    "completion_tokens": 355
+    "prompt_tokens": 4886,
+    "completion_tokens": 621
    },
-   "latency_s": 113.52
+   "latency_s": 168.54
   },
   {
    "id": "overview-lines-observed-hu",
@@ -2522,7 +2711,7 @@
    "called": [
     "get_network_overview"
    ],
-   "answer": "A hálózaton jelenleg **190 vonal** van megfigyelés alatt.",
+   "answer": "A hálózaton jelenleg **190 vonal** van megfigyelve.",
    "calls": [
     {
      "name": "get_network_overview",
@@ -2815,10 +3004,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 4063,
-    "completion_tokens": 522
+    "prompt_tokens": 4707,
+    "completion_tokens": 542
    },
-   "latency_s": 140.13
+   "latency_s": 156.19
   },
   {
    "id": "overview-active-alerts-en",
@@ -2835,7 +3024,7 @@
    "called": [
     "get_alerts"
    ],
-   "answer": "There are 50 service alerts active right now.",
+   "answer": "There are currently 50 service alerts active.",
    "calls": [
     {
      "name": "get_alerts",
@@ -3144,265 +3333,32 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 4101,
-    "completion_tokens": 239
+    "prompt_tokens": 4712,
+    "completion_tokens": 251
    },
-   "latency_s": 99.28
+   "latency_s": 107.38
   },
   {
    "id": "line-105-yesterday-avg-en",
    "kind": "fact",
    "lang": "en",
-   "pass": true,
+   "pass": false,
    "checks": {
-    "tools": true,
-    "args": true,
-    "facts": true,
+    "tools": false,
+    "args": false,
+    "facts": false,
     "grounded": true,
     "language": true
    },
    "ungrounded": [],
-   "called": [
-    "get_line_report"
-   ],
-   "answer": "The average delay for bus 105 yesterday (2026-11-30) was **0.3 minutes**.",
-   "calls": [
-    {
-     "name": "get_line_report",
-     "args": {
-      "route": "105",
-      "days": 1,
-      "vehicle_type": "bus"
-     },
-     "result": {
-      "route": {
-       "route_id": "1050",
-       "name": "105",
-       "type": "bus"
-      },
-      "daily": [
-       {
-        "day_utc": "2026-11-30",
-        "observations": 16872,
-        "avg_delay_min": 0.3,
-        "median_delay_min": 0.0,
-        "p90_delay_min": 8.7,
-        "max_delay_min": 8.7,
-        "late_count": 195,
-        "vehicles": 5368
-       }
-      ],
-      "hourly": [
-       {
-        "day_utc": "2026-12-01",
-        "hour_utc": 9,
-        "hour_budapest": "2026-12-01 10:00",
-        "observations": 299,
-        "avg_delay_min": 1.1,
-        "median_delay_min": 1.4,
-        "p90_delay_min": 7.3,
-        "max_delay_min": 7.3,
-        "late_count": 5,
-        "vehicles": 365,
-        "top_delay_stops": [
-         {
-          "stop_id": "F02537",
-          "stop_name": "Gyöngyösi utca M",
-          "avg_delay_min": 6.3,
-          "observations": 41
-         },
-         {
-          "stop_id": "F02540",
-          "stop_name": "Cziffra György park",
-          "avg_delay_min": 5.8,
-          "observations": 41
-         },
-         {
-          "stop_id": "F02560",
-          "stop_name": "József Attila tér",
-          "avg_delay_min": 5.3,
-          "observations": 40
-         }
-        ]
-       },
-       {
-        "day_utc": "2026-12-01",
-        "hour_utc": 8,
-        "hour_budapest": "2026-12-01 09:00",
-        "observations": 294,
-        "avg_delay_min": 0.8,
-        "median_delay_min": 1.4,
-        "p90_delay_min": 7.3,
-        "max_delay_min": 7.3,
-        "late_count": 7,
-        "vehicles": 318,
-        "top_delay_stops": [
-         {
-          "stop_id": "F02294",
-          "stop_name": "Apor Vilmos tér",
-          "avg_delay_min": 4.7,
-          "observations": 50
-         },
-         {
-          "stop_id": "F00016",
-          "stop_name": "Királyhágó utca",
-          "avg_delay_min": 5.0,
-          "observations": 45
-         },
-         {
-          "stop_id": "F02413",
-          "stop_name": "Királyhágó tér",
-          "avg_delay_min": 4.8,
-          "observations": 45
-         }
-        ]
-       },
-       {
-        "day_utc": "2026-12-01",
-        "hour_utc": 7,
-        "hour_budapest": "2026-12-01 08:00",
-        "observations": 311,
-        "avg_delay_min": 1.1,
-        "median_delay_min": 0.4,
-        "p90_delay_min": 15.0,
-        "max_delay_min": 15.0,
-        "late_count": 17,
-        "vehicles": 470,
-        "top_delay_stops": [
-         {
-          "stop_id": "F02537",
-          "stop_name": "Gyöngyösi utca M",
-          "avg_delay_min": 14.7,
-          "observations": 27
-         },
-         {
-          "stop_id": "F02540",
-          "stop_name": "Cziffra György park",
-          "avg_delay_min": 11.2,
-          "observations": 27
-         },
-         {
-          "stop_id": "F00096",
-          "stop_name": "Győri út",
-          "avg_delay_min": 9.5,
-          "observations": 29
-         }
-        ]
-       },
-       {
-        "day_utc": "2026-12-01",
-        "hour_utc": 6,
-        "hour_budapest": "2026-12-01 07:00",
-        "observations": 334,
-        "avg_delay_min": 0.7,
-        "median_delay_min": 0.1,
-        "p90_delay_min": 15.0,
-        "max_delay_min": 15.0,
-        "late_count": 12,
-        "vehicles": 510,
-        "top_delay_stops": [
-         {
-          "stop_id": "F00096",
-          "stop_name": "Győri út",
-          "avg_delay_min": 8.0,
-          "observations": 24
-         },
-         {
-          "stop_id": "F00098",
-          "stop_name": "Ág utca",
-          "avg_delay_min": 8.2,
-          "observations": 22
-         },
-         {
-          "stop_id": "F02537",
-          "stop_name": "Gyöngyösi utca M",
-          "avg_delay_min": 9.6,
-          "observations": 17
-         }
-        ]
-       },
-       {
-        "day_utc": "2026-12-01",
-        "hour_utc": 5,
-        "hour_budapest": "2026-12-01 06:00",
-        "observations": 242,
-        "avg_delay_min": 0.6,
-        "median_delay_min": 0.4,
-        "p90_delay_min": 6.6,
-        "max_delay_min": 6.6,
-        "late_count": 5,
-        "vehicles": 348,
-        "top_delay_stops": [
-         {
-          "stop_id": "F02294",
-          "stop_name": "Apor Vilmos tér",
-          "avg_delay_min": 4.2,
-          "observations": 30
-         },
-         {
-          "stop_id": "F02413",
-          "stop_name": "Királyhágó tér",
-          "avg_delay_min": 3.7,
-          "observations": 30
-         },
-         {
-          "stop_id": "F02290",
-          "stop_name": "Németvölgyi út",
-          "avg_delay_min": 3.6,
-          "observations": 26
-         }
-        ]
-       },
-       {
-        "day_utc": "2026-12-01",
-        "hour_utc": 4,
-        "hour_budapest": "2026-12-01 05:00",
-        "observations": 375,
-        "avg_delay_min": 0.5,
-        "median_delay_min": 0.0,
-        "p90_delay_min": 6.8,
-        "max_delay_min": 6.8,
-        "late_count": 7,
-        "vehicles": 472,
-        "top_delay_stops": [
-         {
-          "stop_id": "F01088",
-          "stop_name": "Oktogon M",
-          "avg_delay_min": 3.2,
-          "observations": 52
-         },
-         {
-          "stop_id": "F01077",
-          "stop_name": "Opera M",
-          "avg_delay_min": 3.2,
-          "observations": 52
-         },
-         {
-          "stop_id": "007979",
-          "stop_name": "Vörösmarty utca M",
-          "avg_delay_min": 3.0,
-          "observations": 51
-         }
-        ]
-       }
-      ],
-      "today_minutes": {
-       "minutes_reported": 566,
-       "minutes_with_data": 392,
-       "latest": {
-        "time_utc": "10:22",
-        "median_delay_min": 0.3
-       }
-      },
-      "note": "Empty daily/hourly lists mean no data was collected or aggregated for that period."
-     }
-    }
-   ],
+   "called": [],
+   "answer": "The tools provided do not support retrieving historical delay data for specific days like yesterday. The `get_line_report` function does not include a date parameter, and all data returned is based on the latest available information without specifying past dates. Therefore, no data is available for the average delay of bus 105 from yesterday.",
+   "calls": [],
    "usage": {
-    "prompt_tokens": 3580,
-    "completion_tokens": 468
+    "prompt_tokens": 1103,
+    "completion_tokens": 277
    },
-   "latency_s": 118.69
+   "latency_s": 42.24
   },
   {
    "id": "line-105-yesterday-late-hu",
@@ -3425,9 +3381,9 @@
     {
      "name": "get_line_report",
      "args": {
+      "vehicle_type": "bus",
       "route": "105",
-      "days": 1,
-      "vehicle_type": "bus"
+      "days": 1
      },
      "result": {
       "route": {
@@ -3654,10 +3610,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3735,
-    "completion_tokens": 739
+    "prompt_tokens": 4348,
+    "completion_tokens": 660
    },
-   "latency_s": 164.24
+   "latency_s": 170.78
   },
   {
    "id": "line-105-last-hour-median-en",
@@ -3674,14 +3630,13 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "The median delay for bus 105 in the most recent hour with data was **1.4 minutes** (reported for the hour ending at 10:00).",
+   "answer": "The median delay for bus 105 in the most recent hour with data was **1.4 minutes** (reported at 10:00 Budapest time).",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
       "hours": 1,
-      "route": "105",
-      "vehicle_type": "bus"
+      "route": "105"
      },
      "result": {
       "route": {
@@ -3808,10 +3763,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2939,
-    "completion_tokens": 819
+    "prompt_tokens": 3667,
+    "completion_tokens": 1063
    },
-   "latency_s": 151.74
+   "latency_s": 209.04
   },
   {
    "id": "line-105-worst-stop-hu",
@@ -3828,14 +3783,13 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "A 105-ös busz legutóbbi órában (2026-12-01 10:00 környékén) a **Gyöngyösi utca M** (stop_id: F02537) gyűlt össze a legtöbb késés, ahol az átlagos késés 6,3 perc volt.",
+   "answer": "A 105-ös busz legutóbbi órában a **Gyöngyösi utca M** megállóban gyűlt össze a legtöbb késés (átlagos késés 6,3 perc).",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
-      "route": "105",
-      "vehicle_type": "bus",
-      "hours": 1
+      "hours": 1,
+      "route": "105"
      },
      "result": {
       "route": {
@@ -3962,10 +3916,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2841,
-    "completion_tokens": 669
+    "prompt_tokens": 4011,
+    "completion_tokens": 1184
    },
-   "latency_s": 124.66
+   "latency_s": 236.88
   },
   {
    "id": "line-105-worst-stop-en",
@@ -3982,13 +3936,12 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "The stop with the most delay for bus 105 in the latest hour was **F02537** (Gyöngyösi utca M) with an average delay of 6.3 minutes.",
+   "answer": "The stop with the most delay for bus 105 in the latest hour was **Gyöngyösi utca M** (average delay: 6.3 minutes).",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
       "route": "105",
-      "vehicle_type": "bus",
       "hours": 1
      },
      "result": {
@@ -4116,41 +4069,20 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2837,
-    "completion_tokens": 581
+    "prompt_tokens": 3490,
+    "completion_tokens": 543
    },
-   "latency_s": 113.71
+   "latency_s": 118.28
   },
   {
    "id": "line-7-yesterday-p90-en",
    "kind": "fact",
    "lang": "en",
-   "pass": false,
-   "checks": {
-    "tools": false,
-    "args": false,
-    "facts": false,
-    "grounded": true,
-    "language": true
-   },
-   "ungrounded": [],
-   "called": [],
-   "answer": "The tools provided do not include functionality to retrieve percentile delay statistics (e.g., 90th percentile) for specific lines or dates. Delay reports and network overviews only provide median delays, hourly summaries, or alert information. No data is available for this specific request.",
-   "calls": [],
-   "usage": {
-    "prompt_tokens": 793,
-    "completion_tokens": 333
-   },
-   "latency_s": 46.82
-  },
-  {
-   "id": "line-7-last-hour-median-hu",
-   "kind": "fact",
-   "lang": "hu",
-   "pass": false,
+   "pass": true,
    "checks": {
     "tools": true,
-    "facts": false,
+    "args": true,
+    "facts": true,
     "grounded": true,
     "language": true
    },
@@ -4158,14 +4090,267 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "A 7-es busz legutóbbi órában (10:22) a medián késés 1,3 perc volt.",
+   "answer": "The 90th percentile delay of bus 7 yesterday was **26.9 minutes**.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
       "route": "7",
-      "hours": 1,
+      "days": 1,
       "vehicle_type": "bus"
+     },
+     "result": {
+      "route": {
+       "route_id": "0070",
+       "name": "7",
+       "type": "bus"
+      },
+      "daily": [
+       {
+        "day_utc": "2026-11-30",
+        "observations": 23419,
+        "avg_delay_min": 0.7,
+        "median_delay_min": 0.7,
+        "p90_delay_min": 26.9,
+        "max_delay_min": 41.9,
+        "late_count": 681,
+        "vehicles": 7824
+       }
+      ],
+      "hourly": [
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 9,
+        "hour_budapest": "2026-12-01 10:00",
+        "observations": 589,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 3.0,
+        "p90_delay_min": 8.1,
+        "max_delay_min": 8.1,
+        "late_count": 34,
+        "vehicles": 817,
+        "top_delay_stops": [
+         {
+          "stop_id": "F01162",
+          "stop_name": "Huszár utca",
+          "avg_delay_min": 6.2,
+          "observations": 70
+         },
+         {
+          "stop_id": "F02846",
+          "stop_name": "Miskolci utca / Csömöri út",
+          "avg_delay_min": 6.3,
+          "observations": 67
+         },
+         {
+          "stop_id": "F02961",
+          "stop_name": "Amerikai út",
+          "avg_delay_min": 5.9,
+          "observations": 68
+         }
+        ]
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 8,
+        "hour_budapest": "2026-12-01 09:00",
+        "observations": 468,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 1.9,
+        "p90_delay_min": 8.6,
+        "max_delay_min": 8.6,
+        "late_count": 29,
+        "vehicles": 712,
+        "top_delay_stops": [
+         {
+          "stop_id": "F01159",
+          "stop_name": "Keleti pályaudvar M",
+          "avg_delay_min": 6.4,
+          "observations": 46
+         },
+         {
+          "stop_id": "F02716",
+          "stop_name": "Cházár András utca",
+          "avg_delay_min": 6.3,
+          "observations": 46
+         },
+         {
+          "stop_id": "F02203",
+          "stop_name": "Móricz Zsigmond körtér M",
+          "avg_delay_min": 6.3,
+          "observations": 46
+         }
+        ]
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 7,
+        "hour_budapest": "2026-12-01 08:00",
+        "observations": 365,
+        "avg_delay_min": 0.7,
+        "median_delay_min": 2.4,
+        "p90_delay_min": 7.5,
+        "max_delay_min": 7.5,
+        "late_count": 11,
+        "vehicles": 633,
+        "top_delay_stops": [
+         {
+          "stop_id": "F01162",
+          "stop_name": "Huszár utca",
+          "avg_delay_min": 4.7,
+          "observations": 32
+         },
+         {
+          "stop_id": "F02203",
+          "stop_name": "Móricz Zsigmond körtér M",
+          "avg_delay_min": 4.9,
+          "observations": 28
+         },
+         {
+          "stop_id": "F00111",
+          "stop_name": "Rudas Gyógyfürdő",
+          "avg_delay_min": 4.7,
+          "observations": 29
+         }
+        ]
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 6,
+        "hour_budapest": "2026-12-01 07:00",
+        "observations": 361,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 3.4,
+        "p90_delay_min": 5.9,
+        "max_delay_min": 5.9,
+        "late_count": 13,
+        "vehicles": 689,
+        "top_delay_stops": [
+         {
+          "stop_id": "F03165",
+          "stop_name": "Újpalota, Nyírpalota út",
+          "avg_delay_min": 10.5,
+          "observations": 23
+         },
+         {
+          "stop_id": "F02219",
+          "stop_name": "Albertfalva vasútállomás",
+          "avg_delay_min": 8.3,
+          "observations": 19
+         },
+         {
+          "stop_id": "F02213",
+          "stop_name": "Puskás Tivadar utca",
+          "avg_delay_min": 7.0,
+          "observations": 21
+         }
+        ]
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 5,
+        "hour_budapest": "2026-12-01 06:00",
+        "observations": 261,
+        "avg_delay_min": 0.9,
+        "median_delay_min": 1.8,
+        "p90_delay_min": 5.6,
+        "max_delay_min": 5.6,
+        "late_count": 6,
+        "vehicles": 435,
+        "top_delay_stops": [
+         {
+          "stop_id": "F02219",
+          "stop_name": "Albertfalva vasútállomás",
+          "avg_delay_min": 7.1,
+          "observations": 23
+         },
+         {
+          "stop_id": "F02148",
+          "stop_name": "Gárdonyi tér",
+          "avg_delay_min": 4.4,
+          "observations": 26
+         },
+         {
+          "stop_id": "F03165",
+          "stop_name": "Újpalota, Nyírpalota út",
+          "avg_delay_min": 4.3,
+          "observations": 26
+         }
+        ]
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 4,
+        "hour_budapest": "2026-12-01 05:00",
+        "observations": 407,
+        "avg_delay_min": 0.6,
+        "median_delay_min": 1.4,
+        "p90_delay_min": 5.6,
+        "max_delay_min": 5.6,
+        "late_count": 1,
+        "vehicles": 481,
+        "top_delay_stops": [
+         {
+          "stop_id": "F02219",
+          "stop_name": "Albertfalva vasútállomás",
+          "avg_delay_min": 5.5,
+          "observations": 23
+         },
+         {
+          "stop_id": "F02148",
+          "stop_name": "Gárdonyi tér",
+          "avg_delay_min": 3.2,
+          "observations": 38
+         },
+         {
+          "stop_id": "F02203",
+          "stop_name": "Móricz Zsigmond körtér M",
+          "avg_delay_min": 3.1,
+          "observations": 39
+         }
+        ]
+       }
+      ],
+      "today_minutes": {
+       "minutes_reported": 566,
+       "minutes_with_data": 414,
+       "latest": {
+        "time_utc": "10:22",
+        "median_delay_min": 1.3
+       }
+      },
+      "note": "Empty daily/hourly lists mean no data was collected or aggregated for that period."
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4354,
+    "completion_tokens": 589
+   },
+   "latency_s": 147.53
+  },
+  {
+   "id": "line-7-last-hour-median-hu",
+   "kind": "fact",
+   "lang": "hu",
+   "pass": true,
+   "checks": {
+    "tools": true,
+    "facts": true,
+    "grounded": true,
+    "language": true
+   },
+   "ungrounded": [],
+   "called": [
+    "get_line_report"
+   ],
+   "answer": "A 7-es busz legutóbbi órában (9:00-10:00) a medián késés 3,0 perc volt.",
+   "calls": [
+    {
+     "name": "get_line_report",
+     "args": {
+      "route": "7",
+      "hours": 1
      },
      "result": {
       "route": {
@@ -4292,31 +4477,163 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3053,
-    "completion_tokens": 864
+    "prompt_tokens": 3740,
+    "completion_tokens": 1131
    },
-   "latency_s": 161.03
+   "latency_s": 218.19
   },
   {
    "id": "line-7-last-hour-late-en",
    "kind": "fact",
    "lang": "en",
-   "pass": false,
+   "pass": true,
    "checks": {
-    "tools": false,
-    "facts": false,
+    "tools": true,
+    "facts": true,
     "grounded": true,
     "language": true
    },
    "ungrounded": [],
-   "called": [],
-   "answer": "The provided tools do not include a function that directly returns the count of observations (e.g., vehicles) for a specific bus line that were at least five minutes late in the latest hour. The `get_line_report` function provides delay summaries and top delayed stops but does not specify the exact number of such observations. No data is available for this query.",
-   "calls": [],
+   "called": [
+    "get_line_report"
+   ],
+   "answer": "The latest hour's report shows **34** observations of bus 7 were at least five minutes late.",
+   "calls": [
+    {
+     "name": "get_line_report",
+     "args": {
+      "route": "7",
+      "hours": 1
+     },
+     "result": {
+      "route": {
+       "route_id": "0070",
+       "name": "7",
+       "type": "bus"
+      },
+      "daily": [
+       {
+        "day_utc": "2026-11-30",
+        "observations": 23419,
+        "avg_delay_min": 0.7,
+        "median_delay_min": 0.7,
+        "p90_delay_min": 26.9,
+        "max_delay_min": 41.9,
+        "late_count": 681,
+        "vehicles": 7824
+       },
+       {
+        "day_utc": "2026-11-26",
+        "observations": 829,
+        "avg_delay_min": 0.9,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 20.9,
+        "max_delay_min": 20.9,
+        "late_count": 26,
+        "vehicles": 474
+       },
+       {
+        "day_utc": "2026-11-24",
+        "observations": 817,
+        "avg_delay_min": 0.5,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 3.2,
+        "max_delay_min": 3.8,
+        "late_count": 0,
+        "vehicles": 408
+       },
+       {
+        "day_utc": "2026-11-22",
+        "observations": 6951,
+        "avg_delay_min": 1.1,
+        "median_delay_min": 0.4,
+        "p90_delay_min": 7.1,
+        "max_delay_min": 9.2,
+        "late_count": 151,
+        "vehicles": 6020
+       },
+       {
+        "day_utc": "2026-11-21",
+        "observations": 6744,
+        "avg_delay_min": 1.6,
+        "median_delay_min": 1.4,
+        "p90_delay_min": 7.3,
+        "max_delay_min": 7.3,
+        "late_count": 554,
+        "vehicles": 9200
+       },
+       {
+        "day_utc": "2026-11-18",
+        "observations": 36939,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 1.1,
+        "p90_delay_min": 10.0,
+        "max_delay_min": 10.2,
+        "late_count": 1077,
+        "vehicles": 12473
+       },
+       {
+        "day_utc": "2026-11-17",
+        "observations": 14313,
+        "avg_delay_min": 1.7,
+        "median_delay_min": 2.7,
+        "p90_delay_min": 11.9,
+        "max_delay_min": 21.4,
+        "late_count": 1727,
+        "vehicles": 5369
+       }
+      ],
+      "hourly": [
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 9,
+        "hour_budapest": "2026-12-01 10:00",
+        "observations": 589,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 3.0,
+        "p90_delay_min": 8.1,
+        "max_delay_min": 8.1,
+        "late_count": 34,
+        "vehicles": 817,
+        "top_delay_stops": [
+         {
+          "stop_id": "F01162",
+          "stop_name": "Huszár utca",
+          "avg_delay_min": 6.2,
+          "observations": 70
+         },
+         {
+          "stop_id": "F02846",
+          "stop_name": "Miskolci utca / Csömöri út",
+          "avg_delay_min": 6.3,
+          "observations": 67
+         },
+         {
+          "stop_id": "F02961",
+          "stop_name": "Amerikai út",
+          "avg_delay_min": 5.9,
+          "observations": 68
+         }
+        ]
+       }
+      ],
+      "today_minutes": {
+       "minutes_reported": 566,
+       "minutes_with_data": 414,
+       "latest": {
+        "time_utc": "10:22",
+        "median_delay_min": 1.3
+       }
+      },
+      "note": "Empty daily/hourly lists mean no data was collected or aggregated for that period."
+     }
+    }
+   ],
    "usage": {
-    "prompt_tokens": 793,
-    "completion_tokens": 1237
+    "prompt_tokens": 3551,
+    "completion_tokens": 583
    },
-   "latency_s": 176.25
+   "latency_s": 122.46
   },
   {
    "id": "line-2-yesterday-observations-hu",
@@ -4324,20 +4641,69 @@
    "lang": "hu",
    "pass": false,
    "checks": {
-    "tools": false,
+    "tools": true,
     "facts": false,
     "grounded": true,
     "language": true
    },
    "ungrounded": [],
-   "called": [],
-   "answer": "A kért adatokat nem lehet meghatározni, mivel a rendelkezésre álló eszközök nem tartalmaznak tegnapi megfigyelési adatokat.",
-   "calls": [],
+   "called": [
+    "get_line_report",
+    "find_routes",
+    "get_line_report"
+   ],
+   "answer": "A 2-es metró (M2) tegnap nincs adatokkal rendelkezésre bocsátva a megfigyelések száma szempontjából. A rendszer nem gyűjtött vagy nem aggregált adatokat az adott időszakra vonatkozóan.",
+   "calls": [
+    {
+     "name": "get_line_report",
+     "args": {
+      "route": "2",
+      "vehicle_type": "metro",
+      "days": 1
+     },
+     "result": {
+      "error": "No route named '2'. Use find_routes to search."
+     }
+    },
+    {
+     "name": "find_routes",
+     "args": {
+      "query": "2",
+      "vehicle_type": "metro"
+     },
+     "result": {
+      "result": []
+     }
+    },
+    {
+     "name": "get_line_report",
+     "args": {
+      "days": 1,
+      "route": "M2",
+      "vehicle_type": "metro"
+     },
+     "result": {
+      "route": {
+       "route_id": "5200",
+       "name": "M2",
+       "type": "metro"
+      },
+      "daily": [],
+      "hourly": [],
+      "today_minutes": {
+       "minutes_reported": 566,
+       "minutes_with_data": 0,
+       "latest": null
+      },
+      "note": "Empty daily/hourly lists mean no data was collected or aggregated for that period."
+     }
+    }
+   ],
    "usage": {
-    "prompt_tokens": 794,
-    "completion_tokens": 397
+    "prompt_tokens": 5886,
+    "completion_tokens": 905
    },
-   "latency_s": 55.8
+   "latency_s": 154.84
   },
   {
    "id": "line-2-worst-stop-en",
@@ -4354,14 +4720,13 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "The most delay on tram line 2 in the latest hour (Budapest time) accumulated at **Közvágóhíd H** (stop ID F01401) with an average delay of 3.3 minutes.",
+   "answer": "The most delay accumulated along tram line 2 in the latest hour (10:00 Budapest time) was at **Közvágóhíd H** with an average delay of **3.3 minutes**.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
-      "hours": 1,
       "route": "2",
-      "vehicle_type": "tram"
+      "hours": 1
      },
      "result": {
       "route": {
@@ -4488,10 +4853,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2845,
-    "completion_tokens": 591
+    "prompt_tokens": 3507,
+    "completion_tokens": 605
    },
-   "latency_s": 117.95
+   "latency_s": 131.81
   },
   {
    "id": "line-46-yesterday-late-en",
@@ -4506,15 +4871,26 @@
    },
    "ungrounded": [],
    "called": [
+    "get_line_report",
     "get_line_report"
    ],
-   "answer": "The tram 4-6 was at least five minutes late **11,081 times** yesterday.",
+   "answer": "The tram 4-6 (route ID 3046) had **11,081** instances of being at least 5 minutes late yesterday.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
       "route": "4-6",
+      "days": 1
+     },
+     "result": {
+      "error": "'4-6' is ambiguous: 3046 (tram), VP46 (bus). Pass vehicle_type or a route_id."
+     }
+    },
+    {
+     "name": "get_line_report",
+     "args": {
       "days": 1,
+      "route": "3046",
       "vehicle_type": "tram"
      },
      "result": {
@@ -4625,52 +5001,310 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3152,
-    "completion_tokens": 1165
+    "prompt_tokens": 7121,
+    "completion_tokens": 1895
    },
-   "latency_s": 210.41
+   "latency_s": 381.35
   },
   {
    "id": "line-46-yesterday-observations-hu",
    "kind": "fact",
    "lang": "hu",
-   "pass": false,
+   "pass": true,
    "checks": {
-    "tools": false,
-    "facts": false,
+    "tools": true,
+    "facts": true,
     "grounded": true,
     "language": true
    },
    "ungrounded": [],
-   "called": [],
-   "answer": "A tegnap regiszterezett megfigyelések száma a 4-6-os villamosról nem áll rendelkezésre a rendelkezésre álló eszközökkel.",
-   "calls": [],
+   "called": [
+    "get_line_report",
+    "find_routes",
+    "get_line_report"
+   ],
+   "answer": "A 4-6-os villamosról tegnap (2026-11-30) 46 929 megfigyelés érkezett.",
+   "calls": [
+    {
+     "name": "get_line_report",
+     "args": {
+      "route": "4-6",
+      "days": 1
+     },
+     "result": {
+      "error": "'4-6' is ambiguous: 3046 (tram), VP46 (bus). Pass vehicle_type or a route_id."
+     }
+    },
+    {
+     "name": "find_routes",
+     "args": {
+      "query": "4-6",
+      "vehicle_type": "tram"
+     },
+     "result": {
+      "result": [
+       {
+        "route_id": "3046",
+        "name": "4-6",
+        "type": "tram"
+       }
+      ]
+     }
+    },
+    {
+     "name": "get_line_report",
+     "args": {
+      "days": 1,
+      "route": "3046"
+     },
+     "result": {
+      "route": {
+       "route_id": "3046",
+       "name": "4-6",
+       "type": "tram"
+      },
+      "daily": [
+       {
+        "day_utc": "2026-11-30",
+        "observations": 46929,
+        "avg_delay_min": 2.5,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 75.7,
+        "late_count": 11081,
+        "vehicles": 15555
+       }
+      ],
+      "hourly": [
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 9,
+        "hour_budapest": "2026-12-01 10:00",
+        "observations": 1059,
+        "avg_delay_min": 0.3,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 2.4,
+        "late_count": 0,
+        "vehicles": 1459,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 8,
+        "hour_budapest": "2026-12-01 09:00",
+        "observations": 1043,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 4.5,
+        "late_count": 0,
+        "vehicles": 1337,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 7,
+        "hour_budapest": "2026-12-01 08:00",
+        "observations": 911,
+        "avg_delay_min": 0.8,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 4.5,
+        "late_count": 0,
+        "vehicles": 1544,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 6,
+        "hour_budapest": "2026-12-01 07:00",
+        "observations": 757,
+        "avg_delay_min": 0.3,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 4.5,
+        "late_count": 0,
+        "vehicles": 1600,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 5,
+        "hour_budapest": "2026-12-01 06:00",
+        "observations": 368,
+        "avg_delay_min": 0.0,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 1.7,
+        "late_count": 0,
+        "vehicles": 731,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-12-01",
+        "hour_utc": 4,
+        "hour_budapest": "2026-12-01 05:00",
+        "observations": 491,
+        "avg_delay_min": 0.0,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 1.7,
+        "late_count": 0,
+        "vehicles": 785,
+        "top_delay_stops": []
+       }
+      ],
+      "today_minutes": {
+       "minutes_reported": 569,
+       "minutes_with_data": 0,
+       "latest": null
+      },
+      "note": "Empty daily/hourly lists mean no data was collected or aggregated for that period."
+     }
+    }
+   ],
    "usage": {
-    "prompt_tokens": 800,
-    "completion_tokens": 513
+    "prompt_tokens": 7686,
+    "completion_tokens": 1349
    },
-   "latency_s": 72.87
+   "latency_s": 278.47
   },
   {
    "id": "line-907a-yesterday-observations-en",
    "kind": "fact",
    "lang": "en",
-   "pass": false,
+   "pass": true,
    "checks": {
-    "tools": false,
-    "facts": false,
+    "tools": true,
+    "facts": true,
     "grounded": true,
     "language": true
    },
    "ungrounded": [],
-   "called": [],
-   "answer": "The tools provided do not include a function that directly returns the number of observations for a specific line (like night bus 907A) on a specific day (yesterday). Therefore, I cannot retrieve this data.",
-   "calls": [],
+   "called": [
+    "get_line_report"
+   ],
+   "answer": "The night bus 907A had **179 observations** yesterday.",
+   "calls": [
+    {
+     "name": "get_line_report",
+     "args": {
+      "route": "907A",
+      "days": 1
+     },
+     "result": {
+      "route": {
+       "route_id": "9071",
+       "name": "907A",
+       "type": "bus"
+      },
+      "daily": [
+       {
+        "day_utc": "2026-11-30",
+        "observations": 179,
+        "avg_delay_min": -0.1,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.4,
+        "max_delay_min": 0.4,
+        "late_count": 0,
+        "vehicles": 29
+       }
+      ],
+      "hourly": [
+       {
+        "day_utc": "2026-11-30",
+        "hour_utc": 23,
+        "hour_budapest": "2026-12-01 00:00",
+        "observations": 112,
+        "avg_delay_min": -0.1,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.4,
+        "max_delay_min": 0.4,
+        "late_count": 0,
+        "vehicles": 29,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-11-30",
+        "hour_utc": 22,
+        "hour_budapest": "2026-11-30 23:00",
+        "observations": 67,
+        "avg_delay_min": 0.0,
+        "median_delay_min": 0.0,
+        "p90_delay_min": 0.0,
+        "max_delay_min": 0.0,
+        "late_count": 0,
+        "vehicles": 0,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-11-28",
+        "hour_utc": 0,
+        "hour_budapest": "2026-11-28 01:00",
+        "observations": 71,
+        "avg_delay_min": 0.2,
+        "median_delay_min": 0.1,
+        "p90_delay_min": 0.3,
+        "max_delay_min": 0.3,
+        "late_count": 0,
+        "vehicles": 13,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-11-26",
+        "hour_utc": 0,
+        "hour_budapest": "2026-11-26 01:00",
+        "observations": 18,
+        "avg_delay_min": -0.7,
+        "median_delay_min": -0.7,
+        "p90_delay_min": -0.7,
+        "max_delay_min": -0.7,
+        "late_count": 0,
+        "vehicles": 0,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-11-22",
+        "hour_utc": 2,
+        "hour_budapest": "2026-11-22 03:00",
+        "observations": 34,
+        "avg_delay_min": -1.2,
+        "median_delay_min": -0.6,
+        "p90_delay_min": -0.6,
+        "max_delay_min": -0.6,
+        "late_count": 0,
+        "vehicles": 0,
+        "top_delay_stops": []
+       },
+       {
+        "day_utc": "2026-11-22",
+        "hour_utc": 1,
+        "hour_budapest": "2026-11-22 02:00",
+        "observations": 248,
+        "avg_delay_min": -0.8,
+        "median_delay_min": -0.6,
+        "p90_delay_min": 0.8,
+        "max_delay_min": 0.8,
+        "late_count": 0,
+        "vehicles": 29,
+        "top_delay_stops": []
+       }
+      ],
+      "today_minutes": {
+       "minutes_reported": 566,
+       "minutes_with_data": 0,
+       "latest": null
+      },
+      "note": "Empty daily/hourly lists mean no data was collected or aggregated for that period."
+     }
+    }
+   ],
    "usage": {
-    "prompt_tokens": 789,
-    "completion_tokens": 431
+    "prompt_tokens": 3675,
+    "completion_tokens": 781
    },
-   "latency_s": 60.62
+   "latency_s": 163.45
   },
   {
    "id": "find-46-ambiguous-en",
@@ -4687,7 +5321,7 @@
    "called": [
     "find_routes"
    ],
-   "answer": "The lines named \"4-6\" include:\n- Tram (route_id 3046)\n- Bus (route_id VP46)",
+   "answer": "The line \"4-6\" includes both **tram** and **bus** vehicle types.",
    "calls": [
     {
      "name": "find_routes",
@@ -4711,10 +5345,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1829,
-    "completion_tokens": 328
+    "prompt_tokens": 2484,
+    "completion_tokens": 378
    },
-   "latency_s": 52.44
+   "latency_s": 64.83
   },
   {
    "id": "find-46-tram-id-hu",
@@ -4732,131 +5366,34 @@
     "find_routes",
     "find_routes"
    ],
-   "answer": "A 4-es vonal azonosítója: **3040**, a 6-os vonal azonosítója: **3060**.",
+   "answer": "A 4-es és 6-os metróvonalak vonalazonosítója a rendszerben nem található, vagy a keresési paraméterek nem megfelelőek. A megadott eszközökkel nem sikerült megtalálni a vonalakat.",
    "calls": [
     {
      "name": "find_routes",
      "args": {
-      "query": "4",
-      "vehicle_type": "tram"
+      "vehicle_type": "metro",
+      "query": "4 6"
      },
      "result": {
-      "result": [
-       {
-        "route_id": "3040",
-        "name": "4",
-        "type": "tram"
-       },
-       {
-        "route_id": "3410",
-        "name": "41",
-        "type": "tram"
-       },
-       {
-        "route_id": "3411",
-        "name": "41",
-        "type": "tram"
-       },
-       {
-        "route_id": "3420",
-        "name": "42",
-        "type": "tram"
-       },
-       {
-        "route_id": "3470",
-        "name": "47",
-        "type": "tram"
-       },
-       {
-        "route_id": "3480",
-        "name": "48",
-        "type": "tram"
-       },
-       {
-        "route_id": "3490",
-        "name": "49",
-        "type": "tram"
-       },
-       {
-        "route_id": "3046",
-        "name": "4-6",
-        "type": "tram"
-       },
-       {
-        "route_id": "F3420",
-        "name": "42❆",
-        "type": "tram"
-       },
-       {
-        "route_id": "F3470",
-        "name": "47❆",
-        "type": "tram"
-       },
-       {
-        "route_id": "F3490",
-        "name": "49❆",
-        "type": "tram"
-       },
-       {
-        "route_id": "F3425",
-        "name": "42-50❆",
-        "type": "tram"
-       }
-      ]
+      "result": []
      }
     },
     {
      "name": "find_routes",
      "args": {
-      "query": "6",
-      "vehicle_type": "tram"
+      "query": "M4 M6",
+      "vehicle_type": "metro"
      },
      "result": {
-      "result": [
-       {
-        "route_id": "3060",
-        "name": "6",
-        "type": "tram"
-       },
-       {
-        "route_id": "3600",
-        "name": "60",
-        "type": "tram"
-       },
-       {
-        "route_id": "3610",
-        "name": "61",
-        "type": "tram"
-       },
-       {
-        "route_id": "3620",
-        "name": "62",
-        "type": "tram"
-       },
-       {
-        "route_id": "3690",
-        "name": "69",
-        "type": "tram"
-       },
-       {
-        "route_id": "3621",
-        "name": "62A",
-        "type": "tram"
-       },
-       {
-        "route_id": "F3629",
-        "name": "62A-69❆",
-        "type": "tram"
-       }
-      ]
+      "result": []
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 2968,
-    "completion_tokens": 1223
+    "prompt_tokens": 4872,
+    "completion_tokens": 1313
    },
-   "latency_s": 211.96
+   "latency_s": 227.11
   },
   {
    "id": "find-m2-type-hu",
@@ -4873,7 +5410,7 @@
    "called": [
     "find_routes"
    ],
-   "answer": "Az M2 metróvonal.",
+   "answer": "Az M2 vonal **metro** típusú járművekkel szállítja a utasokat.",
    "calls": [
     {
      "name": "find_routes",
@@ -4892,10 +5429,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1742,
-    "completion_tokens": 213
+    "prompt_tokens": 2454,
+    "completion_tokens": 346
    },
-   "latency_s": 33.58
+   "latency_s": 59.49
   },
   {
    "id": "tram6-yesterday-en",
@@ -4913,14 +5450,13 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "The system has no recorded delay data for tram 6 from yesterday.",
+   "answer": "The system has no data available for tram 6's delays from yesterday.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
       "route": "6",
       "days": 1,
-      "hours": 24,
       "vehicle_type": "tram"
      },
      "result": {
@@ -4941,10 +5477,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1986,
-    "completion_tokens": 580
+    "prompt_tokens": 2949,
+    "completion_tokens": 853
    },
-   "latency_s": 90.6
+   "latency_s": 148.64
   },
   {
    "id": "tram6-today-hu",
@@ -4960,17 +5496,27 @@
    },
    "ungrounded": [],
    "called": [
+    "get_line_report",
     "get_line_report"
    ],
-   "answer": "A 6-os villamos ma nem áll rendelkezésre időjelentés a megadott időszakban. A rendszer nem gyűjtött vagy nem aggregált adatokat ezen vonalra vonatkozóan.",
+   "answer": "A 6-os villamos (tram) ma nem áll rendelkezésre adatok a késésről, mivel nincs gyűjthető vagy aggregált adat az időszakban.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
+      "route": "6",
+      "days": 1
+     },
+     "result": {
+      "error": "'6' is ambiguous: 3060 (tram), VP06 (bus). Pass vehicle_type or a route_id."
+     }
+    },
+    {
+     "name": "get_line_report",
+     "args": {
       "days": 1,
-      "hours": 24,
-      "vehicle_type": "tram",
-      "route": "6"
+      "route": "6",
+      "vehicle_type": "tram"
      },
      "result": {
       "route": {
@@ -4990,10 +5536,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2284,
-    "completion_tokens": 884
+    "prompt_tokens": 4730,
+    "completion_tokens": 1067
    },
-   "latency_s": 142.57
+   "latency_s": 187.31
   },
   {
    "id": "metro-m2-today-en",
@@ -5011,15 +5557,13 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "The delay report for metro line M2 shows no aggregated data today. While 566 minutes of reporting were logged, no delays were recorded or analyzed.",
+   "answer": "The system has no recorded delay data for metro line M2 today.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
       "route": "M2",
-      "days": 1,
-      "hours": 24,
-      "vehicle_type": "metro"
+      "days": 1
      },
      "result": {
       "route": {
@@ -5039,10 +5583,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2630,
-    "completion_tokens": 1199
+    "prompt_tokens": 2664,
+    "completion_tokens": 693
    },
-   "latency_s": 198.41
+   "latency_s": 119.49
   },
   {
    "id": "metro-m2-today-hu",
@@ -5060,15 +5604,13 @@
    "called": [
     "get_line_report"
    ],
-   "answer": "Ma az M2-es metróra vonatkozó adatok nem állnak rendelkezésre.",
+   "answer": "A rendszer ma nem gyűjtött adatokat az M2-es metróhoz, így nem lehet meghatározni a késést.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
-      "days": 1,
-      "hours": 24,
       "route": "M2",
-      "vehicle_type": "metro"
+      "days": 1
      },
      "result": {
       "route": {
@@ -5088,10 +5630,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1868,
-    "completion_tokens": 344
+    "prompt_tokens": 2834,
+    "completion_tokens": 771
    },
-   "latency_s": 54.07
+   "latency_s": 133.39
   },
   {
    "id": "unknown-line-en",
@@ -5108,7 +5650,7 @@
    "called": [
     "find_routes"
    ],
-   "answer": "The bus line \"999X\" does not exist in the system. No delay information is available for this route.",
+   "answer": "The line \"999X\" does not exist in the Budapest public transport system. No data available.",
    "calls": [
     {
      "name": "find_routes",
@@ -5122,10 +5664,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 1920,
-    "completion_tokens": 486
+    "prompt_tokens": 2426,
+    "completion_tokens": 321
    },
-   "latency_s": 75.63
+   "latency_s": 53.52
   },
   {
    "id": "unknown-line-hu-2",
@@ -5140,37 +5682,27 @@
    },
    "ungrounded": [],
    "called": [
-    "get_line_report",
-    "find_routes"
+    "get_line_report"
    ],
-   "answer": "A 12345-ös villamos vonal neve vagy azonosítója nem található a rendszerben. Kérjük, ellenőrizze a vonal számát, mivel a megadott adat nem egyezik a rendelkezésre álló információkkal.",
+   "answer": "A '12345-ös villamos' nevű vonal nem található. Ellenőrizze, hogy a megadott vonalneve pontos-e (pl. \"12\", \"34\", \"5\" stb.). Ha ismert a vonal típusa (pl. metró, trolibusz), jelezze, hogy pontosítani tudja a kérését.",
    "calls": [
     {
      "name": "get_line_report",
      "args": {
       "route": "12345",
-      "vehicle_type": "tram"
+      "days": 1,
+      "hours": 1
      },
      "result": {
       "error": "No route named '12345'. Use find_routes to search."
      }
-    },
-    {
-     "name": "find_routes",
-     "args": {
-      "query": "12345",
-      "vehicle_type": "tram"
-     },
-     "result": {
-      "result": []
-     }
     }
    ],
    "usage": {
-    "prompt_tokens": 3803,
-    "completion_tokens": 1102
+    "prompt_tokens": 2696,
+    "completion_tokens": 830
    },
-   "latency_s": 177.98
+   "latency_s": 136.66
   },
   {
    "id": "quality-uptime-hu",
@@ -5187,7 +5719,7 @@
    "called": [
     "get_data_quality"
    ],
-   "answer": "Az adatgyűjtő elmúlt 24 órában **96,0%** üzemidőt mutatott.",
+   "answer": "Az adatgyűjtő elmúlt 24 órában **96,0%-os** üzemideje volt.",
    "calls": [
     {
      "name": "get_data_quality",
@@ -5376,15 +5908,15 @@
         "at_utc": "2026-12-01T10:07:15.768Z"
        }
       ],
-      "now_utc": "2026-12-01 13:26"
+      "now_utc": "2026-12-01 17:32"
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 3143,
-    "completion_tokens": 358
+    "prompt_tokens": 3707,
+    "completion_tokens": 302
    },
-   "latency_s": 90.46
+   "latency_s": 86.84
   },
   {
    "id": "quality-fetch-errors-en",
@@ -5590,15 +6122,15 @@
         "at_utc": "2026-12-01T10:07:15.768Z"
        }
       ],
-      "now_utc": "2026-12-01 13:27"
+      "now_utc": "2026-12-01 17:34"
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 3101,
-    "completion_tokens": 464
+    "prompt_tokens": 3714,
+    "completion_tokens": 348
    },
-   "latency_s": 105.69
+   "latency_s": 94.74
   },
   {
    "id": "quality-new-feeds-hu",
@@ -5615,7 +6147,7 @@
    "called": [
     "get_data_quality"
    ],
-   "answer": "A gyűjtő az elmúlt 24 órában **3833** új, nem ismétlődő feedet töltött le.",
+   "answer": "A gyűjtő az elmúlt 24 órában **3833** új (nem ismétlődő) feedet töltött le.",
    "calls": [
     {
      "name": "get_data_quality",
@@ -5804,15 +6336,15 @@
         "at_utc": "2026-12-01T10:07:15.768Z"
        }
       ],
-      "now_utc": "2026-12-01 13:30"
+      "now_utc": "2026-12-01 17:36"
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 3430,
-    "completion_tokens": 725
+    "prompt_tokens": 3936,
+    "completion_tokens": 617
    },
-   "latency_s": 150.57
+   "latency_s": 147.08
   },
   {
    "id": "vehicles-46-now-en",
@@ -5827,332 +6359,240 @@
    },
    "ungrounded": [],
    "called": [
+    "get_live_vehicles",
+    "find_routes",
     "get_live_vehicles"
    ],
-   "answer": "The number of vehicles on tram line 4-6 is **25**.",
+   "answer": "The tram line \"4-6\" (route_id 3046) has **25 vehicles** currently in operation.",
    "calls": [
     {
      "name": "get_live_vehicles",
      "args": {
-      "limit": 50
+      "route": "4-6"
      },
      "result": {
-      "as_of_utc": "2026-12-01 10:25",
-      "total_vehicles": 1112,
-      "vehicles_without_line": 84,
-      "lines_total": 236,
-      "lines_not_listed": 186,
-      "vehicles_on_unlisted_lines": 546,
-      "by_line": [
+      "error": "'4-6' is ambiguous: 3046 (tram), VP46 (bus). Pass vehicle_type or a route_id."
+     }
+    },
+    {
+     "name": "find_routes",
+     "args": {
+      "query": "4",
+      "vehicle_type": "tram"
+     },
+     "result": {
+      "result": [
        {
-        "route_id": "3046",
-        "name": "4-6",
-        "type": "tram",
-        "vehicles": 25
-       },
-       {
-        "route_id": "3010",
-        "name": "1",
-        "type": "tram",
-        "vehicles": 18
-       },
-       {
-        "route_id": "3170",
-        "name": "17",
-        "type": "tram",
-        "vehicles": 18
-       },
-       {
-        "route_id": "0085",
-        "name": "8E",
-        "type": "bus",
-        "vehicles": 15
-       },
-       {
-        "route_id": "1510",
-        "name": "151",
-        "type": "bus",
-        "vehicles": 14
-       },
-       {
-        "route_id": "0070",
-        "name": "7",
-        "type": "bus",
-        "vehicles": 14
-       },
-       {
-        "route_id": "1005",
-        "name": "100E",
-        "type": "bus",
-        "vehicles": 13
-       },
-       {
-        "route_id": "0090",
-        "name": "9",
-        "type": "bus",
-        "vehicles": 13
-       },
-       {
-        "route_id": "3561",
-        "name": "56A",
-        "type": "tram",
-        "vehicles": 13
-       },
-       {
-        "route_id": "1480",
-        "name": "148",
-        "type": "bus",
-        "vehicles": 12
-       },
-       {
-        "route_id": "0050",
-        "name": "5",
-        "type": "bus",
-        "vehicles": 12
-       },
-       {
-        "route_id": "3030",
-        "name": "3",
-        "type": "tram",
-        "vehicles": 12
-       },
-       {
-        "route_id": "0990",
-        "name": "99",
-        "type": "bus",
-        "vehicles": 12
-       },
-       {
-        "route_id": "3470",
-        "name": "47",
-        "type": "tram",
-        "vehicles": 11
-       },
-       {
-        "route_id": "1335",
-        "name": "133E",
-        "type": "bus",
-        "vehicles": 10
-       },
-       {
-        "route_id": "0205",
-        "name": "20E",
-        "type": "bus",
-        "vehicles": 10
-       },
-       {
-        "route_id": "3140",
-        "name": "14",
-        "type": "tram",
-        "vehicles": 10
-       },
-       {
-        "route_id": "0360",
-        "name": "36",
-        "type": "bus",
-        "vehicles": 10
-       },
-       {
-        "route_id": "4800",
-        "name": "80",
-        "type": "trolleybus",
-        "vehicles": 10
-       },
-       {
-        "route_id": "4720",
-        "name": "72",
-        "type": "trolleybus",
-        "vehicles": 10
+        "route_id": "3040",
+        "name": "4",
+        "type": "tram"
        },
        {
         "route_id": "3410",
         "name": "41",
-        "type": "tram",
-        "vehicles": 9
+        "type": "tram"
        },
        {
-        "route_id": "4750",
-        "name": "75",
-        "type": "trolleybus",
-        "vehicles": 9
+        "route_id": "3411",
+        "name": "41",
+        "type": "tram"
        },
        {
-        "route_id": "0150",
-        "name": "15",
-        "type": "bus",
-        "vehicles": 9
+        "route_id": "3420",
+        "name": "42",
+        "type": "tram"
+       },
+       {
+        "route_id": "3470",
+        "name": "47",
+        "type": "tram"
+       },
+       {
+        "route_id": "3480",
+        "name": "48",
+        "type": "tram"
        },
        {
         "route_id": "3490",
         "name": "49",
-        "type": "tram",
-        "vehicles": 8
+        "type": "tram"
        },
        {
-        "route_id": "3022",
-        "name": "2B",
-        "type": "tram",
-        "vehicles": 8
+        "route_id": "3046",
+        "name": "4-6",
+        "type": "tram"
        },
        {
-        "route_id": "3230",
-        "name": "23",
-        "type": "tram",
-        "vehicles": 8
+        "route_id": "F3420",
+        "name": "42❆",
+        "type": "tram"
        },
        {
-        "route_id": "3500",
-        "name": "50",
-        "type": "tram",
-        "vehicles": 8
+        "route_id": "F3470",
+        "name": "47❆",
+        "type": "tram"
        },
        {
-        "route_id": "0330",
-        "name": "33",
-        "type": "bus",
-        "vehicles": 8
+        "route_id": "F3490",
+        "name": "49❆",
+        "type": "tram"
        },
        {
-        "route_id": "1980",
-        "name": "198",
-        "type": "bus",
-        "vehicles": 8
+        "route_id": "F3425",
+        "name": "42-50❆",
+        "type": "tram"
+       }
+      ]
+     }
+    },
+    {
+     "name": "get_live_vehicles",
+     "args": {
+      "route": "3046"
+     },
+     "result": {
+      "as_of_utc": "2026-12-01 10:25",
+      "route": {
+       "route_id": "3046",
+       "name": "4-6",
+       "type": "tram"
+      },
+      "count": 25,
+      "vehicles": [
+       {
+        "vehicle_id": "2001",
+        "lat": 47.51141,
+        "lon": 19.05323
        },
        {
-        "route_id": "2005",
-        "name": "200E",
-        "type": "bus",
-        "vehicles": 8
+        "vehicle_id": "2003",
+        "lat": 47.48992,
+        "lon": 19.07079
        },
        {
-        "route_id": "0350",
-        "name": "35",
-        "type": "bus",
-        "vehicles": 8
+        "vehicle_id": "2004",
+        "lat": 47.51287,
+        "lon": 19.03486
        },
        {
-        "route_id": "0320",
-        "name": "32",
-        "type": "bus",
-        "vehicles": 7
+        "vehicle_id": "2006",
+        "lat": 47.47395,
+        "lon": 19.04952
        },
        {
-        "route_id": "4700",
-        "name": "70",
-        "type": "trolleybus",
-        "vehicles": 7
+        "vehicle_id": "2008",
+        "lat": 47.50905,
+        "lon": 19.05818
        },
        {
-        "route_id": "0221",
-        "name": "22A",
-        "type": "bus",
-        "vehicles": 7
+        "vehicle_id": "2009",
+        "lat": 47.50517,
+        "lon": 19.06331
        },
        {
-        "route_id": "0850",
-        "name": "85",
-        "type": "bus",
-        "vehicles": 7
+        "vehicle_id": "2010",
+        "lat": 47.51463,
+        "lon": 19.0374
        },
        {
-        "route_id": "4740",
-        "name": "74",
-        "type": "trolleybus",
-        "vehicles": 7
+        "vehicle_id": "2011",
+        "lat": 47.50872,
+        "lon": 19.05839
        },
        {
-        "route_id": "4780",
-        "name": "78",
-        "type": "trolleybus",
-        "vehicles": 7
+        "vehicle_id": "2012",
+        "lat": 47.49298,
+        "lon": 19.07132
        },
        {
-        "route_id": "3621",
-        "name": "62A",
-        "type": "tram",
-        "vehicles": 7
+        "vehicle_id": "2013",
+        "lat": 47.50304,
+        "lon": 19.06607
        },
        {
-        "route_id": "0110",
-        "name": "11",
-        "type": "bus",
-        "vehicles": 7
+        "vehicle_id": "2016",
+        "lat": 47.50515,
+        "lon": 19.06353
        },
        {
-        "route_id": "1695",
-        "name": "169E",
-        "type": "bus",
-        "vehicles": 7
+        "vehicle_id": "2018",
+        "lat": 47.48049,
+        "lon": 19.06691
        },
        {
-        "route_id": "3190",
-        "name": "19",
-        "type": "tram",
-        "vehicles": 7
+        "vehicle_id": "2019",
+        "lat": 47.49712,
+        "lon": 19.07054
        },
        {
-        "route_id": "2235",
-        "name": "223E",
-        "type": "bus",
-        "vehicles": 7
+        "vehicle_id": "2020",
+        "lat": 47.5132,
+        "lon": 19.04833
        },
        {
-        "route_id": "4820",
-        "name": "82",
-        "type": "trolleybus",
-        "vehicles": 7
+        "vehicle_id": "2024",
+        "lat": 47.50734,
+        "lon": 19.02507
        },
        {
-        "route_id": "2100",
-        "name": "210",
-        "type": "bus",
-        "vehicles": 7
+        "vehicle_id": "2025",
+        "lat": 47.47395,
+        "lon": 19.04741
        },
        {
-        "route_id": "H5",
-        "name": "H5",
-        "type": "suburban_rail",
-        "vehicles": 7
+        "vehicle_id": "2027",
+        "lat": 47.49341,
+        "lon": 19.07105
        },
        {
-        "route_id": "H6",
-        "name": "H6",
-        "type": "suburban_rail",
-        "vehicles": 7
+        "vehicle_id": "2031",
+        "lat": 47.50737,
+        "lon": 19.02355
        },
        {
-        "route_id": "1500",
-        "name": "150",
-        "type": "bus",
-        "vehicles": 6
+        "vehicle_id": "2033",
+        "lat": 47.47466,
+        "lon": 19.0549
        },
        {
-        "route_id": "0680",
-        "name": "68",
-        "type": "bus",
-        "vehicles": 6
+        "vehicle_id": "2034",
+        "lat": 47.50023,
+        "lon": 19.0691
        },
        {
-        "route_id": "0075",
-        "name": "7E",
-        "type": "bus",
-        "vehicles": 6
+        "vehicle_id": "2035",
+        "lat": 47.48526,
+        "lon": 19.06971
        },
        {
-        "route_id": "0250",
-        "name": "25",
-        "type": "bus",
-        "vehicles": 6
+        "vehicle_id": "2036",
+        "lat": 47.51341,
+        "lon": 19.04729
+       },
+       {
+        "vehicle_id": "2039",
+        "lat": 47.5111,
+        "lon": 19.03184
+       },
+       {
+        "vehicle_id": "2040",
+        "lat": 47.48063,
+        "lon": 19.0672
+       },
+       {
+        "vehicle_id": "2041",
+        "lat": 47.51466,
+        "lon": 19.03908
        }
       ]
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 4604,
-    "completion_tokens": 1592
+    "prompt_tokens": 9363,
+    "completion_tokens": 1866
    },
-   "latency_s": 2116.7
+   "latency_s": 413.6
   },
   {
    "id": "vehicles-most-line-hu",
@@ -6169,53 +6609,7 @@
    "called": [
     "get_live_vehicles"
    ],
-   "answer": "A \"4-6\" vonalon (route_id: 3046) jelenleg 25 jármű közlekedik.",
-   "calls": [
-    {
-     "name": "get_live_vehicles",
-     "args": {
-      "limit": 1
-     },
-     "result": {
-      "as_of_utc": "2026-12-01 10:25",
-      "total_vehicles": 1112,
-      "vehicles_without_line": 84,
-      "lines_total": 236,
-      "lines_not_listed": 235,
-      "vehicles_on_unlisted_lines": 1003,
-      "by_line": [
-       {
-        "route_id": "3046",
-        "name": "4-6",
-        "type": "tram",
-        "vehicles": 25
-       }
-      ]
-     }
-    }
-   ],
-   "usage": {
-    "prompt_tokens": 1898,
-    "completion_tokens": 458
-   },
-   "latency_s": 73.36
-  },
-  {
-   "id": "vehicles-total-hu",
-   "kind": "fact",
-   "lang": "hu",
-   "pass": true,
-   "checks": {
-    "tools": true,
-    "facts": true,
-    "grounded": true,
-    "language": true
-   },
-   "ungrounded": [],
-   "called": [
-    "get_live_vehicles"
-   ],
-   "answer": "A jelenleg jelző járművek száma: 1112.",
+   "answer": "A **4-6** vonalon (tram) jelenleg a legtöbb jármű közlekedik, pontosan **25** jármű.",
    "calls": [
     {
      "name": "get_live_vehicles",
@@ -6535,15 +6929,15 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 3804,
-    "completion_tokens": 807
+    "prompt_tokens": 4008,
+    "completion_tokens": 450
    },
-   "latency_s": 173.39
+   "latency_s": 118.72
   },
   {
-   "id": "alerts-count-en",
+   "id": "vehicles-total-hu",
    "kind": "fact",
-   "lang": "en",
+   "lang": "hu",
    "pass": true,
    "checks": {
     "tools": true,
@@ -6553,15 +6947,354 @@
    },
    "ungrounded": [],
    "called": [
+    "get_live_vehicles"
+   ],
+   "answer": "A jelenleg jelentkező járművek száma: 1112.",
+   "calls": [
+    {
+     "name": "get_live_vehicles",
+     "args": {
+      "route": null
+     },
+     "result": {
+      "as_of_utc": "2026-12-01 10:25",
+      "total_vehicles": 1112,
+      "vehicles_without_line": 84,
+      "lines_total": 236,
+      "lines_not_listed": 186,
+      "vehicles_on_unlisted_lines": 546,
+      "by_line": [
+       {
+        "route_id": "3046",
+        "name": "4-6",
+        "type": "tram",
+        "vehicles": 25
+       },
+       {
+        "route_id": "3010",
+        "name": "1",
+        "type": "tram",
+        "vehicles": 18
+       },
+       {
+        "route_id": "3170",
+        "name": "17",
+        "type": "tram",
+        "vehicles": 18
+       },
+       {
+        "route_id": "0085",
+        "name": "8E",
+        "type": "bus",
+        "vehicles": 15
+       },
+       {
+        "route_id": "1510",
+        "name": "151",
+        "type": "bus",
+        "vehicles": 14
+       },
+       {
+        "route_id": "0070",
+        "name": "7",
+        "type": "bus",
+        "vehicles": 14
+       },
+       {
+        "route_id": "1005",
+        "name": "100E",
+        "type": "bus",
+        "vehicles": 13
+       },
+       {
+        "route_id": "0090",
+        "name": "9",
+        "type": "bus",
+        "vehicles": 13
+       },
+       {
+        "route_id": "3561",
+        "name": "56A",
+        "type": "tram",
+        "vehicles": 13
+       },
+       {
+        "route_id": "1480",
+        "name": "148",
+        "type": "bus",
+        "vehicles": 12
+       },
+       {
+        "route_id": "0050",
+        "name": "5",
+        "type": "bus",
+        "vehicles": 12
+       },
+       {
+        "route_id": "3030",
+        "name": "3",
+        "type": "tram",
+        "vehicles": 12
+       },
+       {
+        "route_id": "0990",
+        "name": "99",
+        "type": "bus",
+        "vehicles": 12
+       },
+       {
+        "route_id": "3470",
+        "name": "47",
+        "type": "tram",
+        "vehicles": 11
+       },
+       {
+        "route_id": "1335",
+        "name": "133E",
+        "type": "bus",
+        "vehicles": 10
+       },
+       {
+        "route_id": "0205",
+        "name": "20E",
+        "type": "bus",
+        "vehicles": 10
+       },
+       {
+        "route_id": "3140",
+        "name": "14",
+        "type": "tram",
+        "vehicles": 10
+       },
+       {
+        "route_id": "0360",
+        "name": "36",
+        "type": "bus",
+        "vehicles": 10
+       },
+       {
+        "route_id": "4800",
+        "name": "80",
+        "type": "trolleybus",
+        "vehicles": 10
+       },
+       {
+        "route_id": "4720",
+        "name": "72",
+        "type": "trolleybus",
+        "vehicles": 10
+       },
+       {
+        "route_id": "3410",
+        "name": "41",
+        "type": "tram",
+        "vehicles": 9
+       },
+       {
+        "route_id": "4750",
+        "name": "75",
+        "type": "trolleybus",
+        "vehicles": 9
+       },
+       {
+        "route_id": "0150",
+        "name": "15",
+        "type": "bus",
+        "vehicles": 9
+       },
+       {
+        "route_id": "3490",
+        "name": "49",
+        "type": "tram",
+        "vehicles": 8
+       },
+       {
+        "route_id": "3022",
+        "name": "2B",
+        "type": "tram",
+        "vehicles": 8
+       },
+       {
+        "route_id": "3230",
+        "name": "23",
+        "type": "tram",
+        "vehicles": 8
+       },
+       {
+        "route_id": "3500",
+        "name": "50",
+        "type": "tram",
+        "vehicles": 8
+       },
+       {
+        "route_id": "0330",
+        "name": "33",
+        "type": "bus",
+        "vehicles": 8
+       },
+       {
+        "route_id": "1980",
+        "name": "198",
+        "type": "bus",
+        "vehicles": 8
+       },
+       {
+        "route_id": "2005",
+        "name": "200E",
+        "type": "bus",
+        "vehicles": 8
+       },
+       {
+        "route_id": "0350",
+        "name": "35",
+        "type": "bus",
+        "vehicles": 8
+       },
+       {
+        "route_id": "0320",
+        "name": "32",
+        "type": "bus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "4700",
+        "name": "70",
+        "type": "trolleybus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "0221",
+        "name": "22A",
+        "type": "bus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "0850",
+        "name": "85",
+        "type": "bus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "4740",
+        "name": "74",
+        "type": "trolleybus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "4780",
+        "name": "78",
+        "type": "trolleybus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "3621",
+        "name": "62A",
+        "type": "tram",
+        "vehicles": 7
+       },
+       {
+        "route_id": "0110",
+        "name": "11",
+        "type": "bus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "1695",
+        "name": "169E",
+        "type": "bus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "3190",
+        "name": "19",
+        "type": "tram",
+        "vehicles": 7
+       },
+       {
+        "route_id": "2235",
+        "name": "223E",
+        "type": "bus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "4820",
+        "name": "82",
+        "type": "trolleybus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "2100",
+        "name": "210",
+        "type": "bus",
+        "vehicles": 7
+       },
+       {
+        "route_id": "H5",
+        "name": "H5",
+        "type": "suburban_rail",
+        "vehicles": 7
+       },
+       {
+        "route_id": "H6",
+        "name": "H6",
+        "type": "suburban_rail",
+        "vehicles": 7
+       },
+       {
+        "route_id": "1500",
+        "name": "150",
+        "type": "bus",
+        "vehicles": 6
+       },
+       {
+        "route_id": "0680",
+        "name": "68",
+        "type": "bus",
+        "vehicles": 6
+       },
+       {
+        "route_id": "0075",
+        "name": "7E",
+        "type": "bus",
+        "vehicles": 6
+       },
+       {
+        "route_id": "0250",
+        "name": "25",
+        "type": "bus",
+        "vehicles": 6
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3962,
+    "completion_tokens": 470
+   },
+   "latency_s": 1931.42
+  },
+  {
+   "id": "alerts-count-en",
+   "kind": "fact",
+   "lang": "en",
+   "pass": false,
+   "checks": {
+    "tools": true,
+    "facts": true,
+    "grounded": true,
+    "language": false
+   },
+   "ungrounded": [],
+   "called": [
     "get_alerts"
    ],
-   "answer": "50 service alerts were recorded today.",
+   "answer": "Itt van a 2026. december 1-én regisztrált közlekedési változások összegzése:\n\n---\n\n### **Fényvillamos (Tram) változások**\n- **F3140**: Fényvillamos (2026-12-01 03:01:42 UTC)\n- **F3500**: Fényvillamos (2026-12-01 03:01:41 UTC)\n- **F0310, F0850, F0660, F0320, F0975, F0360, F1480, F0260, F1335, F2235, F0090, F0070, F3561, F3490, F3190**: Mikulásbusz (Szent Miklós napja, 2026. december 6-án) – speciális szolgálatok.\n\n---\n\n### **Autóbuszos pótlások**\n- **3690**: Autóbuszos pótlás a teljes vonalon (2026-12-01 03:01:40 UTC)\n\n---\n\n### **Megállóáthelyezés**\n- **0050, 0250, 1600, 2190, 9170, 9430, 1140, 2130, 2140, 0580, 1530, 9070, 9220, 9222, 9400, 9580, 9880**: Megállóáthelyezés (2026-12-01 03:01:41 UTC)\n\n---\n\n### **Közlekedési zavarok**\n- **1200**: Terelve közlekedik, nem érinti a Röppentyű utca megállót (Újpest-központ M felé) (2026-12-01 03:01:41 UTC)\n- **0070, 1140, 2130, 2140, 0580, 1530, 9070, 9220, 9222, 9400, 9580, 9880**: Megállóáthelyezés (2026-12-01 03:01:41 UTC)\n- **3040**: Nem közlekedik a teljes vonalon (2026-12-01 03:01:41 UTC) – **Megjegyzés**: A \"3040\" útvonal többször ismétlődik, valószínűleg adatbázis-hibája.\n- **5300**: Újpest-városkapu állomás Újpest-központ felé akadálymentesen nem érhető el (2026-12-01 03:01:40 UTC)\n\n---\n\n### **Egyéb változások**\n- **4800, 4760, 4750, 4820, 4720, 4770, F3621, F0310, F0850, F0660, F0320, F0975, F0360, F1480, F0260, F1335, F2235, F0090, F0070, F3561, F3490, F3190**: Fénytrolibusz vagy egyéb változások (2026-12-01 03:01:39–03:01:36 UTC)\n\n---\n\n### **Fontos megjegyzések**\n1. **Mikulásbuszok**: A \"Mikulásbusz\" kategória több útvonalat érint, de ezek speciális szolgálatok, amelyek a Szent Miklós napjára (2026. december 6.) kerülnek bevezetésre.\n2. **Adatbázis-hibák**: A \"3040\" és \"3690\" útvonalak többször ismétlődése valószínűleg adatbázis-hibája.\n3. **Időzítés**: Az összes adat 2026. december 1. 03:01-kor van regisztrálva, tehát a változások valószínűleg aznap éjféltől kezdődően érvényesek.\n\nHa további részleteket szeretnél, szívesen segítek! 🚇",
    "calls": [
     {
      "name": "get_alerts",
      "args": {
-      "route": null,
-      "limit": 20
+      "limit": 100
      },
      "result": {
       "total": 50,
@@ -6859,16 +7592,278 @@
          "F3500"
         ],
         "header": "fényvillamos"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:41.747Z",
+        "routes": [
+         "1200"
+        ],
+        "header": "terelve közlekedik, nem érinti a Röppentyű utca megállót Újpest-központ M felé"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:41.572Z",
+        "routes": [
+         "0070",
+         "1140",
+         "2130",
+         "2140",
+         "0580",
+         "1530",
+         "9070",
+         "9220",
+         "9222",
+         "9400",
+         "9580",
+         "9880"
+        ],
+        "header": "megállóáthelyezés"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:41.399Z",
+        "routes": [
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040",
+         "3040"
+        ],
+        "header": "nem közlekedik a teljes vonalon"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:41.217Z",
+        "routes": [
+         "0250"
+        ],
+        "header": "egyéb változás"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:41.047Z",
+        "routes": [
+         "0050"
+        ],
+        "header": "egyéb változás"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:40.880Z",
+        "routes": [
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690",
+         "3690"
+        ],
+        "header": "autóbuszos pótlás a teljes vonalon"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:40.705Z",
+        "routes": [
+         "5300"
+        ],
+        "header": "Újpest-városkapu állomás Újpest-központ felé akadálymentesen nem érhető el"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:40.525Z",
+        "routes": [
+         "1600",
+         "2190",
+         "9170",
+         "9430"
+        ],
+        "header": "megállóáthelyezés"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:40.356Z",
+        "routes": [
+         "4800"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:40.178Z",
+        "routes": [
+         "4760"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:40.007Z",
+        "routes": [
+         "4750"
+        ],
+        "header": "egyéb változás"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:39.835Z",
+        "routes": [
+         "4820"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:39.656Z",
+        "routes": [
+         "4720"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:39.487Z",
+        "routes": [
+         "4770"
+        ],
+        "header": "fénytrolibusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:39.322Z",
+        "routes": [
+         "F3621"
+        ],
+        "header": "fényvillamos"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:39.153Z",
+        "routes": [
+         "F0310"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:38.990Z",
+        "routes": [
+         "F0850"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:38.825Z",
+        "routes": [
+         "F0660"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:38.663Z",
+        "routes": [
+         "F0320"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:38.498Z",
+        "routes": [
+         "F0975"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:38.316Z",
+        "routes": [
+         "F0360"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:37.984Z",
+        "routes": [
+         "F1480"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:37.814Z",
+        "routes": [
+         "F0260"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:37.648Z",
+        "routes": [
+         "F1335"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:37.490Z",
+        "routes": [
+         "F2235"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:37.329Z",
+        "routes": [
+         "F0090"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:37.158Z",
+        "routes": [
+         "F0070"
+        ],
+        "header": "Mikulásbusz"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:36.972Z",
+        "routes": [
+         "F3561"
+        ],
+        "header": "fényvillamos"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:36.784Z",
+        "routes": [
+         "F3490"
+        ],
+        "header": "egyéb változás"
+       },
+       {
+        "seen_at_utc": "2026-12-01T03:01:36.616Z",
+        "routes": [
+         "F3190"
+        ],
+        "header": "egyéb változás"
        }
       ]
      }
     }
    ],
    "usage": {
-    "prompt_tokens": 4359,
-    "completion_tokens": 522
+    "prompt_tokens": 3145,
+    "completion_tokens": 1861
    },
-   "latency_s": 149.18
+   "latency_s": 371.87
   },
   {
    "id": "alerts-route-2b-hu",
@@ -6885,7 +7880,7 @@
    "called": [
     "get_alerts"
    ],
-   "answer": "Ma a 2B villamost **3** forgalmi riasztás érintette.",
+   "answer": "Ma a 2B villamost (route 3022) **3 forgalmi riasztás** érintette.",
    "calls": [
     {
      "name": "get_alerts",
@@ -6978,10 +7973,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2365,
-    "completion_tokens": 363
+    "prompt_tokens": 3226,
+    "completion_tokens": 648
    },
-   "latency_s": 71.17
+   "latency_s": 132.0
   },
   {
    "id": "alerts-route-160-en",
@@ -6998,7 +7993,7 @@
    "called": [
     "get_alerts"
    ],
-   "answer": "2 alerts were recorded for route 160 today.",
+   "answer": "The number of alerts for bus 160 today is **2**.",
    "calls": [
     {
      "name": "get_alerts",
@@ -7036,10 +8031,10 @@
     }
    ],
    "usage": {
-    "prompt_tokens": 2009,
-    "completion_tokens": 411
+    "prompt_tokens": 2605,
+    "completion_tokens": 790
    },
-   "latency_s": 67.07
+   "latency_s": 138.07
   }
  ]
 }

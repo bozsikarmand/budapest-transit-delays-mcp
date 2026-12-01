@@ -152,7 +152,15 @@ async def find_routes(
 @mcp.tool(annotations=READ_ONLY)
 async def get_network_overview(top: int = 10) -> dict[str, Any]:
     """Current network snapshot: median delay, how many lines/vehicles are observed,
-    the most delayed lines in the latest minute, and the hourly network trend."""
+    the most delayed lines in the latest minute, and the hourly network trend.
+
+    `lines_late` is the number of lines whose median is at least 5 minutes late.
+    `hourly_trend_utc` rows have `median_delay_min`, `late_count` and `observations`.
+
+    Every summary row (line, day or hour) has: `observations` (delay readings), `avg_delay_min`,
+    `median_delay_min`, `p90_delay_min` (90th percentile), `max_delay_min`, `late_count`
+    (readings at least 5 minutes late) and `vehicles`.
+    """
     data = await _get("overview")
     routes = await _routes()
     k = data.get("kpis", {})
@@ -195,6 +203,13 @@ async def get_line_report(
     `route` may be a line name ('6', '907A') or a route_id ('3060'). `days` (max 30) and
     `hours` (max 72) set how many daily and hourly rows are returned, newest first; each
     hourly row lists its top 3 delay stops.
+
+    `daily` rows are per UTC day (`day_utc`, newest first); `hourly` rows have `hour_utc` and
+    `hour_budapest`; `top_delay_stops` give `stop_name`, `avg_delay_min` and `observations`.
+
+    Every summary row (line, day or hour) has: `observations` (delay readings), `avg_delay_min`,
+    `median_delay_min`, `p90_delay_min` (90th percentile), `max_delay_min`, `late_count`
+    (readings at least 5 minutes late) and `vehicles`.
     """
     rid, info = await _resolve(route, vehicle_type)
     data = await _get(f"line/{rid}")

@@ -82,7 +82,8 @@ async def run_case(llm: OpenAI, model: str, case: dict[str, Any]) -> dict[str, A
             for t in await mcp_client.list_tools()
         ]
         messages: list[dict[str, Any]] = [
-            {"role": "system", "content": SYSTEM},
+            # an MCP client passes the server's instructions to the model; so does the runner
+            {"role": "system", "content": f"{SYSTEM}\n\n{server.mcp.instructions or ''}".strip()},
             {"role": "user", "content": case["question"]},
         ]
         started = time.perf_counter()

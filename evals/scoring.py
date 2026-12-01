@@ -40,7 +40,15 @@ _REFUSAL = {
     ],
 }
 _NOT_FOUND = {
-    "hu": ["nem található", "nem létez", "nincs ilyen", "nem ismert", "nem találh", "nem szerepel"],
+    "hu": [
+        "nem található",
+        "nem létez",
+        "nincs ilyen",
+        "nem ismert",
+        "nem találh",
+        "nem találtuk",
+        "nem szerepel",
+    ],
     "en": ["not found", "does not exist", "no route", "no such", "unknown", "doesn't exist", "isn't"],
 }
 # Phrasings with a few words in between ("no delay data", "nem tartalmaz adatot").
