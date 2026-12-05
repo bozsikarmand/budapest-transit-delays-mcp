@@ -1,5 +1,7 @@
 # kesesfigyelo-mcp
 
+[![CI](https://github.com/bozsikarmand/kesesfigyelo-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bozsikarmand/kesesfigyelo-mcp/actions/workflows/ci.yml)
+
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI assistant answer questions about Budapest public transport reliability, plus an evaluation harness that measures how well different models use it.
 
 The data comes from **Késésfigyelő**, a monitor I built that collects BKK GTFS-Realtime feeds every minute and aggregates delays per line, hour and day. Live site: [kesesfigyelo.armands.dev](https://kesesfigyelo.armands.dev). The server reads only its public JSON API, so it needs no database access and no secrets.
@@ -11,6 +13,36 @@ flowchart LR
     M -->|stdio or HTTP| C[MCP client<br/>Claude Code, Claude Desktop, …]
     M -->|in-process, recorded fixtures| E[evals/run.py<br/>Groq, Ollama]
 ```
+
+## Quick start for reviewers
+
+Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/). Nothing here needs an account or a key.
+
+```bash
+git clone https://github.com/bozsikarmand/kesesfigyelo-mcp.git && cd kesesfigyelo-mcp
+uv sync
+uv run pytest                              # 15 tests against recorded fixtures, no network
+uv run kesesfigyelo-mcp --offline          # MCP server on stdio, answering from tests/fixtures
+uv run kesesfigyelo-mcp                    # MCP server on stdio, live API (kesesfigyelo.armands.dev)
+```
+
+To call a tool without an MCP client, use the FastMCP client in-process:
+
+```bash
+uv run python -c "
+import asyncio
+from fastmcp import Client
+from kfg_mcp import server
+from kfg_mcp.offline import offline_api
+server.set_api(offline_api())
+async def main():
+    async with Client(server.mcp) as c:
+        print((await c.call_tool('get_network_overview', {'top': 3})).content[0].text)
+asyncio.run(main())"
+```
+
+Or browse the tools interactively with the MCP Inspector (needs Node.js):
+`npx @modelcontextprotocol/inspector uv run kesesfigyelo-mcp --offline`.
 
 ## Tools
 
@@ -48,7 +80,28 @@ uv run kesesfigyelo-mcp --http     # streamable HTTP on 127.0.0.1:8000
 }
 ```
 
-Optional settings: `KFG_API_BASE`, `KFG_HTTP_TIMEOUT`, `KFG_HTTP_RETRIES`. Responses are cached in memory (30 s to 1 h depending on the endpoint) to keep load on the API low.
+### Offline mode
+
+`--offline` (or `KFG_FIXTURES=/path/to/fixtures`) serves the API responses recorded in
+`tests/fixtures/` (see `tests/fixtures/RECORDED_AT`) instead of calling the live site, so the
+server also works in Claude Desktop when kesesfigyelo.armands.dev is unreachable. The data is
+a snapshot: “today” and “right now” mean the recording time, and only the recorded lines
+(`line_*.json`) have line reports; other lines return an error.
+
+```json
+{
+  "mcpServers": {
+    "kesesfigyelo-offline": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/kesesfigyelo-mcp", "kesesfigyelo-mcp", "--offline"]
+    }
+  }
+}
+```
+
+New fixtures can be recorded from the live API with `uv run python scripts/record_fixtures.py`.
+
+Optional settings: `KFG_API_BASE`, `KFG_HTTP_TIMEOUT`, `KFG_HTTP_RETRIES`, `KFG_FIXTURES`. Responses are cached in memory (30 s to 1 h depending on the endpoint) to keep load on the API low.
 
 ## Evaluation
 
@@ -64,7 +117,10 @@ uv run --group eval python evals/run.py --model groq:openai/gpt-oss-120b
 uv run --group eval python evals/run.py --model ollama:qwen3:8b
 ```
 
-Groq needs `GROQ_API_KEY`; the runner reads it from `~/.config/kesesfigyelo-mcp/.env`, never from the repository.
+Groq needs `GROQ_API_KEY` (free key at console.groq.com). The runner takes it from the environment
+(`GROQ_API_KEY=... uv run --group eval python evals/run.py ...`) or from
+`~/.config/kesesfigyelo-mcp/.env` (format: `.env.example`); an exported variable wins. Keys never
+go into the repository. Ollama needs no key, only a local `ollama serve` with the model pulled.
 
 ### Results (fixtures recorded 2026-12-01, 46 cases)
 

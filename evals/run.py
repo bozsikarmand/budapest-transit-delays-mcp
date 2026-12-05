@@ -52,12 +52,18 @@ CACHE = ROOT / "evals" / ".cache"
 RESULTS = ROOT / "evals" / "results"
 BASE = "https://kfg.fixtures"
 MAX_TURNS = 6
+NOT_TOOL_CODE = {"__main__.py", "offline.py"}
 
 
 def fixtures_hash() -> str:
-    """Hash of the fixtures AND the server code, so a tool change invalidates the cache."""
+    """Hash of the fixtures AND the server code, so a tool change invalidates the cache.
+
+    The CLI entry point and the offline transport are not used in-process by the
+    runner, so they are left out (changing them does not change tool output).
+    """
     h = hashlib.sha256()
-    for f in sorted([*FIXTURES.glob("*"), *(ROOT / "src" / "kfg_mcp").glob("*.py")]):
+    code = [f for f in (ROOT / "src" / "kfg_mcp").glob("*.py") if f.name not in NOT_TOOL_CODE]
+    for f in sorted([*FIXTURES.glob("*"), *code]):
         h.update(f.name.encode())
         h.update(f.read_bytes())
     return h.hexdigest()[:12]
