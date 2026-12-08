@@ -1,10 +1,14 @@
+**English** · [Magyar](README.hu.md)
+
 # kesesfigyelo-mcp
 
 [![CI](https://github.com/bozsikarmand/budapest-transit-delays-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bozsikarmand/budapest-transit-delays-mcp/actions/workflows/ci.yml)
 
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI assistant answer questions about Budapest public transport reliability, plus an evaluation harness that measures how well different models use it.
 
-The data comes from **Késésfigyelő**, a monitor I built that collects BKK GTFS-Realtime feeds every minute and aggregates delays per line, hour and day. Live site: [kesesfigyelo.armands.dev](https://kesesfigyelo.armands.dev). The server reads only its public JSON API, so it needs no database access and no secrets.
+The data comes from **Késésfigyelő** (Budapest transit delay tracker), a monitor I built that collects BKK GTFS-Realtime feeds every minute and aggregates delays per line, hour and day. Live site: [kesesfigyelo.armands.dev](https://kesesfigyelo.armands.dev); source: [budapest-transit-delays-v3](https://github.com/bozsikarmand/budapest-transit-delays-v3). The server reads only the public JSON API, so it needs no database access and no secrets.
+
+**Status:** active, version 0.1.0, started in November 2026.
 
 ```mermaid
 flowchart LR
@@ -19,7 +23,7 @@ flowchart LR
 Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/). Nothing here needs an account or a key.
 
 ```bash
-git clone https://github.com/bozsikarmand/budapest-transit-delays-mcp.git && cd kesesfigyelo-mcp
+git clone https://github.com/bozsikarmand/budapest-transit-delays-mcp.git && cd budapest-transit-delays-mcp
 uv sync
 uv run pytest                              # 15 tests against recorded fixtures, no network
 uv run kesesfigyelo-mcp --offline          # MCP server on stdio, answering from tests/fixtures
@@ -55,7 +59,21 @@ Or browse the tools interactively with the MCP Inspector (needs Node.js):
 | `get_live_vehicles` | Vehicles reporting a position, per line or for one line. |
 | `get_data_quality` | Collector uptime, feed fetch results, schedule-resolution rate, upstream health. |
 
-All tools are marked `readOnlyHint`. Conventions in every result: delays in minutes (negative means early), `late` means at least 5 minutes late, times in UTC and Europe/Budapest. When a period has no data, the result says so explicitly, so the model has no reason to guess.
+All tools are marked `readOnlyHint`. Conventions in every result: delays in minutes (negative means early), `late` means at least 5 minutes late, times in UTC and Europe/Budapest. When a period has no data, the result says so explicitly, so the model has no reason to guess. The server also passes these rules to the client as MCP instructions.
+
+## Layout
+
+```
+src/kfg_mcp/
+  __main__.py   entry point: stdio, --http, --offline
+  server.py     FastMCP server, the six tools and the server instructions
+  client.py     HTTP client for the Késésfigyelő API, in-memory TTL cache, retries
+  offline.py    serves recorded fixtures instead of the live API
+  config.py     settings from environment variables
+tests/          pytest tests and recorded API responses (tests/fixtures/)
+evals/          golden set, model-agnostic runner, scoring, results
+scripts/        record_fixtures.py: records new fixtures from the live API
+```
 
 ## Running it
 
@@ -64,7 +82,7 @@ Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
 ```bash
 uv sync
 uv run kesesfigyelo-mcp            # stdio
-uv run kesesfigyelo-mcp --http     # streamable HTTP on 127.0.0.1:8000
+uv run kesesfigyelo-mcp --http     # streamable HTTP on 127.0.0.1:8000 (--host, --port to change)
 ```
 
 **Claude Code / Claude Desktop** (`.mcp.json` or the Desktop config):
@@ -74,7 +92,7 @@ uv run kesesfigyelo-mcp --http     # streamable HTTP on 127.0.0.1:8000
   "mcpServers": {
     "kesesfigyelo": {
       "command": "uv",
-      "args": ["run", "--directory", "/path/to/kesesfigyelo-mcp", "kesesfigyelo-mcp"]
+      "args": ["run", "--directory", "/path/to/budapest-transit-delays-mcp", "kesesfigyelo-mcp"]
     }
   }
 }
@@ -93,7 +111,7 @@ a snapshot: “today” and “right now” mean the recording time, and only th
   "mcpServers": {
     "kesesfigyelo-offline": {
       "command": "uv",
-      "args": ["run", "--directory", "/path/to/kesesfigyelo-mcp", "kesesfigyelo-mcp", "--offline"]
+      "args": ["run", "--directory", "/path/to/budapest-transit-delays-mcp", "kesesfigyelo-mcp", "--offline"]
     }
   }
 }
@@ -101,15 +119,27 @@ a snapshot: “today” and “right now” mean the recording time, and only th
 
 New fixtures can be recorded from the live API with `uv run python scripts/record_fixtures.py`.
 
-Optional settings: `KFG_API_BASE`, `KFG_HTTP_TIMEOUT`, `KFG_HTTP_RETRIES`, `KFG_FIXTURES`. Responses are cached in memory (30 s to 1 h depending on the endpoint) to keep load on the API low.
+### Configuration
+
+All settings are optional, because the API is public:
+
+| Variable | Purpose |
+|---|---|
+| `KFG_API_BASE` | Base URL of the Késésfigyelő API (default: the live site) |
+| `KFG_HTTP_TIMEOUT` | HTTP timeout in seconds |
+| `KFG_HTTP_RETRIES` | Retries on transient errors |
+| `KFG_FIXTURES` | Fixture directory; switches on offline mode |
+| `GROQ_API_KEY` | Only for the evaluation runner with Groq models |
+
+Responses are cached in memory (30 s to 1 h depending on the endpoint) to keep load on the API low.
 
 ## Evaluation
 
 `evals/` measures whether a model, given these tools, picks the right tool, passes the right arguments, reports the right numbers and admits when data is missing.
 
-- **Golden set** (`evals/golden.yaml`): questions in Hungarian and English. Expected values are not hard-coded; each one points into the recorded API responses in `tests/fixtures/`, so re-recording the fixtures keeps the expectations correct.
+- **Golden set** (`evals/golden.yaml`): 46 questions in Hungarian and English. Expected values are not hard-coded; each one points into the recorded API responses in `tests/fixtures/`, so re-recording the fixtures keeps the expectations correct.
 - **Checks per case**: tool choice, arguments, facts within tolerance, *groundedness* (every decimal number in the answer must appear in a tool output), refusal for no-data questions, “not found” for unknown lines, answer language.
-- **Model-agnostic runner** (`evals/run.py`): any OpenAI-compatible endpoint drives the tools in-process against the fixtures. Free options only: Groq’s free tier and a local Ollama. Runs are cached per model, case, fixtures and server code.
+- **Model-agnostic runner** (`evals/run.py`): any OpenAI-compatible endpoint drives the tools in-process against the fixtures. Free options only: Groq’s free tier and a local Ollama. Runs are cached per model, case, fixtures and server code (`--no-cache` turns this off, `--ids` runs selected cases).
 
 ```bash
 uv sync --group eval
@@ -145,16 +175,16 @@ Full transcripts: `evals/results/`.
 
 ```bash
 uv run pytest            # tool tests against recorded fixtures, no network
-uv run ruff check . && uv run mypy
+uv run ruff check . && uv run ruff format --check . && uv run mypy
 ```
 
-CI runs lint, type checks and tests on every push (GitHub Actions). LLM calls never run in CI.
+CI (GitHub Actions, `.github/workflows/ci.yml`) runs lint, format check, strict type checks and tests on every push to `main` and on pull requests. LLM calls never run in CI.
 
 ## Limitations
 
-- The answers can only be as good as the Késésfigyelő data. The collector had outages in late November 2026; `get_data_quality` reports the current state.
-- Stop-level delays are only available from 2026-11-30 onwards (an earlier aggregation bug stored list positions instead of stop identifiers).
+- The answers can only be as good as the Késésfigyelő data. If the collector has gaps, the answers have them too; `get_data_quality` reports the current state.
+- Stop-level delays are only reliable from 2026-11-30 onwards: an earlier aggregation bug in Késésfigyelő v3 stored list positions instead of stop identifiers.
 
-## About
+## Licence and author
 
-Built by Armand Viktor Bozsik with AI assistance (Claude Code); I designed the tools and the evaluation method and reviewed every change. MIT licensed.
+MIT licence, see [LICENSE](LICENSE). Built by Armand Viktor Bozsik with AI assistance (Claude Code); I designed the tools and the evaluation method and reviewed every change.
