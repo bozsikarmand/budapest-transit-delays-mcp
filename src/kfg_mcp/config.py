@@ -11,7 +11,7 @@ class Settings:
     api_base: str = "https://kesesfigyelo.armands.dev"
     timeout_s: float = 10.0
     retries: int = 2
-    user_agent: str = "kesesfigyelo-mcp/0.1 (+https://gitlab.com/bozsikarmand/kesesfigyelo-mcp)"
+    user_agent: str = "kesesfigyelo-mcp/0.1 (+https://gitlab.com/bozsikarmand/budapest-transit-delays-mcp)"
 
     @classmethod
     def from_env(cls) -> Settings:

@@ -1,6 +1,6 @@
 # kesesfigyelo-mcp
 
-[![CI](https://github.com/bozsikarmand/kesesfigyelo-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bozsikarmand/kesesfigyelo-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/bozsikarmand/budapest-transit-delays-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bozsikarmand/budapest-transit-delays-mcp/actions/workflows/ci.yml)
 
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI assistant answer questions about Budapest public transport reliability, plus an evaluation harness that measures how well different models use it.
 
@@ -19,7 +19,7 @@ flowchart LR
 Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/). Nothing here needs an account or a key.
 
 ```bash
-git clone https://github.com/bozsikarmand/kesesfigyelo-mcp.git && cd kesesfigyelo-mcp
+git clone https://github.com/bozsikarmand/budapest-transit-delays-mcp.git && cd kesesfigyelo-mcp
 uv sync
 uv run pytest                              # 15 tests against recorded fixtures, no network
 uv run kesesfigyelo-mcp --offline          # MCP server on stdio, answering from tests/fixtures
