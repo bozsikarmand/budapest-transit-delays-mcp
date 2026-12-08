@@ -15,7 +15,7 @@ flowchart LR
     BKK[BKK GTFS-Realtime] -->|percenként| W[Késésfigyelő v3<br/>Cloudflare Workers + D1]
     W -->|nyilvános JSON API| M[kesesfigyelo-mcp<br/>FastMCP, Python]
     M -->|stdio vagy HTTP| C[MCP-kliens<br/>Claude Code, Claude Desktop, …]
-    M -->|folyamaton belül, rögzített fixture-ök| E[evals/run.py<br/>Groq, Ollama]
+    M -->|folyamaton belül, rögzített fixture-ök| E[mcp-grounded-evals<br/>Groq, Ollama]
 ```
 
 ## Gyorsindítás bírálóknak
@@ -71,7 +71,7 @@ src/kfg_mcp/
   offline.py    rögzített fixture-öket szolgál ki az élő API helyett
   config.py     beállítások környezeti változókból
 tests/          pytest-tesztek és rögzített API-válaszok (tests/fixtures/)
-evals/          golden set, modellfüggetlen futtató, pontozás, eredmények
+evals/          golden set, suite és plugin az mcp-grounded-evalshoz, eredmények
 scripts/        record_fixtures.py: új fixture-ök rögzítése az élő API-ból
 ```
 
@@ -140,16 +140,18 @@ Az `evals/` azt méri, hogy egy modell ezekkel az eszközökkel a megfelelő esz
 
 - **Golden set** (`evals/golden.yaml`): 46 kérdés magyarul és angolul. A várt értékek nincsenek beégetve; mindegyik a `tests/fixtures/` rögzített API-válaszaira mutat, így a fixture-ök újrarögzítése után is helyesek maradnak.
 - **Esetenkénti ellenőrzések**: eszközválasztás, argumentumok, tények tűréshatáron belül, *megalapozottság* (a válasz minden tizedes számának szerepelnie kell valamelyik eszköz kimenetében), elutasítás adat nélküli kérdésnél, „nem található” ismeretlen vonalnál, a válasz nyelve.
-- **Modellfüggetlen futtató** (`evals/run.py`): bármely OpenAI-kompatibilis végpont meghajtja az eszközöket, folyamaton belül, a fixture-ökön. Csak ingyenes lehetőségek: a Groq ingyenes csomagja és egy helyi Ollama. A futások modellenként, esetenként, fixture-önként és szerverkódonként gyorsítótárazódnak (a `--no-cache` kikapcsolja, az `--ids` csak a megadott eseteket futtatja).
+- **Futtató és pontozás**: az [mcp-grounded-evals](https://github.com/bozsikarmand/mcp-grounded-evals), egy önálló csomag, amely ennek a projektnek az eval-kódjából nőtt ki. Az `evals/suite.yaml` írja le a beállítást; az `evals/plugin.py` tartalmazza, ami ennek a szervernek a sajátja (az offline adatforrás, négy számított érték, a vonalak rövid neve). Bármely OpenAI-kompatibilis végpont meghajtja az eszközöket, folyamaton belül, a fixture-ökön. Csak ingyenes lehetőségek: a Groq ingyenes csomagja és egy helyi Ollama. A futások modellenként, esetenként, fixture-önként és szerverkódonként gyorsítótárazódnak (a `--no-cache` kikapcsolja, az `--ids` csak a megadott eseteket futtatja).
 
 ```bash
 uv sync --group eval
-uv run --group eval python evals/run.py --model groq:openai/gpt-oss-120b
-uv run --group eval python evals/run.py --model ollama:qwen3:8b
+uv run --group eval mcp-evals validate evals/suite.yaml
+uv run --group eval mcp-evals run evals/suite.yaml --model groq:openai/gpt-oss-120b
+uv run --group eval mcp-evals run evals/suite.yaml --model ollama:qwen3:8b
+uv run --group eval mcp-evals report evals/results/2026-12-01-*.json
 ```
 
 A Groqhoz `GROQ_API_KEY` kell (ingyenes kulcs: console.groq.com). A futtató a környezetből veszi
-(`GROQ_API_KEY=... uv run --group eval python evals/run.py ...`) vagy a
+(`GROQ_API_KEY=... uv run --group eval mcp-evals run ...`) vagy a
 `~/.config/kesesfigyelo-mcp/.env` fájlból (formátum: `.env.example`); az exportált változó az erősebb.
 Kulcs soha nem kerül a repóba. Az Ollamához nem kell kulcs, csak egy helyi `ollama serve` a letöltött modellel.
 
@@ -170,7 +172,7 @@ Amit a futások magáról a szerverről mutattak:
 - A vonaljelentés eredetileg 24 óránkénti sort adott vissza, soronként öt megállóval (kb. 19 KB), ami egyetlen kérésben túllépte a Groq ingyenes csomagjának percenkénti 8000 tokenes korlátját. Az alapértelmezés most 6 óra és óránként három megálló (kb. 5 KB); a `hours` és a `days` továbbra is növelhető.
 - Az első futásban néhány hiba a beállításból, nem a modellekből eredt: a futtató nem adta át a szerver MCP-utasításait (amelyek a `late` jelentését legalább 5 perces késésként határozzák meg), az eszközleírások pedig nem sorolták fel a visszaadott mezőket, így a modellek nem láthatták, hogy a napi sorok a 90. percentilist és a megfigyelések számát is tartalmazzák. A kettő javítása a két befejezett modellnél egy, illetve három esettel javított.
 
-Teljes átiratok: `evals/results/`.
+Teljes átiratok: `evals/results/`. Az eredmények még a projekt saját futtatójával készültek, mielőtt az mcp-grounded-evalsra állt át. Az `mcp-evals rescore` minden tárolt eredményt reprodukál, és a gyorsítótár ujjlenyomata sem változott.
 
 ## Fejlesztés
 

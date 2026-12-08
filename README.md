@@ -15,7 +15,7 @@ flowchart LR
     BKK[BKK GTFS-Realtime] -->|every minute| W[Késésfigyelő v3<br/>Cloudflare Workers + D1]
     W -->|public JSON API| M[kesesfigyelo-mcp<br/>FastMCP, Python]
     M -->|stdio or HTTP| C[MCP client<br/>Claude Code, Claude Desktop, …]
-    M -->|in-process, recorded fixtures| E[evals/run.py<br/>Groq, Ollama]
+    M -->|in-process, recorded fixtures| E[mcp-grounded-evals<br/>Groq, Ollama]
 ```
 
 ## Quick start for reviewers
@@ -71,7 +71,7 @@ src/kfg_mcp/
   offline.py    serves recorded fixtures instead of the live API
   config.py     settings from environment variables
 tests/          pytest tests and recorded API responses (tests/fixtures/)
-evals/          golden set, model-agnostic runner, scoring, results
+evals/          golden set, suite and plugin for mcp-grounded-evals, results
 scripts/        record_fixtures.py: records new fixtures from the live API
 ```
 
@@ -139,16 +139,18 @@ Responses are cached in memory (30 s to 1 h depending on the endpoint) to keep l
 
 - **Golden set** (`evals/golden.yaml`): 46 questions in Hungarian and English. Expected values are not hard-coded; each one points into the recorded API responses in `tests/fixtures/`, so re-recording the fixtures keeps the expectations correct.
 - **Checks per case**: tool choice, arguments, facts within tolerance, *groundedness* (every decimal number in the answer must appear in a tool output), refusal for no-data questions, “not found” for unknown lines, answer language.
-- **Model-agnostic runner** (`evals/run.py`): any OpenAI-compatible endpoint drives the tools in-process against the fixtures. Free options only: Groq’s free tier and a local Ollama. Runs are cached per model, case, fixtures and server code (`--no-cache` turns this off, `--ids` runs selected cases).
+- **Runner and scoring**: [mcp-grounded-evals](https://github.com/bozsikarmand/mcp-grounded-evals), a separate package that grew out of this project's eval code. `evals/suite.yaml` describes the setup; `evals/plugin.py` holds what is specific to this server (the offline data source, four computed values, route short names). Any OpenAI-compatible endpoint drives the tools in-process against the fixtures. Free options only: Groq’s free tier and a local Ollama. Runs are cached per model, case, fixtures and server code (`--no-cache` turns this off, `--ids` runs selected cases).
 
 ```bash
 uv sync --group eval
-uv run --group eval python evals/run.py --model groq:openai/gpt-oss-120b
-uv run --group eval python evals/run.py --model ollama:qwen3:8b
+uv run --group eval mcp-evals validate evals/suite.yaml
+uv run --group eval mcp-evals run evals/suite.yaml --model groq:openai/gpt-oss-120b
+uv run --group eval mcp-evals run evals/suite.yaml --model ollama:qwen3:8b
+uv run --group eval mcp-evals report evals/results/2026-12-01-*.json
 ```
 
 Groq needs `GROQ_API_KEY` (free key at console.groq.com). The runner takes it from the environment
-(`GROQ_API_KEY=... uv run --group eval python evals/run.py ...`) or from
+(`GROQ_API_KEY=... uv run --group eval mcp-evals run ...`) or from
 `~/.config/kesesfigyelo-mcp/.env` (format: `.env.example`); an exported variable wins. Keys never
 go into the repository. Ollama needs no key, only a local `ollama serve` with the model pulled.
 
@@ -169,7 +171,7 @@ What the runs showed about the server itself:
 - The line report originally returned 24 hourly rows with five stops each (about 19 KB), which exceeded the Groq free tier’s 8,000 tokens per minute in a single request. The default is now 6 hours and three stops per hour (about 5 KB); `hours` and `days` can still be raised.
 - In the first run some failures came from the setup rather than the models: the runner did not pass the server’s MCP instructions (which define `late` as at least 5 minutes late), and the tool descriptions did not list the returned fields, so models could not see that daily rows contain the 90th percentile and the observation count. Fixing both raised the two completed models by one and three cases.
 
-Full transcripts: `evals/results/`.
+Full transcripts: `evals/results/`. The results were produced with this project's own runner, before it moved to mcp-grounded-evals. `mcp-evals rescore` reproduces every stored verdict, and the cache fingerprint is unchanged.
 
 ## Development
 

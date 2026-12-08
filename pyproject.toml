@@ -23,10 +23,8 @@ dev = [
     "mypy>=1.11",
 ]
 eval = [
-    "openai>=1.40",
-    "pyyaml>=6",
-    "python-dotenv>=1",
-    "respx>=0.21",
+    # Pinned to a commit until the PyPI release.
+    "mcp-grounded-evals @ git+https://github.com/bozsikarmand/mcp-grounded-evals@9015346a825071f048d895651785de304defb17b",
 ]
 
 [build-system]

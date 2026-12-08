@@ -1,0 +1,33 @@
+# kesesfigyelo-mcp evaluation suite for mcp-grounded-evals.
+#   uv run --group eval mcp-evals validate evals/suite.yaml
+#   uv run --group eval mcp-evals run evals/suite.yaml --model groq:openai/gpt-oss-120b
+#   uv run --group eval mcp-evals run evals/suite.yaml --model ollama:qwen3:8b
+name: kesesfigyelo-mcp
+python_path: ["../src"]
+server:
+  python: kfg_mcp.server:mcp
+system_prompt: >-
+  You answer questions about Budapest public transport reliability using the provided tools.
+  Answer in the language of the question, briefly. Use only numbers returned by the tools;
+  if the tools return no data for what was asked, say so plainly instead of estimating.
+golden: golden.yaml
+reference: ../tests/fixtures
+plugin: plugin.py
+# Cached runs are reused while the fixtures and the tool code are unchanged. The CLI entry point and
+# the offline transport do not change what the tools return, so they are left out.
+fingerprint: ["../src/kfg_mcp/*.py", "../tests/fixtures/*"]
+fingerprint_exclude: ["../src/kfg_mcp/__main__.py", "../src/kfg_mcp/offline.py"]
+cache_dir: .cache
+results_dir: results
+env_file: ~/.config/kesesfigyelo-mcp/.env
+max_turns: 6
+# Golden cases name lines under `lines:`; plugin.display_name turns route ids into short names.
+name_fields: [lines]
+# The rules this suite was calibrated with (kept so earlier results stay comparable).
+language_hints:
+  hu: '[áéíóöőúüű]|\b(a|az|és|nem|van|perc|vonal|késés)\b'
+  en: '^[^őű]*$'
+phrases:
+  not_found_re:
+    hu: ['nincs[^.]{0,20}(nevű|számú|jelzésű)[^.]{0,20}(vonal|járat)']
+    en: ['\bno (bus |tram |trolleybus |metro |night bus )?(line|route)s? (named|called|numbered|with)']
