@@ -23,8 +23,7 @@ dev = [
     "mypy>=1.11",
 ]
 eval = [
-    # Pinned to a commit until the PyPI release.
-    "mcp-grounded-evals @ git+https://github.com/bozsikarmand/mcp-grounded-evals@9015346a825071f048d895651785de304defb17b",
+    "mcp-grounded-evals>=0.1,<0.2",
 ]
 
 [build-system]
