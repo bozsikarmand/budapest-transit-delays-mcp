@@ -163,7 +163,7 @@ Második futás, miután az eszközleírások felsorolják a visszaadott mezőke
 |---|---|---|---|
 | `openai/gpt-oss-120b` (Groq) | 42/46 (41) | 14 s | Három nem létező vonalra „nincs adat” választ ad „nincs ilyen vonal” helyett; egyszer körbe-körbe kereste a 4-6-os villamost. |
 | `qwen3:8b` (Ollama, helyi CPU) | 41/46 (38) | 137 s | Egyszer még eszközhívás nélkül válaszolt; egy hibás darabszám; egyszer összekeverte a 2-es villamost az M2-es metróval; egyszer angol kérdésre magyarul válaszolt. Offline, költség nélkül fut. |
-| `qwen/qwen3.8-27b` (Groq) | folyamatban (44) | 22 s | Az újrafuttatás elérte az ingyenes csomag napi tokenkorlátját; a gyorsítótárból lesz befejezve. |
+| `qwen/qwen3.8-27b` (Groq) | – (44/46) | 22 s | A második futás elérte az ingyenes csomag napi tokenkorlátját, és nem fejeződött be; a commitolt eredményfájl az első futásé. |
 
 A golden set lefedi a hálózati áttekintést, az egyes vonalakat (napi, óránkénti és megállószintű bontásban), az élő járműveket, az értesítéseket, az adatminőséget, a kétértelmű és ismeretlen vonalakat, valamint az adat nélküli kérdéseket, mindkét nyelven.
 

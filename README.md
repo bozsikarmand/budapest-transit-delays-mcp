@@ -162,7 +162,7 @@ Second run, after the tool descriptions were made to list their returned fields 
 |---|---|---|---|
 | `openai/gpt-oss-120b` (Groq) | 42/46 (41) | 14 s | For three non-existent lines it says “no data” instead of “no such line”; looped on line search for the combined 4-6 tram once. |
 | `qwen3:8b` (Ollama, local CPU) | 41/46 (38) | 137 s | Once still answered without calling a tool; one wrong count; confused the 2 tram with metro M2 once; once answered an English question in Hungarian. Runs offline at no cost. |
-| `qwen/qwen3.8-27b` (Groq) | pending (44) | 22 s | The rerun hit the free tier’s daily token limit; it will be completed from the cache. |
+| `qwen/qwen3.8-27b` (Groq) | – (44/46) | 22 s | The second run hit the free tier’s daily token limit and was not finished; the committed result file is the first run. |
 
 The golden set covers network overview, single lines (daily, hourly and stop level), live vehicles, alerts, data quality, ambiguous and unknown lines, and no-data questions, in both languages.
 
