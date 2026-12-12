@@ -1,18 +1,18 @@
 **English** · [Magyar](README.hu.md)
 
-# kesesfigyelo-mcp
+# Budapest Transit Delays MCP server
 
 [![CI](https://github.com/bozsikarmand/budapest-transit-delays-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bozsikarmand/budapest-transit-delays-mcp/actions/workflows/ci.yml)
 
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI assistant answer questions about Budapest public transport reliability, plus an evaluation harness that measures how well different models use it.
 
-The data comes from **Késésfigyelő** (Budapest transit delay tracker), a monitor I built that collects BKK GTFS-Realtime feeds every minute and aggregates delays per line, hour and day. Live site: [kesesfigyelo.armands.dev](https://kesesfigyelo.armands.dev); source: [budapest-transit-delays-v3](https://github.com/bozsikarmand/budapest-transit-delays-v3). The server reads only the public JSON API, so it needs no database access and no secrets.
+The data comes from **Budapest Transit Delays**, a monitor I built that collects BKK GTFS-Realtime feeds every minute and aggregates delays per line, hour and day. Live site: [kesesfigyelo.armands.dev](https://kesesfigyelo.armands.dev); source: [budapest-transit-delays-v3](https://github.com/bozsikarmand/budapest-transit-delays-v3). The server reads only the public JSON API, so it needs no database access and no secrets.
 
 **Status:** active, version 0.1.0, started in November 2026.
 
 ```mermaid
 flowchart LR
-    BKK[BKK GTFS-Realtime] -->|every minute| W[Késésfigyelő v3<br/>Cloudflare Workers + D1]
+    BKK[BKK GTFS-Realtime] -->|every minute| W[Budapest Transit Delays v3<br/>Cloudflare Workers + D1]
     W -->|public JSON API| M[kesesfigyelo-mcp<br/>FastMCP, Python]
     M -->|stdio or HTTP| C[MCP client<br/>Claude Code, Claude Desktop, …]
     M -->|in-process, recorded fixtures| E[mcp-grounded-evals<br/>Groq, Ollama]
@@ -67,7 +67,7 @@ All tools are marked `readOnlyHint`. Conventions in every result: delays in minu
 src/kfg_mcp/
   __main__.py   entry point: stdio, --http, --offline
   server.py     FastMCP server, the six tools and the server instructions
-  client.py     HTTP client for the Késésfigyelő API, in-memory TTL cache, retries
+  client.py     HTTP client for the Budapest Transit Delays API, in-memory TTL cache, retries
   offline.py    serves recorded fixtures instead of the live API
   config.py     settings from environment variables
 tests/          pytest tests and recorded API responses (tests/fixtures/)
@@ -125,7 +125,7 @@ All settings are optional, because the API is public:
 
 | Variable | Purpose |
 |---|---|
-| `KFG_API_BASE` | Base URL of the Késésfigyelő API (default: the live site) |
+| `KFG_API_BASE` | Base URL of the Budapest Transit Delays API (default: the live site) |
 | `KFG_HTTP_TIMEOUT` | HTTP timeout in seconds |
 | `KFG_HTTP_RETRIES` | Retries on transient errors |
 | `KFG_FIXTURES` | Fixture directory; switches on offline mode |
@@ -184,8 +184,8 @@ CI (GitHub Actions, `.github/workflows/ci.yml`) runs lint, format check, strict 
 
 ## Limitations
 
-- The answers can only be as good as the Késésfigyelő data. If the collector has gaps, the answers have them too; `get_data_quality` reports the current state.
-- Stop-level delays are only reliable from 2026-11-30 onwards: an earlier aggregation bug in Késésfigyelő v3 stored list positions instead of stop identifiers.
+- The answers can only be as good as the Budapest Transit Delays data. If the collector has gaps, the answers have them too; `get_data_quality` reports the current state.
+- Stop-level delays are only reliable from 2026-11-30 onwards: an earlier aggregation bug in Budapest Transit Delays v3 stored list positions instead of stop identifiers.
 
 ## Licence and author
 

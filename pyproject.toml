@@ -1,7 +1,7 @@
 [project]
 name = "kesesfigyelo-mcp"
 version = "0.1.0"
-description = "Read-only MCP server for the Budapest transit reliability monitor (Késésfigyelő)"
+description = "Read-only MCP server for Budapest Transit Delays, a Budapest transit reliability monitor"
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Armand Viktor Bozsik" }]

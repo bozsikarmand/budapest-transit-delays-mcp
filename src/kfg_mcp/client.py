@@ -1,4 +1,4 @@
-"""Small async client for the public, read-only Késésfigyelő v3 JSON API.
+"""Small async client for the public, read-only Budapest Transit Delays v3 JSON API.
 
 Responses are cached in memory with a short TTL per endpoint, so a chatty
 LLM session does not hammer the API (the upstream data changes at most once
@@ -71,7 +71,7 @@ class KfgApi:
                     last_error = KfgApiError(f"API returned {r.status_code} for /api/{path}")
                 if attempt < self.settings.retries:
                     await asyncio.sleep(0.5 * (attempt + 1))
-            raise KfgApiError(f"Késésfigyelő API unavailable: {last_error}")
+            raise KfgApiError(f"Budapest Transit Delays API unavailable: {last_error}")
 
     async def aclose(self) -> None:
         await self._client.aclose()

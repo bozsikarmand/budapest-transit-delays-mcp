@@ -1,4 +1,4 @@
-"""Késésfigyelő MCP server: read-only tools over the public v3 JSON API.
+"""Budapest Transit Delays MCP server: read-only tools over the public v3 JSON API.
 
 Units and conventions used in every tool result:
 - delays are in minutes (rounded to 0.1); negative values mean "early";
@@ -36,10 +36,11 @@ READ_ONLY = ToolAnnotations(readOnlyHint=True, idempotentHint=True, openWorldHin
 mcp: FastMCP = FastMCP(
     "kesesfigyelo",
     instructions=(
-        "Read-only access to the Budapest public transport reliability monitor (BKK GTFS-Realtime, "
-        "collected every minute). Use find_routes to turn a line name such as '6' or '907A' into a "
-        "route; then get_line_report for its delays. Delays are in minutes; 'late' means at least "
-        "5 minutes late. Never invent numbers: if a tool returns no data for a period, say so."
+        "Read-only access to Budapest Transit Delays, a Budapest public transport reliability "
+        "monitor (BKK GTFS-Realtime, collected every minute). Use find_routes to turn a line name "
+        "such as '6' or '907A' into a route; then get_line_report for its delays. Delays are in "
+        "minutes; 'late' means at least 5 minutes late. Never invent numbers: if a tool returns no "
+        "data for a period, say so."
     ),
 )
 

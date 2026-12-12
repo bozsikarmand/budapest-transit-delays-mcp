@@ -1,3 +1,3 @@
-"""Read-only MCP server for the Késésfigyelő (Budapest transit reliability monitor)."""
+"""Read-only MCP server for Budapest Transit Delays, a Budapest transit reliability monitor."""
 
 __version__ = "0.1.0"

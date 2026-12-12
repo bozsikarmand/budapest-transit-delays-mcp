@@ -3,7 +3,7 @@
     uv run python scripts/record_fixtures.py
 
 Fetches the network-level endpoints and a fixed set of lines from the live
-Késésfigyelő API into tests/fixtures/, and writes the recording time to
+Budapest Transit Delays API into tests/fixtures/, and writes the recording time to
 tests/fixtures/RECORDED_AT. The golden set points into these files, so the
 expected values follow the recording automatically. Record in daytime: at
 night many lines have no hourly or stop-level data yet.
